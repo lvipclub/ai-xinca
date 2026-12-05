@@ -1,155 +1,229 @@
 [
-  {
-    "slug": "chilled-water-pump-differential-pressure-reset",
-    "title": "Chilled-Water Pump Differential-Pressure Reset: The Complete Guide",
-    "description": "Differential-pressure reset for variable primary flow chilled-water plants: sensor placement, reset strategies and commissioning checks that cut pump energy.",
-    "date": "2026-10-27",
-    "categories": [
-      "water",
-      "controls"
-    ],
-    "heroImage": "/articles/og-default.png",
-    "editorPick": false,
-    "readCount": 0
-  },
-  {
-    "slug": "hvac-industry-statistics-2026",
-    "title": "HVAC Industry Statistics 2026",
-    "description": "Verified HVAC and air-conditioning statistics with every figure traced to its producing source: IEA, EIA, BLS, AHRI, EHPA, JRAIA, EPA, EMSD Hong Kong and more. Market demand, energy use, workforce and refrigerant transition data.",
-    "date": "2026-09-14",
-    "categories": [
-      "controls"
-    ],
-    "heroImage": "/articles/commercial-hvac-energy-code-compliance-hero.png"
-  },
-  {
-    "slug": "hydronic-failure-casebook",
-    "title": "Chilled-Water Failure Casebook: Four Patterns, First Checks",
-    "description": "Four verified chilled-water failures — hunting valves, backward flow limiters, bad setpoints, coil carryover — with worked numbers and the first check for each.",
-    "date": "2026-09-14",
-    "categories": [
-      "water",
-      "controls"
-    ],
-    "heroImage": "/articles/hydronic-failure-casebook-hero.png",
-    "editorPick": true,
-    "readCount": 0
-  },
-  {
-    "slug": "air-handling-unit-coil-selection",
-    "title": "Air Handling Unit Coil Selection Guide",
-    "description": "Selecting heating and cooling coils for air handling units: load calculation, coil configuration, fluid dynamics and materials for Australian climates.",
-    "date": "2026-08-13",
-    "categories": [
-      "air",
-      "water"
-    ],
-    "heroImage": "/articles/air-handling-unit-coil-selection-hero.png",
-    "editorPick": false,
-    "readCount": 0
-  },
-  {
-    "slug": "building-controls-bms-integration",
-    "title": "Modern BMS Integration: From Traditional DDC to IoT-Enabled Building Controls",
-    "description": "How BACnet and Modbus protocols underpin modern building automation — sensor network architecture, IoT migration strategies, protocol integration patterns, and the practical steps for upgrading legacy DDC systems.",
-    "date": "2026-07-24",
-    "categories": [
-      "controls",
-      "iot"
-    ],
-    "heroImage": "/articles/building-controls-bms-integration-logbook.png",
-    "editorPick": true,
-    "readCount": 0
-  },
-  {
-    "slug": "water-side-control-valve-selection",
-    "title": "Control Valve Selection and Hydronic Balancing for Commercial HVAC",
-    "description": "Globe valves vs PICV, valve authority fundamentals, Cv sizing methodology, common commissioning mistakes, and hydronic balancing strategies for chilled water and heating hot water systems.",
-    "date": "2026-07-24",
-    "categories": [
-      "water",
-      "fluid"
-    ],
-    "heroImage": "/articles/water-side-control-valve-selection-logbook.png",
-    "editorPick": true,
-    "readCount": 0
-  },
-  {
-    "slug": "air-side-vav-damper-selection",
-    "title": "VAV Damper Selection for Commercial Buildings: Sizing, Types, and Specification Pitfalls",
-    "description": "How to select the right damper for VAV terminal units — opposed-blade vs parallel-blade, sizing methods from ASHRAE applications, common specification mistakes, and BACnet/Modbus integration requirements.",
-    "date": "2026-07-24",
-    "categories": [
-      "air",
-      "controls"
-    ],
-    "heroImage": "/articles/air-side-vav-damper-selection-logbook.png",
-    "editorPick": true,
-    "readCount": 0
-  },
-  {
-    "slug": "iaq-monitoring-commercial-buildings",
-    "title": "Continuous IAQ Monitoring Is Now Table Stakes for Commercial Buildings",
-    "description": "Why IAQ monitoring moved from 'nice-to-have' to tenant expectation — and what specifiers must require in performance briefs for CO₂, PM2.5, and TVOC sensing with DCV integration.",
-    "date": "2026-07-24",
-    "categories": [
-      "air",
-      "controls"
-    ],
-    "heroImage": "/articles/iaq-monitoring-strategies.png?v=2",
-    "editorPick": true,
-    "readCount": 0
-  },
-  {
-    "slug": "energy-efficiency-building-codes-asia",
-    "title": "How Asian Building Codes Are Driving a Convergence in Energy Efficiency Specifications",
-    "description": "Singapore's BCA Green Mark 2026, Hong Kong's BEAM Plus v2.0, and Dubai's Al Sa'fat now mandate submetering, continuous commissioning, and minimum 30% energy improvement — here is what it means for controls specifiers.",
-    "date": "2026-07-24",
-    "categories": [
-      "controls",
-      "iot"
-    ],
-    "heroImage": "/articles/energy-efficiency-building-codes.png?v=2",
-    "editorPick": true,
-    "readCount": 0
-  },
-  {
-    "slug": "ai-building-energy-management",
-    "title": "How AI Is Reshaping Building Energy Management",
-    "description": "Machine learning and deep learning are transforming building energy systems — from predictive maintenance to occupancy-driven HVAC control.",
-    "date": "2026-07-06",
-    "categories": [
-      "controls",
-      "iot"
-    ],
-    "heroImage": "/articles/ai-energy-logbook-hero.png",
-    "editorPick": false,
-    "readCount": 178
-  },
-  {
-    "slug": "data-center-energy-efficiency",
-    "title": "Data Center Energy Efficiency: From Rack Cooling to Liquid Cooling",
-    "description": "A practical guide for facilities engineers on improving cooling efficiency — from PUE fundamentals and rack airflow optimization to liquid cooling adoption.",
-    "date": "2026-07-02",
-    "categories": [
-      "water",
-      "controls"
-    ],
-    "heroImage": "/articles/dc-cooling-logbook-hero.png",
-    "editorPick": true,
-    "readCount": 215
-  },
-  {
-    "slug": "data-center-glycol-cooling",
-    "title": "The Coolant Trade-Off That Transforms Data Centre Economics",
-    "description": "Why data centres are switching from ethylene glycol to food-grade propylene glycol — and how this single choice drops cooling from ~40% of facility power to single digits.",
-    "date": "2026-06-30",
-    "categories": [
-      "water",
-      "fluid"
-    ],
-    "heroImage": "/articles/data-center-glycol-hero.jpg",
-    "editorPick": true,
-    "readCount": 342
-  }
+ {
+  "slug": "chilled-water-pump-differential-pressure-reset",
+  "title": "Chilled-Water Pump Differential-Pressure Reset: The Complete Guide",
+  "description": "Differential-pressure reset for variable primary flow chilled-water plants: sensor placement, reset strategies and commissioning checks that cut pump energy.",
+  "date": "2026-10-27",
+  "categories": [
+   "water",
+   "controls"
+  ],
+  "heroImage": "/articles/og-default.png",
+  "editorPick": false,
+  "readCount": 0
+ },
+ {
+  "slug": "hvac-industry-statistics-2026",
+  "title": "HVAC Industry Statistics 2026",
+  "description": "Verified HVAC and air-conditioning statistics with every figure traced to its producing source: IEA, EIA, BLS, AHRI, EHPA, JRAIA, EPA, EMSD Hong Kong and more. Market demand, energy use, workforce and refrigerant transition data.",
+  "date": "2026-09-14",
+  "categories": [
+   "controls"
+  ],
+  "heroImage": "/articles/commercial-hvac-energy-code-compliance-hero.png"
+ },
+ {
+  "slug": "hydronic-failure-casebook",
+  "title": "Chilled-Water Failure Casebook: Four Patterns, First Checks",
+  "description": "Four verified chilled-water failures — hunting valves, backward flow limiters, bad setpoints, coil carryover — with worked numbers and the first check for each.",
+  "date": "2026-09-14",
+  "categories": [
+   "water",
+   "controls"
+  ],
+  "heroImage": "/articles/hydronic-failure-casebook-hero.png",
+  "editorPick": true,
+  "readCount": 0
+ },
+ {
+  "slug": "air-handling-unit-coil-selection",
+  "title": "Air Handling Unit Coil Selection Guide",
+  "description": "Selecting heating and cooling coils for air handling units: load calculation, coil configuration, fluid dynamics and materials for Australian climates.",
+  "date": "2026-08-13",
+  "categories": [
+   "air",
+   "water"
+  ],
+  "heroImage": "/articles/air-handling-unit-coil-selection-hero.png",
+  "editorPick": false,
+  "readCount": 0
+ },
+ {
+  "slug": "building-controls-bms-integration",
+  "title": "Modern BMS Integration: From Traditional DDC to IoT-Enabled Building Controls",
+  "description": "How BACnet and Modbus protocols underpin modern building automation — sensor network architecture, IoT migration strategies, protocol integration patterns, and the practical steps for upgrading legacy DDC systems.",
+  "date": "2026-07-24",
+  "categories": [
+   "controls",
+   "iot"
+  ],
+  "heroImage": "/articles/building-controls-bms-integration-logbook.png",
+  "editorPick": true,
+  "readCount": 0
+ },
+ {
+  "slug": "water-side-control-valve-selection",
+  "title": "Control Valve Selection and Hydronic Balancing for Commercial HVAC",
+  "description": "Globe valves vs PICV, valve authority fundamentals, Cv sizing methodology, common commissioning mistakes, and hydronic balancing strategies for chilled water and heating hot water systems.",
+  "date": "2026-07-24",
+  "categories": [
+   "water",
+   "fluid"
+  ],
+  "heroImage": "/articles/water-side-control-valve-selection-logbook.png",
+  "editorPick": true,
+  "readCount": 0
+ },
+ {
+  "slug": "air-side-vav-damper-selection",
+  "title": "VAV Damper Selection for Commercial Buildings: Sizing, Types, and Specification Pitfalls",
+  "description": "How to select the right damper for VAV terminal units — opposed-blade vs parallel-blade, sizing methods from ASHRAE applications, common specification mistakes, and BACnet/Modbus integration requirements.",
+  "date": "2026-07-24",
+  "categories": [
+   "air",
+   "controls"
+  ],
+  "heroImage": "/articles/air-side-vav-damper-selection-logbook.png",
+  "editorPick": true,
+  "readCount": 0
+ },
+ {
+  "slug": "iaq-monitoring-commercial-buildings",
+  "title": "Continuous IAQ Monitoring Is Now Table Stakes for Commercial Buildings",
+  "description": "Why IAQ monitoring moved from 'nice-to-have' to tenant expectation — and what specifiers must require in performance briefs for CO₂, PM2.5, and TVOC sensing with DCV integration.",
+  "date": "2026-07-24",
+  "categories": [
+   "air",
+   "controls"
+  ],
+  "heroImage": "/articles/iaq-monitoring-strategies.png?v=2",
+  "editorPick": true,
+  "readCount": 0
+ },
+ {
+  "slug": "energy-efficiency-building-codes-asia",
+  "title": "How Asian Building Codes Are Driving a Convergence in Energy Efficiency Specifications",
+  "description": "Singapore's BCA Green Mark 2026, Hong Kong's BEAM Plus v2.0, and Dubai's Al Sa'fat now mandate submetering, continuous commissioning, and minimum 30% energy improvement — here is what it means for controls specifiers.",
+  "date": "2026-07-24",
+  "categories": [
+   "controls",
+   "iot"
+  ],
+  "heroImage": "/articles/energy-efficiency-building-codes.png?v=2",
+  "editorPick": true,
+  "readCount": 0
+ },
+ {
+  "slug": "ai-building-energy-management",
+  "title": "How AI Is Reshaping Building Energy Management",
+  "description": "Machine learning and deep learning are transforming building energy systems — from predictive maintenance to occupancy-driven HVAC control.",
+  "date": "2026-07-06",
+  "categories": [
+   "controls",
+   "iot"
+  ],
+  "heroImage": "/articles/ai-energy-logbook-hero.png",
+  "editorPick": false,
+  "readCount": 178
+ },
+ {
+  "slug": "data-center-energy-efficiency",
+  "title": "Data Center Energy Efficiency: From Rack Cooling to Liquid Cooling",
+  "description": "A practical guide for facilities engineers on improving cooling efficiency — from PUE fundamentals and rack airflow optimization to liquid cooling adoption.",
+  "date": "2026-07-02",
+  "categories": [
+   "water",
+   "controls"
+  ],
+  "heroImage": "/articles/dc-cooling-logbook-hero.png",
+  "editorPick": true,
+  "readCount": 215
+ },
+ {
+  "slug": "data-center-glycol-cooling",
+  "title": "The Coolant Trade-Off That Transforms Data Centre Economics",
+  "description": "Why data centres are switching from ethylene glycol to food-grade propylene glycol — and how this single choice drops cooling from ~40% of facility power to single digits.",
+  "date": "2026-06-30",
+  "categories": [
+   "water",
+   "fluid"
+  ],
+  "heroImage": "/articles/data-center-glycol-hero.jpg",
+  "editorPick": true,
+  "readCount": 342
+ },
+ {
+  "slug": "what-is-lorawan",
+  "title": "What Is LoRaWAN? A Practical Guide for Building Engineers",
+  "description": "How LoRaWAN works, what it costs to run, where it beats Wi-Fi and BLE, and what to check before specifying it for a commercial building.",
+  "date": "2026-12-03",
+  "categories": [
+   "iot"
+  ],
+  "heroImage": "https://i.ytimg.com/vi/GAnnXN_yrcQ/maxresdefault.jpg",
+  "editorPick": false,
+  "readCount": 0
+ },
+ {
+  "slug": "what-is-a-lorawan-sensor",
+  "title": "What Is a LoRaWAN Sensor? Classes, Batteries and What It Actually Measures",
+  "description": "What makes a sensor LoRaWAN rather than just wireless, how device classes A, B and C differ, and how reporting interval drives battery life.",
+  "date": "2026-12-03",
+  "categories": [
+   "iot"
+  ],
+  "heroImage": "https://i.ytimg.com/vi/pzixVckbNHo/maxresdefault.jpg",
+  "editorPick": false,
+  "readCount": 0
+ },
+ {
+  "slug": "what-is-a-lorawan-gateway",
+  "title": "What Is a LoRaWAN Gateway? Coverage, Capacity and Placement",
+  "description": "A LoRaWAN gateway is a radio-to-IP bridge, not a controller. What it does, how many nodes it carries, which backhaul to choose and where to mount it.",
+  "date": "2026-12-03",
+  "categories": [
+   "iot"
+  ],
+  "heroImage": "https://i.ytimg.com/vi/Hk7r9wwcjpg/maxresdefault.jpg",
+  "editorPick": false,
+  "readCount": 0
+ },
+ {
+  "slug": "what-is-wifi-halow",
+  "title": "What Is Wi-Fi HaLow? 802.11ah for Buildings That Need IP and Range",
+  "description": "Wi-Fi HaLow runs IP over sub-1 GHz radio: longer range than normal Wi-Fi, more bandwidth than LoRaWAN. Where it fits, and where LoRaWAN still wins.",
+  "date": "2026-12-03",
+  "categories": [
+   "iot"
+  ],
+  "heroImage": "https://i.ytimg.com/vi/9zHCphekj0/maxresdefault.jpg",
+  "editorPick": false,
+  "readCount": 0
+ },
+ {
+  "slug": "what-is-a-pressure-independent-valve",
+  "title": "What Is a Pressure Independent Valve? EPIV Explained",
+  "description": "Pressure-independent control valves combine measuring, control, balancing and shut-off in one unit. What building engineers must specify and install correctly.",
+  "date": "2026-12-04",
+  "categories": [
+   "water",
+   "controls"
+  ],
+  "heroImage": "https://i.ytimg.com/vi/aLIzh___upg/maxresdefault.jpg",
+  "editorPick": false,
+  "readCount": 0
+ },
+ {
+  "slug": "belimo-sensor-commissioning-nfc",
+  "title": "Belimo Smart Sensors: NFC Commissioning Explained",
+  "description": "How Belimo room sensors use NFC and the Assistant 2 app for commissioning, what the status LED means, and which settings to decide before power-up.",
+  "date": "2026-12-04",
+  "categories": [
+   "controls",
+   "iot"
+  ],
+  "heroImage": "https://i.ytimg.com/vi/KMI-Wb-B6Cc/maxresdefault.jpg",
+  "editorPick": false,
+  "readCount": 0
+ }
 ]
