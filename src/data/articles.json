@@ -225,5 +225,31 @@
   "heroImage": "https://i.ytimg.com/vi/KMI-Wb-B6Cc/maxresdefault.jpg",
   "editorPick": false,
   "readCount": 0
+ },
+ {
+  "slug": "differential-pressure-transmitter-selection",
+  "title": "How to Choose a Differential Pressure Transmitter",
+  "description": "How to choose and install a differential pressure transmitter: range selection, mounting, wiring and drift for reliable long-term readings.",
+  "date": "2026-12-10",
+  "categories": [
+   "water",
+   "controls"
+  ],
+  "heroImage": "https://i.ytimg.com/vi/9OgIu551Owc/maxresdefault.jpg",
+  "editorPick": false,
+  "readCount": 0
+ },
+ {
+  "slug": "motorised-zone-valve-how-it-works",
+  "title": "Motorised Zone Valves: How They Work and When to Use One",
+  "description": "How motorised zone valves work, how they are controlled in a heating circuit, common faults, and how to choose between two-position and modulating valves.",
+  "date": "2026-12-10",
+  "categories": [
+   "water",
+   "controls"
+  ],
+  "heroImage": "https://i.ytimg.com/vi/1sIEdsybCQ8/maxresdefault.jpg",
+  "editorPick": false,
+  "readCount": 0
  }
 ]

@@ -1,6 +1,7 @@
 ---
 // a/iaq-monitoring-commercial-buildings.astro — Article: Continuous IAQ Monitoring in Commercial Buildings
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import RelatedReading from '../../components/RelatedReading.astro';
 
 const pageTitle = "IAQ Monitoring for Commercial Buildings";
 const pageDescription = "Indoor air quality monitoring has moved from nice-to-have to tenant expectation. Specifiers must require CO₂, PM2.5 and TVOC sensing with DCV integration.";
@@ -259,4 +260,6 @@ const jsonLd = {
 
     </div>
   </article>
+
+  <RelatedReading items={[{ href: '/a/what-is-a-lorawan-sensor/', title: 'What is a LoRaWAN sensor?', desc: 'Device classes, battery life and what a sensor really measures — the hardware side of the IAQ points you specify.' }, { href: '/a/what-is-lorawan/', title: 'What is LoRaWAN?', desc: 'How the network is assembled, and where it beats Wi-Fi or BLE for building sensors.' }]} />
 </BaseLayout>
