@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "it",
+ "title": "Valvole motorizzate di zona: come funzionano e quando utilizzarle",
+ "metaTitle": "Guida alle valvole motorizzate di zona: on/off vs modulanti | XINCA",
+ "description": "Come funzionano le valvole motorizzate di zona, come vengono controllate in un circuito di riscaldamento, i guasti comuni e come scegliere tra valvole on/off e modulanti.",
+ "lede": "Una valvola di zona che rimane bloccata aperta, ronza o non avvia la pompa può trasformare un semplice circuito di riscaldamento in una richiesta di intervento. Comprendere cosa fa una valvola motorizzata di zona, come viene commutata e se un'unità on/off o modulante è adatta al carico previene la maggior parte di questi problemi prima dell'installazione.",
+ "sections": [
+  {
+   "h2": "Cosa fa una valvola motorizzata di zona",
+   "p": [
+    "Una valvola motorizzata di zona controlla il flusso d'acqua attraverso una sezione di un circuito di riscaldamento o raffreddamento. La Honeywell V4043, ad esempio, fornisce un controllo on/off a passaggio diretto dell'acqua ed è composta da un motore attuatore e da un corpo valvola. In una valvola on/off, l'attuatore porta la valvola completamente aperta o completamente chiusa in risposta a un contatto commutato da un termostato o da un controllore. Non si posiziona in posizioni intermedie. Alcuni modelli, come alcune unità della serie V8043 5000 nominale per acqua di alimentazione fino a 300 psi di pressione di esercizio, includono un finecorsa ausiliario integrato. Tale finecorsa consente la sequenza di apparecchiature ausiliarie, ad esempio l'avvio di una pompa o di un bruciatore solo quando la valvola è aperta."
+   ]
+  },
+  {
+   "h2": "Dove si colloca la valvola di zona nel circuito",
+   "p": [
+    "La valvola è installata nella tubazione che serve una zona, in modo da isolare o consentire il flusso verso quel carico anziché verso l'intero sistema. Una valvola a due vie varia il flusso attraverso il carico; una valvola a tre vie devia il flusso tra due percorsi. L'attuatore è cablato al termostato o al controllore che richiede calore, e il corpo valvola si trova nella tubazione di mandata o di ritorno secondo le esigenze del progetto. Dove è presente un finecorsa ausiliario, questo è cablato nel circuito di controllo della pompa o del bruciatore in modo che l'apparecchiatura funzioni solo dopo che la valvola ha raggiunto la posizione di apertura. Questa sequenza protegge la caldaia e la pompa dal funzionamento a bocca chiusa contro una valvola chiusa."
+   ]
+  },
+  {
+   "h2": "Come viene controllata la valvola",
+   "p": [
+    "Le valvole on/off sono azionate da un contatto commutato da un termostato o da un controllore, non da un segnale proporzionale. Il contatto si chiude, il motore dell'attuatore apre la valvola e il finecorsa conferma la posizione se presente. Quando il contatto si apre, l'attuatore riporta la valvola in chiusura. Una valvola modulante è diversa: riceve un segnale 0-10 V o simile e si posiziona in posizioni intermedie per controllare il flusso o la temperatura. Anche il comportamento dell'attuatore in caso di mancanza di alimentazione è importante. Gli attuatori a ritorno a molla portano la valvola in una posizione definita quando manca l'alimentazione; gli attuatori senza ritorno a molla rimangono dove sono. La V4043 dispone di un apriporta manuale, così la valvola può essere azionata durante un'interruzione di corrente e ritorna alla sua posizione automatica al ripristino dell'alimentazione."
+   ]
+  },
+  {
+   "h2": "Cosa va storto in cantiere",
+   "p": [
+    "La maggior parte dei guasti risale a ipotesi di cablaggio o al comportamento dell'attuatore. Le marcature dei morsetti e i colori dei fili differiscono tra i modelli, quindi lo schema di cablaggio sull'attuatore è l'autorità, non una regola empirica. Una valvola che non si apre mai può essere un problema di contatto di controllo anziché un motore guasto; una valvola che non avvia mai la pompa può avere un finecorsa cablato al circuito sbagliato. Una valvola che rimane ferma dopo un'interruzione di corrente può essere un'unità senza ritorno a molla che si comporta come progettato. L'apriporta manuale sulla V4043 consente l'azionamento durante un'interruzione di corrente, ma la valvola ritorna alla sua posizione automatica al ripristino dell'alimentazione, quindi non è un override permanente. Verificare lo schema prima di condannare l'attuatore."
+   ]
+  },
+  {
+   "h2": "Scegliere tra on/off e modulante",
+   "p": [
+    "Scegliere una valvola on/off quando la zona richiede un controllo acceso/spento: il termostato chiama, la valvola si apre, la pompa o il bruciatore si attivano in sequenza tramite il finecorsa e la zona funziona alla portata di progetto. Questo è adatto alla maggior parte delle zonizzazioni domestiche e piccole commerciali. Scegliere una valvola modulante quando il carico richiede un controllo intermedio di portata o temperatura, perché riceve un segnale 0-10 V o simile e si posiziona in posizioni intermedie anziché completamente aperta o chiusa. Poi decidere tra due vie e tre vie: una valvola a due vie varia il flusso attraverso il carico, una valvola a tre vie devia il flusso tra due percorsi. Infine, specificare l'azionamento a ritorno a molla o senza ritorno a molla in base a ciò che il sistema deve fare in caso di mancanza di alimentazione."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qual è la differenza tra una valvola di zona on/off e una modulante?",
+   "a": "Una valvola on/off è completamente aperta o completamente chiusa ed è azionata da un contatto commutato da un termostato o da un controllore. Una valvola modulante riceve un segnale 0-10 V o simile e si posiziona in posizioni intermedie per controllare il flusso o la temperatura. La on/off è adatta alla zonizzazione acceso/spento; la modulante è adatta ai carichi che richiedono un controllo proporzionale."
+  },
+  {
+   "q": "Come viene controllata una valvola motorizzata di zona?",
+   "a": "Una valvola on/off è azionata da un contatto commutato da un termostato o da un controllore, non da un segnale proporzionale. Il contatto si chiude e l'attuatore apre la valvola; quando si apre, un finecorsa se presente può avviare una pompa o un bruciatore. Quando il contatto si apre, la valvola ritorna in chiusura."
+  },
+  {
+   "q": "A cosa serve un finecorsa ausiliario su una valvola di zona?",
+   "a": "Un finecorsa ausiliario integrato consente la sequenza di apparecchiature ausiliarie, ad esempio l'avvio di una pompa o di un bruciatore solo quando la valvola è aperta. Alcuni modelli della serie V8043 5000 hanno questa funzione. Impedisce che la pompa o il bruciatore funzionino contro una valvola chiusa."
+  },
+  {
+   "q": "Posso aprire manualmente una valvola di zona durante un'interruzione di corrente?",
+   "a": "La Honeywell V4043 dispone di un apriporta manuale, così la valvola può essere azionata durante un'interruzione di corrente. La valvola ritorna alla sua posizione automatica al ripristino dell'alimentazione, quindi l'apriporta manuale serve per un funzionamento temporaneo, non come override permanente. Verificare lo schema dell'attuatore per la procedura corretta."
+  },
+  {
+   "q": "Devo usare una valvola di zona a due vie o a tre vie?",
+   "a": "Una valvola a due vie varia il flusso attraverso il carico, quindi è adatta a una zona che viene semplicemente accesa o spenta. Una valvola a tre vie devia il flusso tra due percorsi, il che è adatto a configurazioni di commutazione o deviazione. La scelta dipende dalla tubazione e da ciò che la zona deve fare, non dall'attuatore."
+  },
+  {
+   "q": "Perché il cablaggio della mia valvola di zona non corrisponde allo schema?",
+   "a": "Le marcature dei morsetti e i colori dei fili differiscono tra i modelli, quindi lo schema di cablaggio sull'attuatore è l'autorità, non una regola empirica. Cablare sempre secondo lo schema fornito con quell'attuatore. Se la valvola non si apre o non avvia la pompa, verificare il contatto di controllo e il circuito del finecorsa prima di sostituire l'attuatore."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

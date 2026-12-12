@@ -1,0 +1,35 @@
+---
+// EN pages for the Milesight Tech Explained set. Static article files in this
+// directory (the 13 legacy articles) take precedence; this route only emits the
+// four slugs listed in src/lib/i18n.ts.
+import TechFaqPage from '../../components/TechFaqPage.astro';
+import { SLUGS, loadArticle, alternatesFor, switcherFor, urlFor, locales } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return SLUGS.map((slug) => ({ params: { slug } }));
+}
+
+const { slug } = Astro.params;
+const article = loadArticle(slug!, 'en');
+if (!article) throw new Error(`missing en content for ${slug}`);
+const canonical = urlFor('en', slug!);
+const alternates = alternatesFor(slug!);
+const switcher = switcherFor(slug!, 'en');
+const sources = article.sources ?? [];
+const siblings = SLUGS.filter((x) => x !== slug).map((x) => ({ href: urlFor('en', x), title: loadArticle(x, 'en')?.title ?? x }));
+---
+
+<TechFaqPage
+  article={article}
+  locale="en"
+  localeLabel="English"
+  lang="en"
+  dir="ltr"
+  canonical={canonical}
+  alternates={alternates}
+  basePath={`/a/${slug}/`}
+  switcher={switcher}
+  ui={locales().en.ui}
+  sources={sources}
+  siblings={siblings}
+/>

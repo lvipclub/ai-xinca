@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "sv",
+ "title": "Vad är en LoRaWAN-sensor? Klasser, batterier och vad den faktiskt mäter",
+ "metaTitle": "Vad är en LoRaWAN-sensor? Klasser och batterier | XINCA",
+ "description": "Vad som gör en sensor till LoRaWAN och inte bara trådlös, hur enhetsklasserna A, B och C skiljer sig, och hur rapporteringsintervallet styr batteritiden.",
+ "lede": "En LoRaWAN-sensor är en batteridriven slutenhet som mäter något i den fysiska världen och skickar det som en liten krypterad payload till en gateway. Radion är bara halva historien — enhetsklassen, rapporteringsintervallet och idrifttagningsmetoden avgör om den fungerar i din byggnad.",
+ "sections": [
+  {
+   "h2": "Vad som gör en sensor till LoRaWAN",
+   "p": [
+    "Tre saker: en LoRa-radio, en LoRaWAN-protokollstack (join, kryptering, ramräknare, adaptiv datahastighet) och en payloaddefinition som applikationsservern förstår. En enhet med LoRa-radio men ett proprietärt protokoll är inte LoRaWAN, även om marknadsföringen säger LoRa.",
+    "Payloaddefinitionen spelar större roll än köpare förväntar sig. Två sensorer från två leverantörer kan båda vara LoRaWAN och ändå kräva olika dekodrar i servern, vilket är varför valet av gateway vanligtvis är mindre avgörande än valet av plattform."
+   ]
+  },
+  {
+   "h2": "Enhetsklasser: A, B och C",
+   "p": [
+    "Klass A är standard och billigast i energi. Enheten sänder och lyssnar sedan kort i två schemalagda fönster. Allt annat initieras av enheten, så nedlänkar väntar till nästa upplänk.",
+    "Klass B lägger till schemalagda mottagningsfönster som styrs av beacon från gatewayen, vilket ger förutsägbar nedlänkslatens till en viss batterikostnad. Klass C håller mottagaren öppen nästan kontinuerligt — endast nätanslutna enheter, och rätt val när du behöver snabba kommandon.",
+    "De flesta byggnadssensorer är klass A. Om en design kräver kommandosvar under en minut är det en specifikationssignal: antingen acceptera ett längre intervall eller byt till en nätansluten enhet."
+   ]
+  },
+  {
+   "h2": "Vad de mäter",
+   "p": [
+    "Den vanliga uppsättningen för byggnader är temperatur och luftfuktighet, CO₂, TVOC och PM2.5 för inomhusluftkvalitet; kontaktstatus för dörrar och fönster; läckagedetektering; ultraljuds- eller radarnivå för tankar och kärl; närvaro och personräkning; ström och spänning för energimätning; markfuktighet och väder för utomhusmiljöer.",
+    "Samplingsfrekvens och rapporteringsfrekvens är separata inställningar. En sensor kan sampla varje minut och ändå rapportera var 15:e, vilket är hur den fångar en topp utan att betala lufttidskostnaden för att sända varje sampel."
+   ]
+  },
+  {
+   "h2": "Idrifttagning är där projekt fastnar",
+   "p": [
+    "En LoRaWAN-sensor måste joinas, tilldelas ett rapporteringsintervall och mappas till en plats i plattformen. Vid en installation av 200 sensorer mäts skillnaden mellan en enhet med NFC- eller Bluetooth-provisionering och en som kräver seriekabel i dagar.",
+    "Kontrollera tre saker före beställning: kan enheten provisioneras från en telefon, publicerar leverantören payloaddekodern, och kan nycklar exporteras så att du inte blir strandsatt om plattformen byts."
+   ]
+  },
+  {
+   "h2": "Batteritid är ett designbeslut, inte en produktspecifikation",
+   "p": [
+    "Publicerade batterisiffror förutsätter ett rapporteringsintervall. Halvera intervallet och du fördubblar ungefär energin per dag; höj spridningsfaktorn för bättre räckvidd och varje meddelande kostar mer lufttid. Databladets siffra är en utgångspunkt, inte ett löfte.",
+    "För en byggnad är det praktiska tillvägagångssättet att fastställa det intervall användningsfallet faktiskt behöver — 15 minuter är vanligt för IAQ, 60 minuter för nivåmätning — sedan dimensionera batteriet utifrån det, och behandla varje sensor som inte klarar fem år vid det intervallet som en underhållspost med en kostnad."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Är en LoRaWAN-sensor samma sak som en LoRa-sensor?",
+   "a": "Nej. LoRa är radiomodulationen; LoRaWAN är nätverksprotokollet ovanpå. En enhet kan använda LoRa utan att tala LoRaWAN, och då kommer den inte att ansluta till en standardnätverksserver."
+  },
+  {
+   "q": "Vad är skillnaden mellan klass A, B och C?",
+   "a": "Klass A lyssnar endast efter att den sänt — lägst effekt, flest sensorer. Klass B lägger till beaconstyrda mottagningsfönster för förutsägbara nedlänkar. Klass C håller mottagaren öppen och är för nätanslutna enheter som behöver snabba kommandon."
+  },
+  {
+   "q": "Hur ofta bör en LoRaWAN-sensor rapportera?",
+   "a": "Anpassa intervallet efter konsekvensen av en missad händelse. IAQ och närvaro använder vanligtvis 5 till 15 minuter; nivå, läckage och kylkedja använder ofta 30 till 60 minuter med tröskelutlösta larm däremellan."
+  },
+  {
+   "q": "Behöver jag en gateway per sensortyp?",
+   "a": "Nej. En gateway betjänar alla LoRaWAN-sensorer inom räckvidd oavsett leverantör, förutsatt att nätverksservern kan dekoda deras payloads. Leverantörsspecifika gatewayer som bara accepterar deras egna sensorer motverkar syftet."
+  },
+  {
+   "q": "Kan en LoRaWAN-sensor kommunicera med ett BMS?",
+   "a": "Ja, indirekt. Applikationsservern eller plattformen exponerar värdena via BACnet, Modbus, MQTT eller ett API, och BMS:et läser dem där. Sensorn själv talar aldrig BACnet."
+  },
+  {
+   "q": "Vad bör jag kontrollera innan jag köper 200 av dem?",
+   "a": "Telefonbaserad provisionering, en publicerad payloaddekoder, exporterbara nycklar, en angiven batteritid vid ditt faktiska intervall, och om kapslingsklassen matchar rummet den ska placeras i."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

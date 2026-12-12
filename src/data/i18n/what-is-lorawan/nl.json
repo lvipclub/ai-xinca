@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "nl",
+ "title": "Wat is LoRaWAN? Een praktische gids voor gebouwtechnici",
+ "metaTitle": "Wat is LoRaWAN? Praktische gids voor gebouwen | XINCA",
+ "description": "Hoe LoRaWAN werkt, wat het kost om te draaien, waar het beter presteert dan Wi-Fi en BLE, en wat je moet controleren voordat je het specificeert voor een commercieel gebouw.",
+ "lede": "LoRaWAN is een low-power wide-area netwerkprotocol dat is gebouwd voor batterijgevoede sensoren die kleine hoeveelheden data over lange afstanden versturen. Deze gids behandelt hoe het netwerk wordt opgebouwd, hoe bereik en capaciteit er in de praktijk uitzien, en waar LoRaWAN de verkeerde keuze is.",
+ "sections": [
+  {
+   "h2": "De vier onderdelen van een LoRaWAN-netwerk",
+   "p": [
+    "Eindnodes zijn de sensoren en controllers. Ze verzenden kleine payloads volgens een duty-cycled radioschema en brengen de rest van hun leven slapend door, waardoor een batterij jaren meegaat.",
+    "Gateways zijn de radio-ontvangers. Ze zetten LoRa-pakketten om naar IP-verkeer en sturen ze stroomopwaarts door. Een gateway decodeert geen sensorwaarden — het is een transparante brug.",
+    "De netwerkserver regelt authenticatie, onderdrukking van duplicaten, adaptive data rate en routing. Hier wordt een apparaat als legitiem erkend en worden downlinks ingepland.",
+    "De applicatieserver zet payloads om in meetwaarden die een gebouw kan gebruiken: CO₂ in ppm, temperatuur, lekkagestatus, bezettingsaantallen. Hier leeft je dashboard, BMS-integratie of analytics."
+   ]
+  },
+  {
+   "h2": "Bereik en capaciteit in de praktijk",
+   "p": [
+    "Milesight noemt ongeveer 2 km in dichte stedelijke omstandigheden en tot 15 km in landelijk zichtbereik. Beschouw die als bestcases. Beton, metalstuds, liftkernen en technische ruimtes in de kelder knabbelen allemaal aan het linkbudget, en een gateway in een schacht dekt niet de verdiepingen waarvoor hij is gespecificeerd.",
+    "Een enkele gateway kan duizenden nodes bedienen, maar airtime is de echte beperking. Een sensor die elke 15 minuten rapporteert is een heel andere belasting dan een die elke 30 seconden rapporteert. Als een ontwerp krap wordt, is de oplossing meestal een langer rapportage-interval of een tweede gateway, niet een grotere antenne."
+   ]
+  },
+  {
+   "h2": "Beveiliging zit in het protocol, niet als add-on",
+   "p": [
+    "LoRaWAN versleutelt payloads met AES-128 met sleutels die uniek zijn per apparaat. Apparaten treden toe tot het netwerk via een join-procedure die ze authenticeert voordat ze applicatiedata kunnen versturen, en message integrity checks voorkomen dat gemanipuleerde frames worden geaccepteerd. Sleutelmateriaal kan over the air worden geroteerd.",
+    "Voor een gebouwbeheerder is dit minder een cryptografisch detail en meer een inkoopvraag: wie beheert de rootsleutels, en wat gebeurt er met de sensoren als de platformleverancier wisselt? Vraag het voordat je koopt, niet erna."
+   ]
+  },
+  {
+   "h2": "Waar LoRaWAN zijn plek verdient",
+   "p": [
+    "Het is het sterkst waar apparaten talrijk, verspreid, batterijgevoed zijn en kleine berichten versturen: IAQ- en CO₂-sensing, submetering, lek- en overstromingsdetectie, bezettings- en bureausensing, temperatuurloggen in de koudeketen, monitoring van tank- en bakniveaus.",
+    "Omdat het in ongelicenseerde ISM-banden werkt, is er geen SIM-contract per apparaat en geen terugkerende connectiviteitskosten bij de sensor. De kosten zitten in de gateways en het platform, waardoor LoRaWAN doorgaans wint bij projecten met tientallen tot duizenden punten."
+   ]
+  },
+  {
+   "h2": "Waar het niet past",
+   "p": [
+    "Het is geen videotransport, geen firmware-distributiekanaal en geen hard real-time regelbus. Als je sub-seconde closed-loop regeling nodig hebt, gebruik een bedrade fieldbus. Als je camerabeelden wilt streamen, gebruik Wi-Fi HaLow, Ethernet of 4G/5G.",
+    "De eerlijke test: als de sensor een minuut kan wachten op zijn volgende uplink en het bericht in een paar dozijn bytes past, is LoRaWAN een kandidaat. Als een van beide antwoorden nee is, dan niet."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Waar staat LoRaWAN voor?",
+   "a": "Long Range Wide Area Network. Het is een media access control-laag bovenop de LoRa-radiomodulatie, gestandaardiseerd door de LoRa Alliance, en ontworpen voor low-power apparaten die kleine payloads over kilometers versturen."
+  },
+  {
+   "q": "Hoe ver reikt een LoRaWAN-sensor?",
+   "a": "Milesight noemt ongeveer 2 km in stedelijke omgevingen en tot 15 km in landelijk zichtbereik. Binnenshuis kun je per gateway enkele verdiepingen verwachten in een commercieel gebouw; plan een site survey in plaats van de datasheetwaarde te vertrouwen."
+  },
+  {
+   "q": "Hebben LoRaWAN-sensoren een SIM-kaart of databundel nodig?",
+   "a": "Nee. LoRaWAN werkt in ongelicenseerde ISM-banden, dus er is geen cellulair abonnement per apparaat. Je betaalt voor gateways, backhaul en het platform, niet voor de connectiviteit van elke sensor."
+  },
+  {
+   "q": "Hoe lang gaan LoRaWAN-batterijen echt mee?",
+   "a": "Jaren, niet maanden, maar de waarde is een functie van rapportage-interval, spreading factor en payloadgrootte. Een interval van 15 minuten met een kleine payload is heel anders dan een interval van 30 seconden; herbereken altijd voor je eigen interval in plaats van het kopcijfer over te nemen."
+  },
+  {
+   "q": "Is LoRaWAN veilig genoeg voor gebouwdata?",
+   "a": "Payloads zijn versleuteld met AES-128 met sleutels per apparaat, apparaten authenticeren bij join, en message integrity checks verwerpen gemanipuleerde frames. Het praktische risico is sleutelbeheer en vendor lock-in, niet de radiolaag."
+  },
+  {
+   "q": "Kan één gateway een heel gebouw dekken?",
+   "a": "Vaak wel voor sensoren verspreid over verdiepingen, mits de gateway verstandig is geplaatst — meestal hoog, centraal en weg van de schacht. Airtime-capaciteit, niet dekking, is wat een dichte deployment beperkt."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

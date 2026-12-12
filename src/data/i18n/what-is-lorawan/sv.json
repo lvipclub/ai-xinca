@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "sv",
+ "title": "Vad är LoRaWAN? En praktisk guide för fastighetsingenjörer",
+ "metaTitle": "Vad är LoRaWAN? Praktisk guide för fastigheter | XINCA",
+ "description": "Hur LoRaWAN fungerar, vad det kostar att driva, var det slår Wi-Fi och BLE, och vad du bör kontrollera innan du specificerar det för en kommersiell fastighet.",
+ "lede": "LoRaWAN är ett lågeffektsprotokoll för wide area-nät byggt för batteridrivna sensorer som skickar små datamängder över långa avstånd. Den här guiden går igenom hur nätet är uppbyggt, hur räckvidd och kapacitet ser ut i praktiken, och när LoRaWAN är fel val.",
+ "sections": [
+  {
+   "h2": "De fyra delarna i ett LoRaWAN-nät",
+   "p": [
+    "Ändnoder är sensorerna och styrenheterna. De sänder små payloads enligt ett duty-cyklat radioschema och tillbringar resten av sin livstid i vila, vilket är anledningen till att ett batteri kan hålla i åratal.",
+    "Gatewayer är radiomottagarna. De omvandlar LoRa-paket till IP-trafik och vidarebefordrar dem uppströms. En gateway avkodar inga sensorvärden — den är en transparent brygga.",
+    "Nätverksservern hanterar autentisering, dubblering av filtrering, adaptiv datahastighet och routing. Det är här en enhet erkänns som legitim och där nedlänkar schemaläggs.",
+    "Applikationsservern omvandlar payloads till mätvärden som en fastighet kan använda: CO₂ i ppm, temperatur, läckagestatus, närvaroräkning. Det är här din instrumentpanel, BMS-integration eller analys finns."
+   ]
+  },
+  {
+   "h2": "Räckvidd och kapacitet i praktiken",
+   "p": [
+    "Milesight anger cirka 2 km i tät stadsmiljö och upp till 15 km på landsbygden med fri sikt. Betrakta dessa som bästa fall. Betong, metallreglar, hisschakt och källarteknikrum minskar länkbudgeten, och en gateway placerad i ett schakt täcker inte de våningsplan den specificerades för.",
+    "En enda gateway kan betjäna tusentals noder, men sändningstiden är den verkliga begränsningen. En sensor som rapporterar var 15:e minut utgör en helt annan belastning än en som rapporterar var 30:e sekund. När en design blir tight är lösningen vanligtvis ett längre rapporteringsintervall eller en andra gateway, inte en större antenn."
+   ]
+  },
+  {
+   "h2": "Säkerheten är en del av protokollet, inte ett tillägg",
+   "p": [
+    "LoRaWAN krypterar payloads med AES-128 med nycklar som är unika per enhet. Enheter ansluter till nätet via en join-procedur som autentiserar dem innan de kan skicka applikationsdata, och meddelandeintegritetskontroller hindrar manipulerade ramar från att accepteras. Nyckelmaterial kan roteras över luften.",
+    "För en fastighetsoperatör är detta mindre en kryptografisk detalj och mer en upphandlingsfråga: vem innehar rotnycklarna, och vad händer med sensorerna när plattformsleverantören byts? Fråga innan du köper, inte efter."
+   ]
+  },
+  {
+   "h2": "Där LoRaWAN gör nytta",
+   "p": [
+    "Det är starkast där enheterna är många, utspridda, batteridrivna och skickar små meddelanden: IAQ- och CO₂-mätning, undermätning, läckage- och översvämningsdetektering, närvaro- och skrivbordssensorer, temperaturloggning i kylkedja, nivåmätning i tankar och kärl.",
+    "Eftersom det körs i olicensierade ISM-band finns inget SIM-abonnemang per enhet och ingen återkommande anslutningsavgift vid sensorn. Kostnaden ligger i gatewayerna och plattformen, vilket är anledningen till att LoRaWAN tenderar att vinna i projekt med allt från dussintals till tusentals punkter."
+   ]
+  },
+  {
+   "h2": "Där det inte passar",
+   "p": [
+    "Det är inte en videotransport, ett firmware-distributionsrör eller en hård realtidsbuss för styrning. Om du behöver styrning i sluten loop under en sekund, använd en trådbunden fältbuss. Om du behöver strömma kameraövervakning, använd Wi-Fi HaLow, Ethernet eller 4G/5G.",
+    "Det ärliga testet: om sensorn kan vänta en minut på sin nästa upplänk och meddelandet ryms i några dussin byte, är LoRaWAN en kandidat. Om något av svaren är nej, är det inte det."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Vad står LoRaWAN för?",
+   "a": "Long Range Wide Area Network. Det är ett medieåtkomstlager byggt ovanpå LoRa-radiomoduleringen, standardiserat av LoRa Alliance och utformat för lågeffektsenheter som skickar små payloads över kilometer."
+  },
+  {
+   "q": "Hur långt kan en LoRaWAN-sensor nå?",
+   "a": "Milesight anger cirka 2 km i stadsmiljö och upp till 15 km på landsbygden med fri sikt. Inomhus bör du räkna med några våningar per gateway i en kommersiell fastighet och planera en platsundersökning istället för att lita på databladets siffra."
+  },
+  {
+   "q": "Behöver LoRaWAN-sensorer ett SIM-kort eller dataabonnemang?",
+   "a": "Nej. LoRaWAN arbetar i olicensierade ISM-band, så det finns inget cellulärt abonnemang per enhet. Du betalar för gatewayer, backhaul och plattformen, inte för varje sensors anslutning."
+  },
+  {
+   "q": "Hur länge håller LoRaWAN-batterier egentligen?",
+   "a": "År, inte månader, men siffran beror på rapporteringsintervall, spridningsfaktor och payloadstorlek. Ett intervall på 15 minuter med liten payload är helt annat än ett intervall på 30 sekunder; räkna alltid om för ditt eget intervall istället för att acceptera rubriksiffran."
+  },
+  {
+   "q": "Är LoRaWAN tillräckligt säkert för fastighetsdata?",
+   "a": "Payloads krypteras med AES-128 med nycklar per enhet, enheter autentiseras vid join, och meddelandeintegritetskontroller avvisar manipulerade ramar. Den praktiska risken är nyckelförvaltning och inlåsning till leverantör, inte radiolagret."
+  },
+  {
+   "q": "Kan en gateway täcka en hel byggnad?",
+   "a": "Ofta ja för sensorer utspridda över våningar, om gatewayen placeras förnuftigt — vanligtvis högt, centralt och borta från schaktet. Det är sändningstidskapaciteten, inte täckningen, som begränsar en tät utbyggnad."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

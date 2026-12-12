@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "fi",
+ "title": "Mikä on paineesta riippumaton venttiili? EPIV selitettynä",
+ "metaTitle": "Mikä on paineesta riippumaton venttiili? EPIV | XINCA",
+ "description": "Paineesta riippumattomat säätöventtiilit yhdistävät mittauksen, säädön, tasapainotuksen ja sulkemisen yhteen yksikköön. Mitä talotekniikan suunnittelijoiden on määriteltävä ja asennettava oikein",
+ "lede": "Tasapainotusventtiilit lisäävät käyttöönoton vaiheen, vikakohdan ja pysyvän painehäviön jokaiseen päätelaitteeseen. Paineesta riippumattomat säätöventtiilit lupaavat poistaa tämän työn. Mutta mitä paineesta riippumattomuus itse asiassa tarkoittaa hydraulisesti, ja mitä suunnittelijan on vielä varmistettava ennen kuin venttiili asennetaan paluulinjaan?",
+ "sections": [
+  {
+   "h2": "Mikä on paineesta riippumaton venttiili?",
+   "p": [
+    "EPIV on elektroninen paineesta riippumaton karakterisoitu säätöventtiili. Se ei ole yksittäinen komponentti vaan kolme yhdessä toimivaa osaa: karakterisoitu säätöventtiili, mittausputki ultraäänivirtausanturilla ja toimilaite. Koska virtausanturi mittaa todellista virtausta, venttiili pitää asetetun virtauksen riippumatta paineenvaihteluista muualla piirissä. Belimon EPIV yhdistää neljä toimintoa yhteen yksikköön: mittaus, säätö, hydroninen tasapainotus ja sulkeminen. Sulkeminen on ilmakuplatiivis tiivis vuotoluokkaan A asti standardin EN 12266-1 mukaisesti, ja esite ilmoittaa 0 % vuodon. Koot vaihtelevat 1/2–2 tuuman NPT-liitännöistä GPM-arvoilla 1,65–100, sekä laipalliset 2,5–6 tuuman rungot 33–793 GPM."
+   ]
+  },
+  {
+   "h2": "Miksi paineesta riippumattomuus on tärkeää",
+   "p": [
+    "Tavanomaisessa piirissä tasapainotusventtiili asetetaan käyttöönotossa antamaan mitoitusvirtaus mitoitusolosuhteissa. Kun paine muuttuu — kun muut päätelaitteet moduloivat — tasapaino siirtyy ja virtaus patterissa ajautuu mukana. Paineesta riippumaton venttiili poistaa ongelman lähteestä. Koska venttiili on paineesta riippumaton, erillistä tasapainotusventtiiliä ei tarvita eikä tasapainotusventtiiliä tarvitse ottaa käyttöön. Tämä poistaa komponentin, häiriintyvän asetuksen ja pysyvän painehäviön piiristä. Se tarkoittaa myös, että määritelty virtaus pysyy järjestelmän muuttuessa, eikä vain hetkellä, jolloin tasapainottaja kuittasi työn."
+   ]
+  },
+  {
+   "h2": "Miten EPIV pitää virtauksen",
+   "p": [
+    "Mittausputken ultraäänivirtausanturi lukee todellista virtausta, ja toimilatie säätää karakterisoitua säätöventtiiliä pitääkseen asetusarvon. Maksimivirtaus voidaan asettaa kentällä alas 25 %:iin nimellisarvosta, joten yksi runkokoko kattaa useita tehtäviä ja varastointi yksinkertaistuu. Virtauskäyrä on yhtäsuuriprosenttinen, vaihdettavissa lineaariseksi, kun lämmönvaihtimella on lineaarinen siirtokäyttäytyminen. Patentoitu lämpötila- ja glykolikompensaatio pitää mittauksen oikeana glykoliseoksilla. Viestintävaihtoehdot ovat BACnet MS/TP, Modbus RTU ja Belimo MP-Bus; väylää voidaan käyttää myös valvontaan, kun venttiiliä ohjataan analogisella signaalilla. Konfigurointi ja diagnostiikka NFC:n ja Belimo Assistant 2 -sovelluksen kautta kattavat tunnistuksen, parametrimuutokset ja käyttötiedot."
+   ]
+  },
+  {
+   "h2": "Mitä on varmistettava asennuspaikalla",
+   "p": [
+    "Paineesta riippumattomuus ei poista asennuskuria. Asenna paluupuolelle, kun mahdollista — Belimo suosittelee sitä tiivisteiden lämpökuorman vähentämiseksi — ja noudata merkittyä virtaussuuntaa poikkeuksetta. Vedenlaadun on täytettävä VDI 2035, keskuslikasuodattimet ovat suositeltavia, ja venttiili on tarkoitettu vain suljettuihin vesijärjestelmiin. Jos nämä tehdään väärin, virtausanturi tai tiivisteet eivät välttämättä toimi määritellysti. 5 vuoden takuu on turva, ei korvaa oikeaa asennusta. Urakoitsijoiden on myös vahvistettava väyläjohdotus ja analogisen signaalin järjestely suunnitteluvaiheessa, jotta valvonta- ja ohjausvastuut ovat selvät ennen kuin venttiili saapuu työmaalle."
+   ]
+  },
+  {
+   "h2": "Milloin paineesta riippumatonta venttiiliä ei pidä käyttää",
+   "p": [
+    "EPIV ei ole yleisratkaisu. Se on tarkoitettu suljettuihin vesijärjestelmiin, joten avoimet tai läpivirtauspiirit ovat sen soveltamisalan ulkopuolella. Vedenlaadun on täytettävä VDI 2035; jos järjestelmän vettä ei voida pitää tämän standardin mukaisena, virtausanturi ja tiivisteet ovat vaarassa. Jos hankkeessa ei tarvita virtausmittausta, väyläviestintää tai kentällä asetettavaa maksimivirtausta, yksinkertaisempi säätöventtiili erillisellä tasapainotusventtiilillä voi olla taloudellisempi valinta. Ja jos suunnittelu perustuu venttiiliin, jota ei asenneta paluupuolelle, tai jos virtaussuuntaa ei voida taata, asennusolosuhteet on ratkaistava ennen EPIV:n määrittelyä."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Mitä paineesta riippumaton tarkoittaa säätöventtiilissä?",
+   "a": "Se tarkoittaa, että venttiili pitää asetetun virtauksensa, vaikka piirin differentiaalipaine muuttuu. Tavanomaisen säätöventtiilin virtaus vaihtelee paineen mukaan, joten tasapainotusventtiili asetetaan käyttöönotossa kompensoimaan. EPIV mittaa todellista virtausta ultraäänanturilla ja säätää venttiiliä asetusarvon ylläpitämiseksi, joten virtaus pysyy mitoitusarvossa muiden päätelaitteiden moduloinnista huolimatta."
+  },
+  {
+   "q": "Korvaako paineesta riippumaton venttiili tasapainotusventtiilin?",
+   "a": "Kyllä. Koska EPIV on paineesta riippumaton, erillistä tasapainotusventtiiliä ei tarvita eikä tasapainotusventtiiliä tarvitse ottaa käyttöön. Tasapainotustoiminto on sisäänrakennettu yksikköön mittauksen, säädön ja sulkemisen rinnalle. Tämä poistaa piiristä komponentin, häiriintyvän asetuksen ja pysyvän painehäviön, samalla kun määritelty virtaus pysyy järjestelmän paineen muuttuessa."
+  },
+  {
+   "q": "Pitääkö EPIV asentaa meno- vai paluupuolelle?",
+   "a": "Belimo suosittelee paluupuolta tiivisteiden lämpökuorman vähentämiseksi. Merkittyä virtaussuuntaa on noudatettava riippumatta siitä, kumpaa puolta käytetään. Paluupuolen asennus on suositus eikä ehdoton sääntö, mutta jos suunnittelu poikkeaa siitä, tiivisteiden lämpövaikutukset on otettava huomioon ennen asennusta."
+  },
+  {
+   "q": "Millaista vedenlaatua paineesta riippumaton venttiili vaatii?",
+   "a": "Vedenlaadun on täytettävä VDI 2035, keskuslikasuodattimet ovat suositeltavia, ja venttiili on tarkoitettu vain suljettuihin vesijärjestelmiin. Nämä vaatimukset suojaavat mittausputken ultraäänivirtausanturia ja tiivisteitä. Oikea vedenkäsittely ja suodattimet ovat osa määrittelyä, eivät valinnainen lisä, eikä 5 vuoden takuu korvaa niitä."
+  },
+  {
+   "q": "Voinko pienentää EPIV:n maksimivirtausta kentällä?",
+   "a": "Kyllä. Maksimivirtaus voidaan asettaa kentällä alas 25 %:iin nimellisarvosta, joten yksi runkokoko kattaa useita tehtäviä. Tämä yksinkertaistaa varastointia ja antaa yhden venttiilirungon palvella eri päätelaitekäyttöjä. Asetus tehdään osana konfigurointia, ja virtauskäyrä on yhtäsuuriprosenttinen, vaihdettavissa lineaariseksi, kun lämmönvaihtimella on lineaarinen siirtokäyttäytyminen."
+  },
+  {
+   "q": "Mitä viestintävaihtoehtoja Belimo EPIV tukee?",
+   "a": "BACnet MS/TP, Modbus RTU ja Belimo MP-Bus ovat tuettuja. Väylää voidaan käyttää myös valvontaan, kun venttiiliä ohjataan analogisella signaalilla, joten hanke voi yhdistää analogisen ohjauksen väyläpohjaiseen valvontaan. Konfigurointi ja diagnostiikka NFC:n ja Belimo Assistant 2 -sovelluksen kautta kattavat tunnistuksen, parametrimuutokset ja käyttötiedot."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "fr",
+ "title": "Vannes de zone motorisées : fonctionnement et cas d'usage",
+ "metaTitle": "Guide des vannes de zone motorisées : TOR vs modulante | XINCA",
+ "description": "Fonctionnement des vannes de zone motorisées, leur commande dans un circuit de chauffage, les pannes courantes et le choix entre vanne TOR et modulante.",
+ "lede": "Une vanne de zone qui reste bloquée ouverte, qui bourdonne ou qui ne démarre pas la pompe peut transformer un simple circuit de chauffage en rappel d'intervention. Comprendre ce que fait une vanne de zone motorisée, comment elle est pilotée et si une version TOR ou modulante convient à la charge évite la plupart de ces problèmes avant l'installation.",
+ "sections": [
+  {
+   "h2": "Rôle d'une vanne de zone motorisée",
+   "p": [
+    "Une vanne de zone motorisée régule le débit d'eau dans une partie d'un circuit de chauffage ou de refroidissement. La Honeywell V4043, par exemple, assure une régulation TOR, à passage direct, de l'eau et se compose d'un moteur d'actionneur et d'un corps de vanne. Sur une vanne TOR, l'actionneur amène la vanne en position totalement ouverte ou totalement fermée en réponse à un contact commuté par un thermostat ou un régulateur. Elle ne se positionne pas en position intermédiaire. Certains modèles, comme certaines unités V8043 5000 conçues pour une eau d'alimentation jusqu'à 300 psi de pression de service, intègrent un interrupteur de fin de course auxiliaire. Cet interrupteur permet de séquencer des équipements auxiliaires, par exemple de démarrer une pompe ou un brûleur uniquement lorsque la vanne est ouverte."
+   ]
+  },
+  {
+   "h2": "Position de la vanne de zone dans le circuit",
+   "p": [
+    "La vanne est installée dans la tuyauterie desservant une zone, de sorte qu'elle isole ou admet le débit vers cette charge plutôt que vers l'ensemble du système. Une vanne à deux voies fait varier le débit traversant la charge ; une vanne à trois voies dévie le débit entre deux trajets. L'actionneur est câblé au thermostat ou au régulateur qui demande de la chaleur, et le corps de vanne est placé sur le départ ou le retour selon la conception. Lorsqu'un interrupteur de fin de course auxiliaire est présent, il est câblé dans le circuit de commande de la pompe ou du brûleur afin que l'équipement ne fonctionne qu'une fois la vanne en position ouverte. Ce séquencement protège la chaudière et la pompe d'un fonctionnement à débit nul contre une vanne fermée."
+   ]
+  },
+  {
+   "h2": "Commande de la vanne",
+   "p": [
+    "Les vannes TOR sont pilotées par un contact commuté issu d'un thermostat ou d'un régulateur, et non par un signal proportionnel. Le contact se ferme, le moteur de l'actionneur ouvre la vanne, et le fin de course confirme la position s'il est présent. Lorsque le contact s'ouvre, l'actionneur ramène la vanne en position fermée. Une vanne modulante est différente : elle reçoit un signal 0-10 V ou similaire et se positionne en positions intermédiaires pour réguler le débit ou la température. Le comportement de l'actionneur en cas de coupure d'alimentation compte aussi. Les actionneurs à rappel par ressort amènent la vanne dans une position définie en cas de coupure d'alimentation ; les actionneurs sans rappel par ressort restent en place. La V4043 dispose d'un levier manuel, ce qui permet de manœuvrer la vanne pendant une coupure d'alimentation ; elle revient ensuite en position automatique au rétablissement du courant."
+   ]
+  },
+  {
+   "h2": "Pannes courantes sur site",
+   "p": [
+    "La plupart des pannes proviennent d'hypothèses de câblage ou du comportement de l'actionneur. Les repères de bornes et les couleurs de fils diffèrent selon les modèles : le schéma de câblage sur l'actionneur fait foi, pas une règle empirique. Une vanne qui ne s'ouvre jamais peut relever d'un problème de contact de commande plutôt que d'un moteur défaillant ; une vanne qui ne démarre jamais la pompe peut avoir un fin de course câblé sur le mauvais circuit. Une vanne qui reste en place après une coupure d'alimentation peut être un modèle sans rappel par ressort qui se comporte comme prévu. Le levier manuel de la V4043 permet de manœuvrer la vanne pendant une coupure d'alimentation, mais la vanne revient en position automatique au rétablissement du courant : ce n'est donc pas un forçage permanent. Vérifiez le schéma avant de condamner l'actionneur."
+   ]
+  },
+  {
+   "h2": "Choisir entre TOR et modulante",
+   "p": [
+    "Choisissez une vanne TOR lorsque la zone nécessite une commande tout ou rien : le thermostat appelle, la vanne s'ouvre, la pompe ou le brûleur est séquencé via le fin de course, et la zone fonctionne au débit de conception. Cela convient à la plupart des zonages domestiques et petits tertiaires. Choisissez une vanne modulante lorsque la charge nécessite un débit ou une température intermédiaire, car elle reçoit un signal 0-10 V ou similaire et se positionne en positions intermédiaires plutôt qu'en tout ouvert ou tout fermé. Décidez ensuite entre deux voies et trois voies : une vanne à deux voies fait varier le débit traversant la charge, une vanne à trois voies dévie le débit entre deux trajets. Enfin, spécifiez un actionneur à rappel par ressort ou sans rappel par ressort selon ce que le système doit faire en cas de coupure d'alimentation."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle est la différence entre une vanne de zone TOR et une vanne modulante ?",
+   "a": "Une vanne TOR est soit totalement ouverte, soit totalement fermée, et est pilotée par un contact commuté issu d'un thermostat ou d'un régulateur. Une vanne modulante reçoit un signal 0-10 V ou similaire et se positionne en positions intermédiaires pour réguler le débit ou la température. La vanne TOR convient au zonage tout ou rien ; la modulante convient aux charges nécessitant une régulation proportionnelle."
+  },
+  {
+   "q": "Comment est commandée une vanne de zone motorisée ?",
+   "a": "Une vanne TOR est pilotée par un contact commuté issu d'un thermostat ou d'un régulateur, et non par un signal proportionnel. Le contact se ferme et l'actionneur ouvre la vanne ; à l'ouverture, un fin de course s'il est présent peut démarrer une pompe ou un brûleur. Lorsque le contact s'ouvre, la vanne revient en position fermée."
+  },
+  {
+   "q": "À quoi sert un interrupteur de fin de course auxiliaire sur une vanne de zone ?",
+   "a": "Un interrupteur de fin de course auxiliaire intégré permet de séquencer des équipements auxiliaires, par exemple de démarrer une pompe ou un brûleur uniquement lorsque la vanne est ouverte. Certains modèles de la série V8043 5000 disposent de cette fonction. Il évite que la pompe ou le brûleur fonctionne contre une vanne fermée."
+  },
+  {
+   "q": "Puis-je ouvrir une vanne de zone manuellement pendant une coupure d'alimentation ?",
+   "a": "La Honeywell V4043 dispose d'un levier manuel, ce qui permet de manœuvrer la vanne pendant une coupure d'alimentation. La vanne revient en position automatique au rétablissement du courant ; le levier manuel sert donc à un fonctionnement temporaire, pas à un forçage permanent. Consultez le schéma de l'actionneur pour la procédure correcte."
+  },
+  {
+   "q": "Faut-il utiliser une vanne de zone à deux voies ou à trois voies ?",
+   "a": "Une vanne à deux voies fait varier le débit traversant la charge ; elle convient donc à une zone simplement activée ou désactivée. Une vanne à trois voies dévie le débit entre deux trajets, ce qui convient aux montages d'inversion ou de déviation. Le choix dépend de la tuyauterie et de ce que la zone doit faire, pas de l'actionneur."
+  },
+  {
+   "q": "Pourquoi le câblage de ma vanne de zone ne correspond-il pas au schéma ?",
+   "a": "Les repères de bornes et les couleurs de fils diffèrent selon les modèles : le schéma de câblage sur l'actionneur fait foi, pas une règle empirique. Câblez toujours selon le schéma fourni avec cet actionneur. Si la vanne ne s'ouvre pas ou ne démarre pas la pompe, vérifiez le contact de commande et le circuit de fin de course avant de remplacer l'actionneur."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

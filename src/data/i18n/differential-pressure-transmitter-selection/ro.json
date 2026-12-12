@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "ro",
+ "title": "Cum să alegeți un transmițător de presiune diferențială",
+ "metaTitle": "Cum să alegeți un transmițător de presiune diferențială | XINCA",
+ "description": "Cum să alegeți și să instalați un transmițător de presiune diferențială: alegerea gamei, montaj, cablare și deriva pentru citiri fiabile pe termen lung.",
+ "lede": "Un transmițător de presiune diferențială este util doar dacă citirea sa rămâne de încredere după instalare. Gama, montajul, cablarea și deriva afectează toate precizia pe termen lung. Acest ghid explică cum să selectați și să instalați un transmițător Series MS Magnesense, astfel încât inginerii de instalații și contractorii să obțină măsurători fiabile timp de ani de zile.",
+ "sections": [
+  {
+   "h2": "Ce măsoară un transmițător de presiune diferențială",
+   "p": [
+    "Series MS Magnesense măsoară presiunea diferențială a aerului și a gazelor compatibile necombustibile. Poate fi configurat și să raporteze viteza aerului, ceea ce îl face util atât pentru verificarea debitului, cât și pentru monitorizarea presiunii. Măsurătoarea reprezintă diferența dintre două porturi de presiune, astfel încât atât partea de înaltă presiune, cât și cea de joasă presiune trebuie conectate corect pentru ca citirea să aibă sens. Racordul de proces este un tub cu diametru interior de 3/16 inch. Carcasa este NEMA 4X (IP66), astfel încât unitatea poate fi instalată în zone care pot fi spălate sau expuse la praf și umezeală. Înțelegerea a ceea ce compară de fapt dispozitivul este primul pas către o citire de încredere."
+   ]
+  },
+  {
+   "h2": "Alegerea gamei potrivite",
+   "p": [
+    "Alegerea gamei determină atât rezoluția, cât și precizia. Series MS oferă game de 0.25, 0.5, 2, 5, 10, 15 și 25 in w.c., plus game de 0.1 in w.c. și 1 in w.c. Precizia este de +/-1% din scala completă pentru gamele de 0.25, 0.5, 2, 5, 10, 15 și 25 in w.c. și de +/-2% pentru gamele de 0.1 in w.c. și 1 in w.c. și pentru toate gamele bidirecționale. Alegeți o gamă în care presiunea normală de operare se situează în partea superioară a intervalului, deoarece precizia este exprimată ca procent din scala completă. O unitate dimensionată mult peste presiunea reală va avea o eroare absolută mai mare. Presiunea maximă de operare este de 1 psi, cu o valoare de rezistență la rupere de 10 psi."
+   ]
+  },
+  {
+   "h2": "Montaj pentru o citire stabilă",
+   "p": [
+    "Montați transmițătorul pe o suprafață verticală cu racordurile orientate în jos. Această orientare împiedică pătrunderea umezelii în porturi sau în intrarea de cablu și menține diafragma verticală, astfel încât gravitația să nu o afecteze. La montajul pe conductă, țineți sonda departe de ventilatoare, colțuri, serpentine de încălzire și răcire și alte echipamente care perturbează presiunea măsurată. Aceste perturbații creează turbulență și diferențiale false pe care nicio calibrare nu le poate corecta. Carcasa este NEMA 4X (IP66), dar această clasificare presupune că unitatea este instalată corect. O locație de montaj necorespunzătoare este unul dintre cele mai frecvente motive pentru care un transmițător pare să deriveze sau să citească incorect."
+   ]
+  },
+  {
+   "h2": "Cablarea corectă a transmițătorului",
+   "p": [
+    "Cablarea depinde de unitatea selectată. Unitățile cu două fire funcționează la 10-35 VDC și au ieșire 4-20 mA; acestea nu trebuie utilizate pe curent alternativ. Unitățile cu trei fire funcționează la 17-36 VDC sau 21.6-33 VAC izolat și au ieșire 0-10 V sau 0-5 V. Confirmați că alimentarea corespunde unității înainte de a aplica tensiunea și mențineți intrarea de cablu orientată în jos ca parte a orientării de montaj. Tipul de ieșire afectează și modul în care semnalul este interpretat de sistemul de management al clădirii. O ieșire cu rădăcină pătrată poate fi selectată pentru tuburi Pitot și senzori de debit similari; aceasta este ceea ce transformă o citire de presiune într-o citire de viteză. Setați modul de ieșire înainte de punerea în funcțiune, astfel încât BAS-ul să primească semnalul așteptat."
+   ]
+  },
+  {
+   "h2": "Menținerea preciziei citirii de-a lungul anilor",
+   "p": [
+    "Stabilitatea este de +/-1% din scala completă pe an, astfel încât o anumită variație în timp este normală. Se recomandă recalibrarea anuală. Ventilarea ambelor porturi la atmosferă și rezeroarea reprezintă verificarea de rutină pe teren. Zero și span se setează cu butoane digitale, iar calibrarea din fabrică este restabilită ținând ambele butoane apăsate timp de aproximativ 4 până la 5 secunde. Timpul de răspuns este o constantă de timp reglabilă pe teren de 0.5 până la 15 secunde, oferind un răspuns de 95% de 1.5 până la 45 de secunde; o constantă de timp mai lungă netezește citirile zgomotoase, dar încetinește răspunsul la modificările reale. Unitatea nu poate fi reparată pe teren, astfel încât, dacă o verificare indică o defecțiune dincolo de rezeroare, înlocuirea este soluția practică."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Ce măsoară un transmițător de presiune diferențială?",
+   "a": "Măsoară diferența dintre două porturi de presiune. Series MS Magnesense măsoară presiunea diferențială a aerului și a gazelor compatibile necombustibile și poate fi configurat să raporteze viteza aerului. Ambele porturi trebuie conectate corect pentru ca citirea să fie relevantă. Racordul de proces este un tub cu diametru interior de 3/16 inch, iar carcasa este NEMA 4X (IP66)."
+  },
+  {
+   "q": "Cum aleg gama pentru un transmițător de presiune diferențială?",
+   "a": "Alegeți o gamă în care presiunea normală de operare se situează în partea superioară a intervalului, deoarece precizia este un procent din scala completă. Series MS oferă game de 0.25, 0.5, 2, 5, 10, 15 și 25 in w.c., plus game de 0.1 in w.c. și 1 in w.c. Precizia este de +/-1% din scala completă pentru majoritatea gamelor și de +/-2% pentru gamele de 0.1 in w.c., 1 in w.c. și toate gamele bidirecționale."
+  },
+  {
+   "q": "Cum trebuie montat un transmițător de presiune diferențială?",
+   "a": "Montați-l pe o suprafață verticală cu racordurile orientate în jos, astfel încât umezeala să nu poată pătrunde în porturi sau în intrarea de cablu și astfel încât diafragma să rămână verticală și gravitația să nu o afecteze. La montajul pe conductă, țineți sonda departe de ventilatoare, colțuri, serpentine de încălzire și răcire și alte echipamente care perturbează presiunea măsurată. Orientarea și locația corecte previn multe defecțiuni aparente de citire."
+  },
+  {
+   "q": "Pot folosi un transmițător cu două fire pe alimentare AC?",
+   "a": "Nu. Unitățile cu două fire funcționează la 10-35 VDC și au ieșire 4-20 mA; acestea nu trebuie utilizate pe curent alternativ. Unitățile cu trei fire funcționează la 17-36 VDC sau 21.6-33 VAC izolat și au ieșire 0-10 V sau 0-5 V. Verificați alimentarea față de unitate înainte de a aplica tensiunea și confirmați tipul de ieșire așteptat de sistemul de management al clădirii, astfel încât semnalul să fie interpretat corect."
+  },
+  {
+   "q": "Cât de des trebuie recalibrat un transmițător de presiune diferențială?",
+   "a": "Se recomandă recalibrarea anuală. Stabilitatea este de +/-1% din scala completă pe an, astfel încât o anumită variație în timp este normală. Ventilarea ambelor porturi la atmosferă și rezeroarea reprezintă verificarea de rutină pe teren. Zero și span se setează cu butoane digitale, iar calibrarea din fabrică este restabilită ținând ambele butoane apăsate timp de aproximativ 4 până la 5 secunde. Unitatea nu poate fi reparată pe teren."
+  },
+  {
+   "q": "Cum obțin o citire de viteză de la un transmițător de presiune diferențială?",
+   "a": "Selectați ieșirea cu rădăcină pătrată. O ieșire cu rădăcină pătrată poate fi selectată pentru tuburi Pitot și senzori de debit similari; aceasta este ceea ce transformă o citire de presiune într-o citire de viteză. Series MS poate fi configurat să raporteze viteza aerului. Setați modul de ieșire înainte de punerea în funcțiune, astfel încât sistemul de management al clădirii să primească semnalul așteptat și să afișeze viteza în loc de presiune."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "fr",
+ "title": "Qu'est-ce qu'une vanne à pression indépendante ? EPIV expliquée",
+ "metaTitle": "Vanne à pression indépendante : EPIV expliquée | XINCA",
+ "description": "Les vannes de régulation à pression indépendante réunissent mesure, régulation, équilibrage et sectionnement en un seul ensemble. Ce que les ingénieurs du bâtiment doivent prescrire et installer correctement.",
+ "lede": "Les vannes d'équilibrage ajoutent une étape de mise en service, un point de défaillance et une perte de charge permanente à chaque terminal. Les vannes de régulation à pression indépendante promettent de supprimer ce travail. Mais que signifie réellement l'indépendance à la pression sur le plan hydraulique, et que doit encore vérifier le prescripteur avant que la vanne ne soit posée sur le retour ?",
+ "sections": [
+  {
+   "h2": "Qu'est-ce qu'une vanne à pression indépendante ?",
+   "p": [
+    "Une EPIV est une vanne de régulation électronique à pression indépendante et à caractéristique définie. Ce n'est pas un composant unique mais trois éléments qui fonctionnent ensemble : une vanne de régulation à caractéristique définie, un tube de mesure équipé d'un capteur de débit ultrasonique et un actionneur. Comme le capteur de débit mesure le débit réel, la vanne maintient le débit de consigne quelles que soient les fluctuations de pression ailleurs dans le circuit. L'EPIV de Belimo réunit quatre fonctions en un seul ensemble : mesure, régulation, équilibrage hydronique et sectionnement. Le sectionnement est étanche aux bulles d'air selon le taux de fuite A de la EN 12266-1, et la brochure annonce 0 % de fuite. Les tailles vont de 1/2 à 2 pouces NPT avec des plages de GPM de 1,65 à 100, et des corps bridés de 2,5 à 6 pouces de 33 à 793 GPM."
+   ]
+  },
+  {
+   "h2": "Pourquoi l'indépendance à la pression est importante",
+   "p": [
+    "Dans un circuit conventionnel, une vanne d'équilibrage est réglée à la mise en service pour assurer le débit de conception aux conditions de conception. Lorsque la pression change — à mesure que d'autres terminaux modulent — cet équilibre se décale et le débit au niveau du serpentin dérive avec lui. Une vanne à pression indépendante élimine ce problème à la source. Comme la vanne est à pression indépendante, il n'y a pas de vanne d'équilibrage séparée ni de mise en service d'une vanne d'équilibrage. Cela supprime un composant, un réglage qui peut être perturbé et une perte de charge permanente dans le circuit. Cela signifie aussi que le débit prescrit est maintenu au fil de l'évolution du système, et non seulement au moment où l'équilibreur a validé la mise en service."
+   ]
+  },
+  {
+   "h2": "Comment l'EPIV maintient le débit",
+   "p": [
+    "Le capteur de débit ultrasonique du tube de mesure lit le débit réel, et l'actionneur ajuste la vanne de régulation à caractéristique définie pour maintenir la consigne. Le débit maximal peut être réglé sur site jusqu'à 25 % du débit nominal, de sorte qu'une seule taille de corps couvre une plage de services et que la gestion du stock est simplifiée. La caractéristique de débit est à pourcentage égal, commutable en linéaire lorsque l'échangeur de chaleur présente un comportement de transfert linéaire. La compensation brevetée de température et de glycol maintient l'exactitude de la mesure avec des mélanges glycolés. Les options de communication sont BACnet MS/TP, Modbus RTU et Belimo MP-Bus ; le bus peut aussi servir à la surveillance tandis que la vanne est pilotée par un signal analogique. La configuration et les diagnostics via NFC et l'application Belimo Assistant 2 couvrent l'identification, les modifications de paramètres et les données de fonctionnement."
+   ]
+  },
+  {
+   "h2": "Ce qu'il faut bien faire sur site",
+   "p": [
+    "L'indépendance à la pression ne dispense pas de la rigueur d'installation. Monter de préférence côté retour — Belimo le recommande pour réduire la charge thermique sur les éléments d'étanchéité — et respecter sans exception le sens d'écoulement indiqué. La qualité de l'eau doit être conforme à la VDI 2035, des filtres centraux sont recommandés, et la vanne est destinée uniquement aux systèmes d'eau fermés. En cas d'erreur sur ces points, le capteur de débit ou les éléments d'étanchéité peuvent ne pas fonctionner comme spécifié. La garantie de 5 ans est un confort, pas un substitut à une installation correcte. Les installateurs doivent également confirmer le câblage du bus et la configuration du signal analogique dès la phase de conception, afin que les responsabilités de surveillance et de régulation soient claires avant l'arrivée de la vanne sur site."
+   ]
+  },
+  {
+   "h2": "Quand ne pas utiliser une vanne à pression indépendante",
+   "p": [
+    "Une EPIV n'est pas universelle. Elle est destinée aux systèmes d'eau fermés, de sorte que les circuits ouverts ou à passage unique sortent de son domaine d'application. La qualité de l'eau doit être conforme à la VDI 2035 ; lorsque l'eau du système ne peut pas être maintenue à cette norme, le capteur de débit et les éléments d'étanchéité sont exposés. Si un projet n'a pas besoin de mesure de débit, de communication par bus ou de réglage sur site du débit maximal, une vanne de régulation plus simple avec une vanne d'équilibrage séparée peut être le choix le plus économique. Et lorsque la conception repose sur une vanne qui n'est pas montée sur le retour, ou lorsque le sens d'écoulement ne peut pas être garanti, les conditions d'installation doivent être résolues avant de prescrire l'EPIV."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que signifie « à pression indépendante » pour une vanne de régulation ?",
+   "a": "Cela signifie que la vanne maintient son débit de consigne même lorsque la pression différentielle dans le circuit change. Le débit d'une vanne de régulation conventionnelle varie avec la pression, c'est pourquoi une vanne d'équilibrage est réglée à la mise en service pour compenser. Une EPIV mesure le débit réel avec un capteur ultrasonique et ajuste la vanne pour maintenir la consigne, de sorte que le débit reste à la valeur de conception à mesure que les autres terminaux modulent."
+  },
+  {
+   "q": "Une vanne à pression indépendante remplace-t-elle une vanne d'équilibrage ?",
+   "a": "Oui. Comme l'EPIV est à pression indépendante, il n'y a pas de vanne d'équilibrage séparée ni de mise en service d'une vanne d'équilibrage. La fonction d'équilibrage est intégrée à l'ensemble aux côtés de la mesure, de la régulation et du sectionnement. Cela supprime un composant du circuit, un réglage qui peut être perturbé et une perte de charge permanente, tout en maintenant le débit prescrit au fil des variations de pression du système."
+  },
+  {
+   "q": "Une EPIV doit-elle être montée sur l'alimentation ou sur le retour ?",
+   "a": "Belimo recommande le côté retour pour réduire la charge thermique sur les éléments d'étanchéité. Le sens d'écoulement indiqué doit être respecté quel que soit le côté utilisé. Le montage côté retour est une recommandation plutôt qu'une règle absolue, mais lorsque la conception s'en écarte, les implications thermiques pour les éléments d'étanchéité doivent être examinées avant l'installation."
+  },
+  {
+   "q": "Quelle qualité d'eau une vanne à pression indépendante exige-t-elle ?",
+   "a": "La qualité de l'eau doit être conforme à la VDI 2035, des filtres centraux sont recommandés, et la vanne est destinée uniquement aux systèmes d'eau fermés. Ces exigences protègent le capteur de débit ultrasonique du tube de mesure et les éléments d'étanchéité. Un traitement d'eau correct et des filtres font partie de la spécification, et non d'une option, et la garantie de 5 ans ne les remplace pas."
+  },
+  {
+   "q": "Puis-je réduire le débit maximal d'une EPIV sur site ?",
+   "a": "Oui. Le débit maximal peut être réglé sur site jusqu'à 25 % du débit nominal, de sorte qu'une seule taille de corps couvre une plage de services. Cela simplifie le stock et permet à un seul corps de vanne de servir différents services de terminal. Le réglage s'effectue dans le cadre de la configuration, et la caractéristique de débit est à pourcentage égal, commutable en linéaire lorsque l'échangeur de chaleur présente un comportement de transfert linéaire."
+  },
+  {
+   "q": "Quelles options de communication l'EPIV de Belimo prend-elle en charge ?",
+   "a": "BACnet MS/TP, Modbus RTU et Belimo MP-Bus sont pris en charge. Le bus peut aussi servir à la surveillance tandis que la vanne est pilotée par un signal analogique, de sorte qu'un projet peut combiner régulation analogique et supervision par bus. La configuration et les diagnostics via NFC et l'application Belimo Assistant 2 couvrent l'identification, les modifications de paramètres et les données de fonctionnement."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

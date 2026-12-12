@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "vi",
+ "title": "LoRaWAN là gì? Hướng dẫn thực tiễn cho kỹ sư tòa nhà",
+ "metaTitle": "LoRaWAN là gì? Hướng dẫn thực tiễn cho tòa nhà | XINCA",
+ "description": "LoRaWAN hoạt động như thế nào, chi phí vận hành ra sao, ưu thế nào so với Wi-Fi và BLE, và cần kiểm tra gì trước khi chỉ định cho một tòa nhà thương mại.",
+ "lede": "LoRaWAN là giao thức mạng diện rộng công suất thấp được thiết kế cho các cảm biến chạy pin gửi lượng dữ liệu nhỏ trên khoảng cách xa. Hướng dẫn này trình bày cách lắp ghép mạng, phạm vi phủ sóng và dung lượng thực tế, và những trường hợp LoRaWAN là lựa chọn sai.",
+ "sections": [
+  {
+   "h2": "Bốn thành phần của một mạng LoRaWAN",
+   "p": [
+    "End node là các cảm biến và bộ điều khiển. Chúng truyền các gói dữ liệu nhỏ theo lịch phát sóng có chu kỳ nhiệm vụ và ngủ trong phần còn lại của vòng đời, đó là lý do một viên pin có thể dùng được nhiều năm.",
+    "Gateway là các bộ thu vô tuyến. Chúng chuyển gói LoRa thành lưu lượng IP và chuyển tiếp lên phía trên. Gateway không giải mã giá trị cảm biến — nó là một cầu nối trong suốt.",
+    "Network server xử lý xác thực, loại bỏ gói trùng lặp, tốc độ dữ liệu thích ứng và định tuyến. Đây là nơi thiết bị được công nhận là hợp lệ và nơi các downlink được lên lịch.",
+    "Application server biến gói dữ liệu thành các chỉ số mà tòa nhà có thể sử dụng: CO₂ tính bằng ppm, nhiệt độ, trạng thái rò rỉ, số lượng người hiện diện. Đây là nơi đặt dashboard, tích hợp BMS hoặc hệ phân tích của bạn."
+   ]
+  },
+  {
+   "h2": "Phạm vi phủ sóng và dung lượng trong thực tế",
+   "p": [
+    "Milesight công bố khoảng 2 km trong điều kiện đô thị dày đặc và lên đến 15 km ở vùng nông thôn có đường ngắm thẳng. Hãy coi đó là các trường hợp tốt nhất. Bê tông, khung thép, lõi thang máy và phòng kỹ thuật tầng hầm đều làm giảm ngân sách đường truyền, và một gateway đặt trong ống kỹ thuật sẽ không phủ được các tầng mà nó được chỉ định.",
+    "Một gateway có thể phục vụ hàng nghìn node, nhưng thời gian phát sóng (airtime) mới là ràng buộc thực sự. Một cảm biến báo cáo mỗi 15 phút có tải rất khác so với một cảm biến báo cáo mỗi 30 giây. Khi thiết kế trở nên chật vật, cách khắc phục thường là tăng chu kỳ báo cáo hoặc thêm gateway thứ hai, chứ không phải dùng ăng-ten lớn hơn."
+   ]
+  },
+  {
+   "h2": "Bảo mật là một phần của giao thức, không phải phần bổ sung",
+   "p": [
+    "LoRaWAN mã hóa gói dữ liệu bằng AES-128 với khóa riêng cho từng thiết bị. Thiết bị tham gia mạng thông qua quy trình join xác thực chúng trước khi có thể gửi dữ liệu ứng dụng, và các kiểm tra toàn vẹn thông điệp ngăn các khung bị can thiệp được chấp nhận. Vật liệu khóa có thể được luân chuyển qua không khí.",
+    "Với người vận hành tòa nhà, điều này quan trọng không phải ở khía cạnh mật mã mà ở câu hỏi mua sắm: ai giữ khóa gốc, và điều gì xảy ra với các cảm biến khi nhà cung cấp nền tảng thay đổi? Hãy hỏi trước khi mua, không phải sau."
+   ]
+  },
+  {
+   "h2": "Nơi LoRaWAN khẳng định vị thế",
+   "p": [
+    "Nó mạnh nhất ở nơi có nhiều thiết bị, phân tán, chạy pin và gửi thông điệp rất nhỏ: cảm biến IAQ và CO₂, đo đếm phụ, phát hiện rò rỉ và ngập nước, cảm biến hiện diện và chỗ ngồi, ghi nhiệt độ chuỗi lạnh, giám sát mức bồn chứa và thùng rác.",
+    "Vì hoạt động trong băng tần ISM không cấp phép, không có hợp đồng SIM cho từng thiết bị và không có phí kết nối định kỳ tại cảm biến. Chi phí nằm ở gateway và nền tảng, đó là lý do LoRaWAN thường thắng trong các dự án từ hàng chục đến hàng nghìn điểm."
+   ]
+  },
+  {
+   "h2": "Nơi nó không phù hợp",
+   "p": [
+    "Nó không phải là phương tiện truyền video, đường ống phân phối firmware, hay bus điều khiển thời gian thực cứng. Nếu bạn cần điều khiển vòng kín dưới một giây, hãy dùng fieldbus có dây. Nếu bạn cần truyền phát hình ảnh camera, hãy dùng Wi-Fi HaLow, Ethernet hoặc 4G/5G.",
+    "Phép thử trung thực: nếu cảm biến có thể chờ một phút cho lần uplink tiếp theo và thông điệp vừa trong vài chục byte, LoRaWAN là ứng viên. Nếu một trong hai câu trả lời là không, thì không phù hợp."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "LoRaWAN là viết tắt của gì?",
+   "a": "Long Range Wide Area Network. Đây là lớp điều khiển truy cập phương tiện được xây dựng trên điều chế vô tuyến LoRa, được chuẩn hóa bởi LoRa Alliance, và được thiết kế cho các thiết bị công suất thấp gửi gói dữ liệu nhỏ trên khoảng cách hàng km."
+  },
+  {
+   "q": "Cảm biến LoRaWAN có thể đạt tới khoảng cách bao xa?",
+   "a": "Milesight công bố khoảng 2 km trong môi trường đô thị và lên đến 15 km ở vùng nông thôn có đường ngắm thẳng. Trong nhà, hãy dự kiến vài tầng cho mỗi gateway trong một tòa nhà thương mại, và lập kế hoạch khảo sát hiện trường thay vì tin vào con số trên datasheet."
+  },
+  {
+   "q": "Cảm biến LoRaWAN có cần thẻ SIM hoặc gói dữ liệu không?",
+   "a": "Không. LoRaWAN hoạt động trong băng tần ISM không cấp phép, nên không có thuê bao di động cho từng thiết bị. Bạn trả tiền cho gateway, backhaul và nền tảng, không phải cho kết nối của từng cảm biến."
+  },
+  {
+   "q": "Pin của cảm biến LoRaWAN thực sự dùng được bao lâu?",
+   "a": "Nhiều năm, không phải nhiều tháng, nhưng con số này phụ thuộc vào chu kỳ báo cáo, spreading factor và kích thước gói dữ liệu. Chu kỳ 15 phút với gói nhỏ rất khác so với chu kỳ 30 giây; hãy luôn tính lại theo chu kỳ của bạn thay vì chấp nhận con số quảng cáo."
+  },
+  {
+   "q": "LoRaWAN có đủ bảo mật cho dữ liệu tòa nhà không?",
+   "a": "Gói dữ liệu được mã hóa bằng AES-128 với khóa riêng cho từng thiết bị, thiết bị xác thực khi join, và các kiểm tra toàn vẹn thông điệp từ chối các khung bị can thiệp. Rủi ro thực tế nằm ở việc lưu giữ khóa và khóa nhà cung cấp, không phải ở lớp vô tuyến."
+  },
+  {
+   "q": "Một gateway có thể phủ toàn bộ tòa nhà không?",
+   "a": "Thường là có đối với các cảm biến phân bố trên các tầng, nếu gateway được đặt hợp lý — thường là cao, ở giữa và tránh xa ống kỹ thuật. Dung lượng thời gian phát sóng, chứ không phải phạm vi phủ sóng, mới là yếu tố giới hạn một triển khai dày đặc."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "belimo-sensor-commissioning-nfc",
+ "locale": "fi",
+ "title": "Belimo-älysensorit: NFC-käyttöönotto selitettynä",
+ "metaTitle": "Belimo-älysensorien NFC-käyttöönotto: mitä tietää | XINCA",
+ "description": "Miten Belimo-huonesensorit käyttävät NFC:tä ja Assistant 2 -sovellusta käyttöönotossa, mitä tilan LED tarkoittaa ja mitkä asetukset päättää ennen virransyöttöä.",
+ "lede": "Huonesensorien käyttöönotto paikan päällä vie aikaa, jota sinulla harvoin on. DIP-kytkimet, virransyöttöjärjestykset ja toistuvat käynnit kasaantuvat. Belimon nykyiset huonesensorit siirtävät tämän työn NFC:hen ja Assistant 2 -sovellukseen, joten asetukset voidaan kirjoittaa ennen laitteen virransyöttöä — ja varmistaa ennen kuin poistut kerroksesta.",
+ "sections": [
+  {
+   "h2": "Mitä NFC-käyttöönotto tarkoittaa Belimon älysensoreilla",
+   "p": [
+    "Belimon huonesensorit otetaan käyttöön NFC:n kautta Belimo Assistant 2 -sovelluksella DIP-kytkimien sijaan. Käytännön ero on siinä, että asetukset voidaan kirjoittaa sensoriin ennen laitteen virransyöttöä. Pidät puhelinta sensorin lähellä, sovellus lukee tai kirjoittaa kokoonpanon, ja laite säilyttää kyseisen kokoonpanon, kunnes se saa virran paikan päällä. Koska fyysisiä kytkimiä ei ole asetettavana, kytkinasennon tulkinnanvaraisuutta ei tarvitse tarkistaa eikä kantta tarvitse irrottaa pelkän parametrin muuttamiseksi. Samassa sovelluksessa myös ohjataan manuaalista nollapistekalibrointia malleilla, jotka sitä tukevat, joten kokoonpano ja kalibrointi ovat yhdessä työkalussa sen sijaan, että ne jakautuisivat laitteiston ja ohjelmiston kesken."
+   ]
+  },
+  {
+   "h2": "Miksi sillä on merkitystä: vähemmän aikaa paikan päällä ja vähemmän paluukäyntejä",
+   "p": [
+    "Käyttöönottoaika kerroksessa kuluu yleensä sekvensseihin, ei itse sensoreihin. DIP-kytkimien kanssa laite on yleensä virransyötettävä ja saatavilla ennen kuin sen voi asettaa, ja mikä tahansa muutos tarkoittaa paluuta laitteelle. NFC-käyttöönotto muuttaa työn järjestystä: asetukset voidaan kirjoittaa ennen sensorin virransyöttöä, joten kokoonpano voidaan tehdä ennen asennusta tai sen aikana virransyötön jälkeen tapahtuvan sijaan. Tämä vähentää käyntejä kattoon tai nousuputkeen ja antaa varmistaa sensorin kokoonpanon sovelluksella kytkinasentojen tulkitsemisen sijaan. Urakoitsijoille, jotka luovuttavat kerroksia vaiheittain, kyky esikonfiguroida laitteet katon ulkopuolella on tärkein ajansäästö."
+   ]
+  },
+  {
+   "h2": "Miten se toimii: sovellus, NFC ja tilan LED",
+   "p": [
+    "Konfiguroit sensorin Belimo Assistant 2 -sovelluksella NFC:n kautta. Sovellus kirjoittaa asetukset, ja laitteen tilan LED kertoo, missä tilassa se on: vihreä tarkoittaa toiminnassa, vilkkuva tarkoittaa ilmoitusta ja sammunut tarkoittaa joko johdotus- tai virtalähdeongelmaa tai sitä, että LED on poistettu käytöstä. Viimeinen kohta on tärkeä vianetsinnässä — sammunut LED ei automaattisesti tarkoita vikaa. Malleilla, jotka kalibroivat nollapisteen itse 12 tunnin välein, rutiini kestää noin 15 sekuntia, joten lyhyt muutos käyttäytymisessä kyseisenä aikana on odotettua eikä vika. Manuaalinen nollapistekalibrointi ohjataan sovelluksessa, kun se on tehtävä tarkoituksella."
+   ]
+  },
+  {
+   "h2": "Mitä pitää saada oikein paikan päällä ennen sensorin virransyöttöä",
+   "p": [
+    "Päätä asetukset ennen laitteen virransyöttöä, koska se on NFC:n tarjoama etu. Varmista tarvitsemasi alue- ja lähtökokoonpano, ja nykyisellä differentiaalipaineen ilmasensorialustalla huomioi, että alueet ovat vapaasti skaalattavissa, tilavuusvirta lasketaan ja analogialähdöt ovat konfiguroitavissa 1 V:n ja 1 mA:n askelin. Varmista väyläprotokolla — uuden alustan sensorit tukevat BACnet MS/TP-, Modbus RTU- ja Belimo MP-Bus -protokollia — jotta laite vastaa verkkoa, johon se liittyy. Päätä, onko NFC poistettava pysyvästi käytöstä tietoturvakriittisessä rakennuksessa; sovellus vahvistaa toistuvasti, koska käytöstä poistaminen on peruuttamatonta. Suunnittele lopuksi itsekalibrointiaika malleilla, jotka nollaavat 12 tunnin välein."
+   ]
+  },
+  {
+   "h2": "Milloin NFC-käyttöönottoa ei kannata käyttää",
+   "p": [
+    "On tapauksia, joissa NFC-käyttöönotto ei ole oikea valinta. Jos rakennus on tietoturvakriittinen, NFC voidaan poistaa pysyvästi käytöstä — ja koska toimenpide on peruuttamaton ja sovellus vahvistaa toistuvasti, se on päätös, joka tehdään tarkoituksella kokoonpanovaiheessa, ei jotain, mitä perutaan myöhemmin. Jos NFC on poistettu käytöstä, suunnittele, miten laite konfiguroidaan ja huolletaan ilman sitä. Käsittele myös tilan LEDiä huolella: koska sammunut voi tarkoittaa, että LED on poistettu käytöstä eikä vikaa, älä luota pelkkään sammuneeseen LEDiin diagnoosina. Ja kun malli kalibroi nollapisteensä itse 12 tunnin välein noin 15 sekunnin ajan, ajoita tarkastukset niin, ettei rutiinia tulkita virheellisesti epävakaudeksi."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Voidaanko Belimon huonesensorit konfiguroida ennen niiden virransyöttöä?",
+   "a": "Kyllä. Belimon huonesensorit otetaan käyttöön NFC:n kautta Belimo Assistant 2 -sovelluksella DIP-kytkimien sijaan, ja asetukset voidaan kirjoittaa ennen laitteen virransyöttöä. Näin sensorit voidaan konfiguroida ennen asennusta tai sen aikana sen sijaan, että odotettaisiin virransyöttöä, mikä vähentää käyntejä katto- ja nousuputkisijainteihin ja antaa varmistaa kokoonpanon sovelluksessa."
+  },
+  {
+   "q": "Mitä Belimo-sensorin tilan LED tarkoittaa?",
+   "a": "Tilan LED näyttää laitteen tilan: vihreä tarkoittaa toiminnassa, vilkkuva tarkoittaa ilmoitusta ja sammunut tarkoittaa joko johdotus- tai virtalähdeongelmaa tai sitä, että LED on poistettu käytöstä. Koska sammunut voi tarkoittaa, että LED on tarkoituksella poistettu käytöstä, sammunut LED ei yksinään todista viasta — tarkista virta ja johdotus ennen kuin oletat sensorin vioittuneen."
+  },
+  {
+   "q": "Voidaanko NFC poistaa käytöstä Belimo-sensoreissa?",
+   "a": "Kyllä. NFC voidaan poistaa pysyvästi käytöstä tietoturvakriittisissä rakennuksissa. Belimo Assistant 2 -sovellus vahvistaa toistuvasti ennen toimenpidettä, koska käytöstä poistaminen on peruuttamatonta. Käsittele sitä kokoonpanovaiheen päätöksenä: kun NFC on pois päältä, tarvitset toisen suunnitelman kyseisen laitteen konfigurointiin ja huoltoon, joten varmista vaatimus ennen kuin poistat sen käytöstä."
+  },
+  {
+   "q": "Kuinka usein Belimo-sensorit kalibroivat nollapisteen itse?",
+   "a": "Jotkin mallit kalibroivat nollapisteen itse 12 tunnin välein, ja rutiini kestää noin 15 sekuntia. Lyhyt muutos käyttäytymisessä kyseisenä aikana on odotettua. Myös manuaalinen nollapistekalibrointi on saatavilla, ja sitä ohjataan Belimo Assistant 2 -sovelluksessa, joten voit suorittaa sen tarkoituksella tarvittaessa sen sijaan, että odottaisit automaattista rutiinia."
+  },
+  {
+   "q": "Mitä protokollia uuden Belimo-alustan sensorit tukevat?",
+   "a": "Uuden alustan sensorit tukevat BACnet MS/TP-, Modbus RTU- ja Belimo MP-Bus -protokollia. Varmista tarvitsemasi protokolla ennen sensorin virransyöttöä, jotta laite vastaa verkkoa, johon se liittyy. Nykyisellä differentiaalipaineen ilmasensorialustalla alueet ovat vapaasti skaalattavissa, tilavuusvirta lasketaan ja analogialähdöt ovat konfiguroitavissa 1 V:n ja 1 mA:n askelin."
+  },
+  {
+   "q": "Mitä minun pitäisi päättää ennen Belimo-sensorin virransyöttöä?",
+   "a": "Päätä alue- ja lähtökokoonpano, väyläprotokolla (BACnet MS/TP, Modbus RTU tai Belimo MP-Bus) ja se, onko NFC poistettava pysyvästi käytöstä tietoturvakriittisessä rakennuksessa — muistaen, että käytöstä poistaminen on peruuttamatonta ja sovellus vahvistaa toistuvasti. Suunnittele myös itsekalibrointiaika malleilla, jotka nollaavat 12 tunnin välein noin 15 sekunnin ajan."
+  }
+ ],
+ "videoId": "KMI-Wb-B6Cc",
+ "videoTitle": "Webinar: How Belimo's Smart Sensors Revolutionize Installation and Building Control",
+ "videoDuration": "PT54M08S",
+ "videoUpload": "2025-12-12",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo sensors product documentation",
+   "url": "https://www.belimo.com/us/en_US/products/sensors",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "Belimo Assistant 2 app documentation",
+   "url": "https://www.belimo.com/us/en_US/products/software",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Belimo sensors and NFC commissioning",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

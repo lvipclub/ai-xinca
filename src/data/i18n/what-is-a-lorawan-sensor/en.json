@@ -1,0 +1,97 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "en",
+ "title": "What Is a LoRaWAN Sensor? Classes, Batteries and What It Actually Measures",
+ "metaTitle": "What Is a LoRaWAN Sensor? Classes and Batteries | XINCA",
+ "description": "What makes a sensor LoRaWAN rather than just wireless, how device classes A, B and C differ, and how reporting interval drives battery life.",
+ "lede": "A LoRaWAN sensor is a battery-powered end device that measures something in the physical world and sends it as a small encrypted payload to a gateway. The radio is only half the story — the device class, the reporting interval and the commissioning method decide whether it works in your building.",
+ "sections": [
+  {
+   "h2": "What makes a sensor LoRaWAN",
+   "p": [
+    "Three things: a LoRa radio, a LoRaWAN protocol stack (join, encryption, frame counters, adaptive data rate), and a payload definition that the application server understands. A device with a LoRa radio but a proprietary protocol is not LoRaWAN, even if the marketing says LoRa.",
+    "The payload definition matters more than buyers expect. Two sensors from two vendors can both be LoRaWAN and still require different decoders at the server, which is why the gateway choice is usually less consequential than the platform choice."
+   ]
+  },
+  {
+   "h2": "Device classes: A, B and C",
+   "p": [
+    "Class A is the default and the cheapest in energy. The device transmits, then listens briefly at two scheduled windows. Everything else is initiated by the device, so downlinks wait until the next uplink.",
+    "Class B adds scheduled receive windows beaconed by the gateway, which gives predictable downlink latency at some battery cost. Class C keeps the receiver open almost continuously — mains-powered devices only, and the right choice when you need fast commands.",
+    "Most building sensors are Class A. If a design needs sub-minute command response, that is a specification signal: either accept a longer interval or move to a powered device."
+   ]
+  },
+  {
+   "h2": "What they measure",
+   "p": [
+    "The common building set is temperature and humidity, CO₂, TVOC and PM2.5 for indoor air quality; contact state for doors and windows; leak detection; ultrasonic or radar level for tanks and bins; occupancy and people counting; current and voltage for energy monitoring; soil moisture and weather for exteriors.",
+    "Sampling rate and reporting rate are separate settings. A sensor may sample every minute and still report every 15, which is how it catches a spike without paying the airtime cost of transmitting every sample."
+   ]
+  },
+  {
+   "h2": "Commissioning is where projects stall",
+   "p": [
+    "A LoRaWAN sensor has to be joined, given a reporting interval, and mapped to a location in the platform. On a 200-sensor fit-out, the difference between a device with NFC or Bluetooth provisioning and one that needs a serial cable is measured in days.",
+    "Check three things before ordering: can the device be provisioned from a phone, does the vendor publish the payload decoder, and can keys be exported so you are not stranded if the platform changes."
+   ]
+  },
+  {
+   "h2": "Battery life is a design decision, not a product spec",
+   "p": [
+    "Published battery figures assume a reporting interval. Halve the interval and you roughly double the energy per day; raise the spreading factor for better range and each message costs more airtime. The datasheet number is a starting point, not a promise.",
+    "For a building, the practical approach is to fix the interval the use case actually needs — 15 minutes is common for IAQ, 60 minutes for level monitoring — then size the battery from that, and treat any sensor that cannot make five years at that interval as a maintenance item with a cost."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is a LoRaWAN sensor the same as a LoRa sensor?",
+   "a": "No. LoRa is the radio modulation; LoRaWAN is the network protocol on top of it. A device can use LoRa without speaking LoRaWAN, and then it will not join a standard network server."
+  },
+  {
+   "q": "What is the difference between Class A, B and C?",
+   "a": "Class A listens only after it transmits — lowest power, most sensors. Class B adds beaconed receive windows for predictable downlinks. Class C keeps the receiver open and is for mains-powered devices that need fast commands."
+  },
+  {
+   "q": "How often should a LoRaWAN sensor report?",
+   "a": "Match the interval to the consequence of a missed event. IAQ and occupancy commonly use 5 to 15 minutes; level, leak and cold-chain often use 30 to 60 minutes with threshold-triggered alarms in between."
+  },
+  {
+   "q": "Do I need a gateway per sensor type?",
+   "a": "No. One gateway serves all LoRaWAN sensors in range regardless of vendor, provided the network server can decode their payloads. Vendor-specific gateways that only accept their own sensors defeat the point."
+  },
+  {
+   "q": "Can a LoRaWAN sensor talk to a BMS?",
+   "a": "Yes, indirectly. The application server or platform exposes the values over BACnet, Modbus, MQTT or an API, and the BMS reads them there. The sensor itself never speaks BACnet."
+  },
+  {
+   "q": "What should I check before buying 200 of them?",
+   "a": "Phone-based provisioning, a published payload decoder, exportable keys, a stated battery life at your actual interval, and whether the enclosure rating matches the room it is going into."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "label": "LoRa Alliance — About LoRaWAN (device classes)",
+   "url": "https://lora-alliance.org/about-lorawan/",
+   "publisher": "LoRa Alliance"
+  },
+  {
+   "label": "Milesight EM300-TH Temperature & Humidity Sensor datasheet (PDF)",
+   "url": "https://resource.milesight.com/milesight/iot/document/em300-th-datasheet-en.pdf",
+   "publisher": "Milesight"
+  },
+  {
+   "label": "Milesight WS302 Light & Temperature Sensor datasheet (PDF)",
+   "url": "https://resource.milesight.com/milesight/iot/document/ws302-datasheet-en.pdf",
+   "publisher": "Milesight"
+  }
+ ],
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

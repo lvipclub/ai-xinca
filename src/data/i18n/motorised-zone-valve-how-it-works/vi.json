@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "vi",
+ "title": "Van vùng điều khiển bằng động cơ: Nguyên lý hoạt động và khi nào nên dùng",
+ "metaTitle": "Hướng dẫn van vùng: Hai vị trí vs điều biến | XINCA",
+ "description": "Nguyên lý hoạt động của van vùng điều khiển bằng động cơ, cách điều khiển trong mạch sưởi, các lỗi thường gặp và cách chọn giữa van hai vị trí và van điều biến.",
+ "lede": "Một van vùng bị kẹt mở, kêu ù hoặc không khởi động được bơm có thể biến một mạch sưởi đơn giản thành một cuộc gọi bảo hành. Hiểu rõ van vùng điều khiển bằng động cơ làm gì, được đóng cắt như thế nào và liệu bộ hai vị trí hay bộ điều biến phù hợp với tải sẽ ngăn được hầu hết các vấn đề này trước khi lắp đặt.",
+ "sections": [
+  {
+   "h2": "Van vùng điều khiển bằng động cơ làm gì",
+   "p": [
+    "Van vùng điều khiển bằng động cơ điều tiết dòng nước qua một nhánh của mạch sưởi hoặc làm mát. Ví dụ, Honeywell V4043 cung cấp điều khiển hai vị trí, thẳng dòng cho nước và bao gồm một động cơ cơ cấu chấp hành cùng một thân van. Ở van hai vị trí, cơ cấu chấp hành dẫn động van mở hoàn toàn hoặc đóng hoàn toàn theo tiếp điểm đóng cắt từ bộ điều nhiệt hoặc bộ điều khiển. Van không dừng ở vị trí trung gian. Một số model, như một số thiết bị thuộc dòng V8043 5000 được định mức cho nước cấp đến áp suất làm việc 300 psi, có tích hợp công tắc hành trình phụ. Công tắc này cho phép điều phối thiết bị phụ trợ, ví dụ chỉ khởi động bơm hoặc đầu đốt sau khi van đã mở."
+   ]
+  },
+  {
+   "h2": "Vị trí van vùng trong mạch",
+   "p": [
+    "Van được lắp trong đường ống phục vụ một vùng, do đó nó cô lập hoặc cho phép dòng chảy đến tải đó thay vì toàn bộ hệ thống. Van hai ngả thay đổi lưu lượng qua tải; van ba ngả chuyển hướng dòng chảy giữa hai đường. Cơ cấu chấp hành được đấu dây với bộ điều nhiệt hoặc bộ điều khiển yêu cầu gia nhiệt, và thân van nằm trên đường cấp hoặc đường hồi theo yêu cầu thiết kế. Khi có công tắc hành trình phụ, nó được đấu vào mạch điều khiển của bơm hoặc đầu đốt để thiết bị chỉ chạy sau khi van đã đạt vị trí mở. Việc điều phối này bảo vệ nồi hơi và bơm khỏi chạy không tải khi van đóng."
+   ]
+  },
+  {
+   "h2": "Cách điều khiển van",
+   "p": [
+    "Van hai vị trí được dẫn động bằng tiếp điểm đóng cắt từ bộ điều nhiệt hoặc bộ điều khiển, không phải bằng tín hiệu tỷ lệ. Khi tiếp điểm đóng, động cơ cơ cấu chấp hành mở van, và công tắc hành trình xác nhận vị trí nếu có. Khi tiếp điểm mở, cơ cấu chấp hành đưa van về vị trí đóng. Van điều biến thì khác: nó nhận tín hiệu 0-10 V hoặc tương tự và dừng ở các vị trí trung gian để điều khiển lưu lượng hoặc nhiệt độ. Hành vi của cơ cấu chấp hành khi mất điện cũng quan trọng. Cơ cấu chấp hành hồi vị bằng lò xo đưa van về vị trí xác định khi mất điện; cơ cấu chấp hành không hồi vị bằng lò xo giữ nguyên vị trí. V4043 có tay mở bằng cơ, nên có thể vận hành van khi mất điện và van trở về vị trí tự động khi có điện lại."
+   ]
+  },
+  {
+   "h2": "Những sự cố thường gặp tại công trường",
+   "p": [
+    "Hầu hết lỗi đều bắt nguồn từ giả định về đấu dây hoặc hành vi của cơ cấu chấp hành. Ký hiệu đầu cực và màu dây khác nhau giữa các model, nên sơ đồ đấu dây trên cơ cấu chấp hành là căn cứ, không phải kinh nghiệm phỏng đoán. Van không bao giờ mở có thể là vấn đề tiếp điểm điều khiển chứ không phải động cơ hỏng; van không bao giờ khởi động bơm có thể do công tắc hành trình đấu nhầm mạch. Van giữ nguyên vị trí sau khi mất điện có thể là bộ không hồi vị bằng lò xo hoạt động đúng thiết kế. Tay mở bằng cơ trên V4043 cho phép vận hành khi mất điện, nhưng van trở về vị trí tự động khi có điện lại, nên đây không phải là chế độ ghi đè vĩnh viễn. Hãy kiểm tra sơ đồ trước khi kết luận cơ cấu chấp hành hỏng."
+   ]
+  },
+  {
+   "h2": "Chọn giữa hai vị trí và điều biến",
+   "p": [
+    "Chọn van hai vị trí khi vùng cần điều khiển bật/tắt: bộ điều nhiệt yêu cầu, van mở, bơm hoặc đầu đốt được điều phối qua công tắc hành trình, và vùng chạy ở lưu lượng thiết kế. Điều này phù hợp với hầu hết các hệ thống phân vùng dân dụng và thương mại nhỏ. Chọn van điều biến khi tải cần điều khiển lưu lượng hoặc nhiệt độ trung gian, vì nó nhận tín hiệu 0-10 V hoặc tương tự và dừng ở các vị trí trung gian thay vì mở hoàn toàn hoặc đóng hoàn toàn. Sau đó quyết định hai ngả hay ba ngả: van hai ngả thay đổi lưu lượng qua tải, van ba ngả chuyển hướng dòng chảy giữa hai đường. Cuối cùng, chỉ định cơ cấu chấp hành hồi vị bằng lò xo hoặc không hồi vị bằng lò xo tùy theo yêu cầu của hệ thống khi mất điện."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Sự khác biệt giữa van vùng hai vị trí và van vùng điều biến là gì?",
+   "a": "Van hai vị trí hoặc mở hoàn toàn hoặc đóng hoàn toàn và được dẫn động bằng tiếp điểm đóng cắt từ bộ điều nhiệt hoặc bộ điều khiển. Van điều biến nhận tín hiệu 0-10 V hoặc tương tự và dừng ở các vị trí trung gian để điều khiển lưu lượng hoặc nhiệt độ. Hai vị trí phù hợp với phân vùng bật/tắt; điều biến phù hợp với tải cần điều khiển tỷ lệ."
+  },
+  {
+   "q": "Van vùng điều khiển bằng động cơ được điều khiển như thế nào?",
+   "a": "Van hai vị trí được dẫn động bằng tiếp điểm đóng cắt từ bộ điều nhiệt hoặc bộ điều khiển, không phải tín hiệu tỷ lệ. Khi tiếp điểm đóng, cơ cấu chấp hành mở van; khi mở, công tắc hành trình nếu có thể khởi động bơm hoặc đầu đốt. Khi tiếp điểm mở, van trở về vị trí đóng."
+  },
+  {
+   "q": "Công tắc hành trình phụ trên van vùng có tác dụng gì?",
+   "a": "Công tắc hành trình phụ tích hợp cho phép điều phối thiết bị phụ trợ, ví dụ chỉ khởi động bơm hoặc đầu đốt sau khi van đã mở. Một số model thuộc dòng V8043 5000 có tính năng này. Nó ngăn bơm hoặc đầu đốt chạy khi van đóng."
+  },
+  {
+   "q": "Tôi có thể mở van vùng bằng tay khi mất điện không?",
+   "a": "Honeywell V4043 có tay mở bằng cơ, nên có thể vận hành van khi mất điện. Van trở về vị trí tự động khi có điện lại, nên tay mở bằng cơ chỉ dùng để vận hành tạm thời, không phải ghi đè vĩnh viễn. Hãy kiểm tra sơ đồ cơ cấu chấp hành để biết quy trình đúng."
+  },
+  {
+   "q": "Tôi nên dùng van vùng hai ngả hay ba ngả?",
+   "a": "Van hai ngả thay đổi lưu lượng qua tải, nên phù hợp với vùng chỉ cần bật hoặc tắt. Van ba ngả chuyển hướng dòng chảy giữa hai đường, phù hợp với bố trí chuyển đổi hoặc chuyển hướng. Việc lựa chọn phụ thuộc vào đường ống và yêu cầu của vùng, không phụ thuộc vào cơ cấu chấp hành."
+  },
+  {
+   "q": "Tại sao đấu dây van vùng của tôi không khớp với sơ đồ?",
+   "a": "Ký hiệu đầu cực và màu dây khác nhau giữa các model, nên sơ đồ đấu dây trên cơ cấu chấp hành là căn cứ, không phải kinh nghiệm phỏng đoán. Luôn đấu dây theo sơ đồ đi kèm với cơ cấu chấp hành đó. Nếu van không mở hoặc không khởi động bơm, hãy kiểm tra tiếp điểm điều khiển và mạch công tắc hành trình trước khi thay cơ cấu chấp hành."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

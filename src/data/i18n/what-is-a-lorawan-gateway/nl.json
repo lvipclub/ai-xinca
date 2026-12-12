@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "nl",
+ "title": "Wat is een LoRaWAN-gateway? Dekking, capaciteit en plaatsing",
+ "metaTitle": "Wat is een LoRaWAN-gateway? Dekking en capaciteit | XINCA",
+ "description": "Een LoRaWAN-gateway is een radio-naar-IP-brug, geen controller. Wat hij doet, hoeveel nodes hij aankan, welke backhaul je kiest en waar je hem monteert.",
+ "lede": "Een LoRaWAN-gateway ontvangt LoRa-pakketten van sensoren en stuurt ze via IP door naar een netwerkserver. Hij decodeert je sensorwaarden niet, slaat geen historie op en is geen controller — juist dat onderscheid bepaalt of je een werkend netwerk krijgt of een supportticket.",
+ "sections": [
+  {
+   "h2": "Een brug, geen brein",
+   "p": [
+    "De gateway draait een packet forwarder. Hij luistert op de LoRa-kanalen, verpakt elk ontvangen frame in een UDP- of MQTT-bericht en stuurt het upstream. Alle intelligentie — apparaatauthenticatie, verwijderen van duplicaten, adaptive data rate, downlink-planning — zit in de netwerkserver.",
+    "Daarom kan één gateway sensoren van meerdere leveranciers tegelijk bedienen, en daarom hoef je sensoren niet opnieuw te provisioneren als je een gateway vervangt. Als een leverancier zegt dat zijn gateway verplicht is voor zijn sensoren, vraag dan wat er met het pakketformaat gebeurt zodra je van gateway wisselt."
+   ]
+  },
+  {
+   "h2": "Dekking: wat het getal op de doos betekent",
+   "p": [
+    "Dekkingscijfers uit datasheets gaan uit van line of sight. In een gebouw is de relevante vraag hoeveel verdiepingen en hoeveel beton er tussen sensor en antenne zitten. Een gateway in een schachtkast presteert slechter dan een gateway hoog in een plafond in de gang, ook met identieke hardware.",
+    "Voor een typische commerciële verdieping is één indoor gateway per twee tot vier verdiepingen een realistisch uitgangspunt, bevestigd door een site survey met een testnode en niet alleen door berekening."
+   ]
+  },
+  {
+   "h2": "Capaciteit is airtime, niet het aantal nodes",
+   "p": [
+    "Leveranciers noemen duizenden nodes per gateway. Dat getal gaat ervan uit dat elke node weinig en kort zendt. Honderd sensoren die elke 30 seconden rapporteren verzadigen een gateway die moeiteloos duizend sensoren met een uurinterval aankan.",
+    "Duty-cycle-regels in ongelicenseerde banden beperken bovendien hoe vaak een apparaat mag zenden. Voelt een ontwerp krap, controleer dan de totale airtime voordat je een tweede gateway koopt — vaak is het rapportage-interval de echte boosdoener."
+   ]
+  },
+  {
+   "h2": "Backhaul, voeding en behuizing",
+   "p": [
+    "Indoor gateways gebruiken meestal PoE met Ethernet-backhaul. Outdoor gateways zijn IP67 en bieden soms Ethernet, 4G of beide, wat van belang is op daken, in parkeergarages en op locaties zonder datapunt.",
+    "Heb je 4G nodig voor de gateway, behandel dat dan als een apart abonnement en een apart storingsscenario: een gateway die zijn cellular backhaul verliest, ziet er precies hetzelfde uit als een gateway zonder sensoren in bereik, tot je de uplink-status controleert."
+   ]
+  },
+  {
+   "h2": "Gateway, router, netwerkserver",
+   "p": [
+    "Een LoRaWAN-gateway is geen cellular router, en een router is geen gateway. Veel locaties hebben beide nodig: een gateway om de sensoren te horen, en een router om dat verkeer naar internet te krijgen als er geen vaste lijn is.",
+    "De gateway is ook niet de netwerkserver. Host je zelf, dan draai je de server zelf; gebruik je een leveranciersplatform, dan is de server van hen. De gateway is het uitwisselbare onderdeel daartussen."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hoeveel sensoren kan één LoRaWAN-gateway aan?",
+   "a": "Leveranciers noemen duizenden, maar de echte limiet is de totale airtime. Duizend sensoren met een uurinterval is comfortabel; honderd die elke 30 seconden rapporteren niet. Dimensioneer op airtime, niet op het node-aantal uit de kop."
+  },
+  {
+   "q": "Heb ik een gateway van hetzelfde merk als mijn sensoren nodig?",
+   "a": "Nee. Een LoRaWAN-gateway stuurt elk LoRaWAN-frame door dat hij ontvangt. Wat moet kloppen is de payload-decoder op de netwerkserver; dat is een platformkwestie, geen gatewaykwestie."
+  },
+  {
+   "q": "Waar moet een gateway binnenshuis gemonteerd worden?",
+   "a": "Hoog, centraal en vrij van metaal — een plafond in de gang of een hoge wand werkt beter dan een schachtkast. Antennehoogte en obstructies wegen zwaarder dan het opgegeven bereik van de gateway."
+  },
+  {
+   "q": "Indoor- of outdoor-gateway?",
+   "a": "Indoor voor verdiepingen en techniekruimten; IP67 outdoor wanneer het dekkingsgebied daken, parkeergarages, terreinen of afgelegen locaties omvat. Outdoor-units kosten meestal meer en vragen overspanningsbeveiliging en een montagekit."
+  },
+  {
+   "q": "Kan een gateway zonder internet werken?",
+   "a": "Hij kan frames blijven ontvangen, maar er bereikt niets de applicatieserver, dus er wordt niets opgeslagen of gealarmeerd. Heeft de locatie geen vaste lijn, kies dan een gateway met 4G-backhaul en monitor de uplink."
+  },
+  {
+   "q": "Hoeveel gateways heeft een gebouw nodig?",
+   "a": "Begin met één per twee tot vier verdiepingen voor een typische commerciële inrichting en voer daarna een survey uit. Dicht beton, techniekruimten in de kelder en liftkernen verhogen dat aantal elk."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

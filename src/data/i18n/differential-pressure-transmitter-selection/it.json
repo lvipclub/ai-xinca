@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "it",
+ "title": "Come scegliere un trasmettitore di pressione differenziale",
+ "metaTitle": "Come scegliere un trasmettitore di pressione differenziale | XINCA",
+ "description": "Come scegliere e installare un trasmettitore di pressione differenziale: selezione del campo, montaggio, cablaggio e deriva per letture affidabili nel tempo.",
+ "lede": "Un trasmettitore di pressione differenziale è utile solo se la sua lettura rimane affidabile dopo l'installazione. Campo, montaggio, cablaggio e deriva influenzano tutti la precisione a lungo termine. Questa guida spiega come selezionare e installare un trasmettitore Series MS Magnesense affinché progettisti e installatori di impianti edili ottengano misurazioni affidabili per anni.",
+ "sections": [
+  {
+   "h2": "Cosa misura un trasmettitore di pressione differenziale",
+   "p": [
+    "Il Series MS Magnesense misura la pressione differenziale di aria e gas compatibili non combustibili. Può anche essere impostato per riportare la velocità dell'aria, il che lo rende utile sia per la verifica della portata sia per il monitoraggio della pressione. La misurazione è la differenza tra due porte di pressione, quindi sia il lato alto sia il lato basso devono essere collegati correttamente perché la lettura abbia significato. La connessione di processo è un tubo con ID da 3/16 di pollice. L'involucro è NEMA 4X (IP66), quindi l'unità può essere installata in aree che possono essere lavate o esposte a polvere e umidità. Comprendere cosa confronta effettivamente il dispositivo è il primo passo verso una lettura affidabile."
+   ]
+  },
+  {
+   "h2": "Selezionare il campo corretto",
+   "p": [
+    "La selezione del campo determina sia la risoluzione sia la precisione. Il Series MS offre campi da 0.25, 0.5, 2, 5, 10, 15 e 25 in w.c., oltre a campi da 0.1 in w.c. e 1 in w.c. La precisione è +/-1% del fondo scala sui campi da 0.25, 0.5, 2, 5, 10, 15 e 25 in w.c., e +/-2% sui campi da 0.1 in w.c. e 1 in w.c. e su tutti i campi bidirezionali. Scegliere un campo in cui la pressione operativa normale ricada nella parte superiore dello span, perché la precisione è espressa come percentuale del fondo scala. Un'unità dimensionata molto al di sopra della pressione effettiva avrà un errore assoluto maggiore. La pressione operativa massima è 1 psi, con una pressione di scoppio di 10 psi."
+   ]
+  },
+  {
+   "h2": "Montaggio per una lettura stabile",
+   "p": [
+    "Montare il trasmettitore su una superficie verticale con i collegamenti rivolti verso il basso. Questo orientamento impedisce all'umidità di entrare nelle porte o nell'ingresso del cavo e mantiene il diaframma verticale in modo che la gravità non lo influenzi. Nel montaggio su canale, tenere la sonda lontana da ventilatori, angoli, batterie di riscaldamento e raffreddamento e altre apparecchiature che disturbano la pressione misurata. Tali disturbi creano turbolenza e differenziali falsi che nessuna calibrazione può correggere. L'involucro è NEMA 4X (IP66), ma tale classificazione presuppone che l'unità sia installata correttamente. Una posizione di montaggio scadente è una delle cause più comuni per cui un trasmettitore sembra derivare o leggere in modo errato."
+   ]
+  },
+  {
+   "h2": "Cablaggio corretto del trasmettitore",
+   "p": [
+    "Il cablaggio dipende dall'unità selezionata. Le unità a due fili richiedono 10-35 VDC ed emettono 4-20 mA; non devono essere utilizzate in AC. Le unità a tre fili richiedono 17-36 VDC o 21.6-33 VAC isolati ed emettono 0-10 V o 0-5 V. Verificare che l'alimentazione corrisponda all'unità prima di applicare tensione e mantenere l'ingresso del cavo rivolto verso il basso come parte dell'orientamento di montaggio. Il tipo di uscita influisce anche su come il segnale viene interpretato dal sistema di gestione dell'edificio. È possibile selezionare un'uscita a radice quadrata per tubi di Pitot e sensori di portata simili; è questo che trasforma una lettura di pressione in una lettura di velocità. Impostare la modalità di uscita prima della messa in servizio in modo che il BAS riceva il segnale atteso."
+   ]
+  },
+  {
+   "h2": "Mantenere la lettura accurata nel corso degli anni",
+   "p": [
+    "La stabilità è +/-1% del fondo scala all'anno, quindi un certo cambiamento nel tempo è normale. Si suggerisce una ricalibrazione annuale. Sfiatare entrambe le porte in atmosfera e riazzerare è il controllo di routine sul campo. Zero e span si impostano con pulsanti digitali e la calibrazione di fabbrica viene ripristinata tenendo premuti entrambi i pulsanti per circa 4-5 secondi. Il tempo di risposta è una costante di tempo regolabile sul campo da 0.5 a 15 secondi, con una risposta al 95% da 1.5 a 45 secondi; una costante di tempo più lunga smorza le letture rumorose ma rallenta la risposta ai cambiamenti reali. L'unità non è riparabile sul campo, quindi se un controllo evidenzia un guasto oltre l'azzeramento, la sostituzione è la soluzione pratica."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Cosa misura un trasmettitore di pressione differenziale?",
+   "a": "Misura la differenza tra due porte di pressione. Il Series MS Magnesense misura la pressione differenziale di aria e gas compatibili non combustibili e può essere impostato per riportare la velocità dell'aria. Entrambe le porte devono essere collegate correttamente perché la lettura sia significativa. La connessione di processo è un tubo con ID da 3/16 di pollice e l'involucro è NEMA 4X (IP66)."
+  },
+  {
+   "q": "Come scelgo il campo per un trasmettitore di pressione differenziale?",
+   "a": "Scegliere un campo in cui la pressione operativa normale ricada nella parte superiore dello span, perché la precisione è una percentuale del fondo scala. Il Series MS offre campi da 0.25, 0.5, 2, 5, 10, 15 e 25 in w.c., oltre a campi da 0.1 in w.c. e 1 in w.c. La precisione è +/-1% del fondo scala sulla maggior parte dei campi e +/-2% sui campi da 0.1 in w.c., 1 in w.c. e su tutti i campi bidirezionali."
+  },
+  {
+   "q": "Come deve essere montato un trasmettitore di pressione differenziale?",
+   "a": "Montarlo su una superficie verticale con i collegamenti rivolti verso il basso, in modo che l'umidità non possa entrare nelle porte o nell'ingresso del cavo e che il diaframma rimanga verticale senza essere influenzato dalla gravità. Nel montaggio su canale, tenere la sonda lontana da ventilatori, angoli, batterie di riscaldamento e raffreddamento e altre apparecchiature che disturbano la pressione misurata. Un orientamento e una posizione corretti prevengono molti apparenti difetti di lettura."
+  },
+  {
+   "q": "Posso usare un trasmettitore a due fili con alimentazione AC?",
+   "a": "No. Le unità a due fili richiedono 10-35 VDC ed emettono 4-20 mA; non devono essere utilizzate in AC. Le unità a tre fili richiedono 17-36 VDC o 21.6-33 VAC isolati ed emettono 0-10 V o 0-5 V. Verificare l'alimentazione rispetto all'unità prima di applicare tensione e confermare il tipo di uscita atteso dal sistema di gestione dell'edificio in modo che il segnale venga interpretato correttamente."
+  },
+  {
+   "q": "Con quale frequenza deve essere ricalibrato un trasmettitore di pressione differenziale?",
+   "a": "Si suggerisce una ricalibrazione annuale. La stabilità è +/-1% del fondo scala all'anno, quindi un certo cambiamento nel tempo è normale. Sfiatare entrambe le porte in atmosfera e riazzerare è il controllo di routine sul campo. Zero e span si impostano con pulsanti digitali e la calibrazione di fabbrica viene ripristinata tenendo premuti entrambi i pulsanti per circa 4-5 secondi. L'unità non è riparabile sul campo."
+  },
+  {
+   "q": "Come ottengo una lettura di velocità da un trasmettitore di pressione differenziale?",
+   "a": "Selezionare l'uscita a radice quadrata. È possibile selezionare un'uscita a radice quadrata per tubi di Pitot e sensori di portata simili; è questo che trasforma una lettura di pressione in una lettura di velocità. Il Series MS può essere impostato per riportare la velocità dell'aria. Impostare la modalità di uscita prima della messa in servizio in modo che il sistema di gestione dell'edificio riceva il segnale atteso e visualizzi la velocità anziché la pressione."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

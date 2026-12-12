@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "id",
+ "title": "Apa Itu LoRaWAN? Panduan Praktis untuk Insinyur Gedung",
+ "metaTitle": "Apa Itu LoRaWAN? Panduan Praktis untuk Gedung | XINCA",
+ "description": "Cara kerja LoRaWAN, biaya operasionalnya, di mana ia mengungguli Wi-Fi dan BLE, serta apa yang perlu diperiksa sebelum menetapkannya untuk gedung komersial.",
+ "lede": "LoRaWAN adalah protokol jaringan area luas berdaya rendah yang dirancang untuk sensor bertenaga baterai yang mengirim data dalam jumlah kecil jarak jauh. Panduan ini membahas cara jaringan dirakit, seperti apa jangkauan dan kapasitas dalam praktik, dan di mana LoRaWAN menjadi pilihan yang salah.",
+ "sections": [
+  {
+   "h2": "Empat bagian dari jaringan LoRaWAN",
+   "p": [
+    "End node adalah sensor dan pengendali. Mereka mengirim payload kecil sesuai jadwal radio dengan duty cycle dan menghabiskan sisa hidupnya dalam keadaan tidur, itulah sebabnya baterai dapat bertahan bertahun-tahun.",
+    "Gateway adalah penerima radio. Mereka mengubah paket LoRa menjadi lalu lintas IP dan meneruskannya ke hulu. Gateway tidak melakukan decoding nilai sensor — ia adalah jembatan transparan.",
+    "Network server menangani autentikasi, penekanan duplikat, adaptive data rate, dan routing. Di sinilah perangkat diakui sebagai sah dan di mana downlink dijadwalkan.",
+    "Application server mengubah payload menjadi pembacaan yang dapat digunakan gedung: CO₂ dalam ppm, suhu, status kebocoran, jumlah hunian. Di sinilah dasbor, integrasi BMS, atau analitik Anda berada."
+   ]
+  },
+  {
+   "h2": "Jangkauan dan kapasitas dalam praktik",
+   "p": [
+    "Milesight menyebutkan sekitar 2 km dalam kondisi perkotaan padat dan hingga 15 km di pedesaan dengan line-of-sight. Anggap itu sebagai kasus terbaik. Beton, rangka logam, inti lift, dan ruang mesin basement semuanya mengurangi link budget, dan gateway yang ditempatkan di riser tidak akan mencakup pelat lantai yang menjadi peruntukannya.",
+    "Satu gateway dapat melayani ribuan node, tetapi airtime adalah kendala sebenarnya. Sensor yang melapor setiap 15 menit memiliki beban yang sangat berbeda dari yang melapor setiap 30 detik. Ketika desain menjadi ketat, solusinya biasanya interval pelaporan yang lebih panjang atau gateway kedua, bukan antena yang lebih besar."
+   ]
+  },
+  {
+   "h2": "Keamanan adalah bagian dari protokol, bukan tambahan",
+   "p": [
+    "LoRaWAN mengenkripsi payload dengan AES-128 menggunakan kunci yang unik per perangkat. Perangkat bergabung ke jaringan melalui prosedur join yang mengautentikasi mereka sebelum dapat mengirim data aplikasi, dan pemeriksaan integritas pesan mencegah frame yang dimanipulasi diterima. Materi kunci dapat dirotasi melalui udara.",
+    "Bagi operator gedung, ini kurang penting sebagai detail kriptografis dan lebih sebagai pertanyaan pengadaan: siapa yang memegang kunci root, dan apa yang terjadi pada sensor ketika vendor platform berganti? Tanyakan sebelum membeli, bukan sesudahnya."
+   ]
+  },
+  {
+   "h2": "Di mana LoRaWAN layak dipilih",
+   "p": [
+    "Ia paling kuat ketika perangkat berjumlah banyak, tersebar, bertenaga baterai, dan mengirim pesan kecil: penginderaan IAQ dan CO₂, sub-metering, deteksi kebocoran dan banjir, penginderaan hunian dan meja, pencatatan suhu rantai dingin, pemantauan level tangki dan tempat sampah.",
+    "Karena beroperasi di pita ISM tanpa lisensi, tidak ada kontrak SIM per perangkat dan tidak ada biaya konektivitas berulang pada sensor. Biaya terletak pada gateway dan platform, itulah sebabnya LoRaWAN cenderung unggul pada proyek dengan puluhan hingga ribuan titik."
+   ]
+  },
+  {
+   "h2": "Di mana ia tidak cocok",
+   "p": [
+    "Ia bukan transport video, pipa distribusi firmware, atau bus kontrol real-time yang ketat. Jika Anda memerlukan kontrol loop tertutup sub-detik, gunakan fieldbus kabel. Jika Anda perlu melakukan streaming rekaman kamera, gunakan Wi-Fi HaLow, Ethernet, atau 4G/5G.",
+    "Uji yang jujur: jika sensor dapat menunggu satu menit untuk uplink berikutnya dan pesan muat dalam beberapa lusin byte, LoRaWAN adalah kandidat. Jika salah satu jawabannya tidak, maka bukan."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Apa kepanjangan LoRaWAN?",
+   "a": "Long Range Wide Area Network. Ini adalah lapisan media access control yang dibangun di atas modulasi radio LoRa, distandardisasi oleh LoRa Alliance, dan dirancang untuk perangkat berdaya rendah yang mengirim payload kecil jarak kilometer."
+  },
+  {
+   "q": "Seberapa jauh jangkauan sensor LoRaWAN?",
+   "a": "Milesight menyebutkan sekitar 2 km di lingkungan perkotaan dan hingga 15 km di pedesaan dengan line-of-sight. Di dalam ruangan, perkirakan beberapa lantai per gateway di gedung komersial, dan rencanakan survei lokasi daripada mempercayai angka datasheet."
+  },
+  {
+   "q": "Apakah sensor LoRaWAN memerlukan kartu SIM atau paket data?",
+   "a": "Tidak. LoRaWAN beroperasi di pita ISM tanpa lisensi, sehingga tidak ada langganan seluler per perangkat. Anda membayar untuk gateway, backhaul, dan platform, bukan untuk konektivitas setiap sensor."
+  },
+  {
+   "q": "Berapa lama baterai LoRaWAN sebenarnya bertahan?",
+   "a": "Bertahun-tahun, bukan berbulan-bulan, tetapi angkanya merupakan fungsi dari interval pelaporan, spreading factor, dan ukuran payload. Interval 15 menit dengan payload kecil sangat berbeda dari interval 30 detik; selalu hitung ulang untuk interval Anda sendiri daripada menerima angka utama."
+  },
+  {
+   "q": "Apakah LoRaWAN cukup aman untuk data gedung?",
+   "a": "Payload dienkripsi dengan AES-128 menggunakan kunci per perangkat, perangkat diautentikasi saat join, dan pemeriksaan integritas pesan menolak frame yang dimanipulasi. Risiko praktisnya adalah penyimpanan kunci dan vendor lock-in, bukan lapisan radio."
+  },
+  {
+   "q": "Dapatkah satu gateway mencakup seluruh gedung?",
+   "a": "Sering kali ya untuk sensor yang tersebar di seluruh lantai, jika gateway ditempatkan secara bijak — biasanya tinggi, di tengah, dan jauh dari riser. Kapasitas airtime, bukan cakupan, yang membatasi penerapan padat."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

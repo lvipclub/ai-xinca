@@ -1,0 +1,86 @@
+{
+ "slug": "belimo-sensor-commissioning-nfc",
+ "locale": "nl",
+ "title": "Belimo slimme sensoren: NFC-inbedrijfname uitgelegd",
+ "metaTitle": "Belimo Smart Sensor NFC-inbedrijfname: wat u moet weten | XINCA",
+ "description": "Hoe Belimo ruimtesensoren NFC en de Assistant 2-app gebruiken voor inbedrijfname, wat de status-LED betekent en welke instellingen u vóór het inschakelen bepaalt.",
+ "lede": "Het in bedrijf nemen van ruimtesensoren op locatie kost tijd die u zelden hebt. DIP-schakelaars, inschakelsequenties en herhaalbezoeken lopen allemaal op. De huidige ruimtesensoren van Belimo verplaatsen dat werk naar NFC en de Assistant 2-app, zodat instellingen kunnen worden weggeschreven voordat het apparaat onder spanning staat — en geverifieerd voordat u de verdieping verlaat.",
+ "sections": [
+  {
+   "h2": "Wat NFC-inbedrijfname is bij Belimo slimme sensoren",
+   "p": [
+    "Belimo ruimtesensoren worden via NFC in bedrijf genomen met de Belimo Assistant 2-app in plaats van met DIP-schakelaars. Het praktische verschil is dat instellingen naar de sensor kunnen worden weggeschreven voordat het apparaat onder spanning staat. U houdt een telefoon bij de sensor, de app leest of schrijft de configuratie, en het apparaat behoudt die configuratie tot het op locatie wordt bekrachtigd. Omdat er geen fysieke schakelaars zijn om in te stellen, is er geen dubbelzinnigheid over schakelaarposities om te controleren en hoeft er geen deksel te worden verwijderd om alleen een parameter te wijzigen. In dezelfde app wordt ook de handmatige nulpuntskalibratie begeleid op modellen die dit ondersteunen, zodat configuratie en kalibratie in één tool samenkomen in plaats van verdeeld te zijn over hardware en software."
+   ]
+  },
+  {
+   "h2": "Waarom het ertoe doet: minder tijd op locatie en minder herhaalbezoeken",
+   "p": [
+    "Inbedrijfnametijd op een verdieping gaat meestal verloren aan sequenties, niet aan de sensoren zelf. Bij DIP-schakelaars moet het apparaat doorgaans onder spanning staan en toegankelijk zijn voordat u iets kunt instellen, en elke wijziging betekent terug naar het apparaat. NFC-inbedrijfname verandert de volgorde van het werk: instellingen kunnen worden weggeschreven voordat de sensor onder spanning staat, zodat configuratie vóór of tijdens de installatie kan gebeuren in plaats van erna. Dat vermindert het aantal trips naar een plafond of een schacht en laat u de configuratie van een sensor met de app bevestigen in plaats van schakelaarposities te interpreteren. Voor aannemers die verdiepingen in fasen opleveren, is de mogelijkheid om apparaten buiten het plafond vooraf te configureren de belangrijkste tijdbesparing."
+   ]
+  },
+  {
+   "h2": "Hoe het werkt: app, NFC en de status-LED",
+   "p": [
+    "U configureert de sensor met de Belimo Assistant 2-app via NFC. De app schrijft de instellingen weg, en de status-LED op het apparaat vertelt u in welke staat het verkeert: groen betekent operationeel, knipperen betekent een melding, en uit betekent either een bedradings- of voedingsprobleem of dat de LED is uitgeschakeld. Dat laatste punt is belangrijk bij het oplossen van problemen — een niet-brandende LED is niet automatisch een storing. Op modellen die elke 12 uur het nulpunt zelf kalibreren, duurt de routine ongeveer 15 seconden, dus een korte gedragswijziging binnen dat venster is te verwachten en geen defect. Handmatige nulpuntskalibratie wordt in de app begeleid wanneer u deze bewust wilt uitvoeren."
+   ]
+  },
+  {
+   "h2": "Wat u op locatie goed moet regelen voordat de sensor onder spanning staat",
+   "p": [
+    "Bepaal uw instellingen voordat het apparaat onder spanning staat, want dat is het voordeel dat NFC u biedt. Bevestig het bereik en de uitgangsconfiguratie die u nodig hebt, en let er bij het huidige platform voor differentiaaldrukluchtsensoren op dat bereiken vrij schaalbaar zijn, volumestroom wordt berekend en analoge uitgangen configureerbaar zijn in stappen van 1 V en 1 mA. Bevestig het busprotocol — de sensoren van het nieuwe platform ondersteunen BACnet MS/TP, Modbus RTU en Belimo MP-Bus — zodat het apparaat overeenkomt met het netwerk waarop het wordt aangesloten. Bepaal of NFC permanent moet worden uitgeschakeld voor een beveiligingsgevoelig gebouw; de app bevestigt herhaaldelijk omdat uitschakelen onomkeerbaar is. Houd ten slotte rekening met het zelfkalibratievenster op modellen die elke 12 uur op nul stellen."
+   ]
+  },
+  {
+   "h2": "Wanneer u NFC-inbedrijfname beter niet gebruikt",
+   "p": [
+    "Er zijn gevallen waarin NFC-inbedrijfname niet de juiste keuze is. Als het gebouw beveiligingsgevoelig is, kan NFC permanent worden uitgeschakeld — en omdat die actie onomkeerbaar is en de app herhaaldelijk bevestigt, is dat een beslissing die u bewust in de configuratiefase neemt, niet iets om later terug te draaien. Als NFC is uitgeschakeld, bedenk dan hoe het apparaat zonder NFC wordt geconfigureerd en onderhouden. Ga ook zorgvuldig om met de status-LED: omdat uit kan betekenen dat de LED is uitgeschakeld in plaats van dat er een storing is, mag u een niet-brandende LED niet als enige diagnose gebruiken. En waar een model elke 12 uur ongeveer 15 seconden zijn nulpunt zelf kalibreert, plant u controles zo dat die routine niet wordt aangezien voor instabiliteit."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kunnen Belimo ruimtesensoren worden geconfigureerd voordat ze onder spanning staan?",
+   "a": "Ja. Belimo ruimtesensoren worden via NFC in bedrijf genomen met de Belimo Assistant 2-app in plaats van met DIP-schakelaars, en instellingen kunnen worden weggeschreven voordat het apparaat onder spanning staat. Daardoor kunt u sensoren configureren vóór of tijdens de installatie in plaats van te wachten tot ze bekrachtigd zijn, wat trips naar plafond- of schachtlocaties vermindert en u de configuratie in de app laat bevestigen."
+  },
+  {
+   "q": "Wat betekent de status-LED op een Belimo sensor?",
+   "a": "De status-LED toont de apparaatstatus: groen betekent operationeel, knipperen betekent een melding, en uit betekent either een bedradings- of voedingsprobleem of dat de LED is uitgeschakeld. Omdat uit kan betekenen dat de LED bewust is uitgeschakeld, is een niet-brandende LED op zichzelf geen bewijs van een storing — controleer voeding en bedrading voordat u aanneemt dat de sensor defect is."
+  },
+  {
+   "q": "Kan NFC op Belimo sensoren worden uitgeschakeld?",
+   "a": "Ja. NFC kan permanent worden uitgeschakeld voor beveiligingsgevoelige gebouwen. De Belimo Assistant 2-app bevestigt herhaaldelijk voordat dit gebeurt, omdat uitschakelen onomkeerbaar is. Behandel dit als een beslissing in de configuratiefase: zodra NFC uit is, hebt u een ander plan nodig voor het configureren en onderhouden van dat apparaat, dus bevestig de eis voordat u het uitschakelt."
+  },
+  {
+   "q": "Hoe vaak kalibreren Belimo sensoren het nulpunt zelf?",
+   "a": "Sommige modellen kalibreren elke 12 uur het nulpunt zelf, en de routine duurt ongeveer 15 seconden. Een korte gedragswijziging binnen dat venster is te verwachten. Handmatige nulpuntskalibratie is ook beschikbaar en wordt begeleid in de Belimo Assistant 2-app, zodat u deze bewust kunt uitvoeren wanneer nodig in plaats van te wachten op de automatische routine."
+  },
+  {
+   "q": "Welke protocollen ondersteunen de sensoren van het nieuwe Belimo platform?",
+   "a": "Sensoren van het nieuwe platform ondersteunen BACnet MS/TP, Modbus RTU en Belimo MP-Bus. Bevestig het protocol dat u nodig hebt voordat de sensor onder spanning staat, zodat het apparaat overeenkomt met het netwerk waarop het wordt aangesloten. Op het huidige platform voor differentiaaldrukluchtsensoren zijn bereiken vrij schaalbaar, wordt volumestroom berekend en zijn analoge uitgangen configureerbaar in stappen van 1 V en 1 mA."
+  },
+  {
+   "q": "Wat moet ik beslissen voordat ik een Belimo sensor onder spanning zet?",
+   "a": "Bepaal de bereik- en uitgangsconfiguratie, het busprotocol (BACnet MS/TP, Modbus RTU of Belimo MP-Bus), en of NFC permanent moet worden uitgeschakeld voor een beveiligingsgevoelig gebouw — waarbij u eraan denkt dat uitschakelen onomkeerbaar is en de app herhaaldelijk bevestigt. Houd ook rekening met het zelfkalibratievenster op modellen die elke 12 uur ongeveer 15 seconden op nul stellen."
+  }
+ ],
+ "videoId": "KMI-Wb-B6Cc",
+ "videoTitle": "Webinar: How Belimo's Smart Sensors Revolutionize Installation and Building Control",
+ "videoDuration": "PT54M08S",
+ "videoUpload": "2025-12-12",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo sensors product documentation",
+   "url": "https://www.belimo.com/us/en_US/products/sensors",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "Belimo Assistant 2 app documentation",
+   "url": "https://www.belimo.com/us/en_US/products/software",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Belimo sensors and NFC commissioning",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

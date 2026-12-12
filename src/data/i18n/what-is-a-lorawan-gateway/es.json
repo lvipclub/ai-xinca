@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "es",
+ "title": "¿Qué es una puerta de enlace LoRaWAN? Cobertura, capacidad y ubicación",
+ "metaTitle": "¿Qué es una puerta de enlace LoRaWAN? Cobertura y capacidad | XINCA",
+ "description": "Una puerta de enlace LoRaWAN es un puente de radio a IP, no un controlador. Qué hace, cuántos nodos soporta, qué backhaul elegir y dónde montarla.",
+ "lede": "Una puerta de enlace LoRaWAN recibe paquetes LoRa de los sensores y los reenvía a un servidor de red por IP. No decodifica los valores de tus sensores, no almacena historial y no es un controlador; entender esa división del trabajo es la diferencia entre una red que funciona y un ticket de soporte.",
+ "sections": [
+  {
+   "h2": "Un puente, no un cerebro",
+   "p": [
+    "La puerta de enlace ejecuta un packet forwarder. Escucha en los canales LoRa, envuelve cada trama recibida en un mensaje UDP o MQTT y la envía aguas arriba. Toda la inteligencia —autenticación de dispositivos, eliminación de duplicados, tasa de datos adaptativa, planificación de enlace descendente— reside en el servidor de red.",
+    "Por eso una puerta de enlace puede dar servicio a sensores de varios fabricantes a la vez, y por eso cambiar una puerta de enlace no requiere volver a aprovisionar los sensores. Si un fabricante te dice que su puerta de enlace es necesaria para sus sensores, pregúntale qué pasa con el formato del paquete cuando cambias de puerta de enlace."
+   ]
+  },
+  {
+   "h2": "Cobertura: qué significa el número de la caja",
+   "p": [
+    "Las cifras de alcance de las hojas de datos suponen línea de visión. En un edificio, la pregunta útil es cuántos pisos y cuánto hormigón hay entre el sensor y la antena. Una puerta de enlace en un armario de montante rendirá menos que una montada en lo alto del techo de un pasillo, incluso con hardware idéntico.",
+    "Para una planta comercial típica, una puerta de enlace interior por cada dos a cuatro pisos es un punto de partida realista, confirmado mediante un estudio del sitio con un nodo de prueba en lugar de solo con cálculos."
+   ]
+  },
+  {
+   "h2": "La capacidad es tiempo de aire, no número de nodos",
+   "p": [
+    "Los fabricantes citan miles de nodos por puerta de enlace. Esa cifra supone que cada nodo transmite con poca frecuencia y brevedad. Cien sensores que reportan cada 30 segundos saturarán una puerta de enlace que podría llevar holgadamente mil que reporten cada hora.",
+    "Las reglas de ciclo de trabajo en bandas no licenciadas también limitan la frecuencia con la que un dispositivo puede transmitir. Cuando un diseño parece ajustado, verifica el tiempo de aire agregado antes de comprar una segunda puerta de enlace; a menudo el intervalo de reporte es el verdadero culpable."
+   ]
+  },
+  {
+   "h2": "Backhaul, alimentación y envolvente",
+   "p": [
+    "Las puertas de enlace interiores suelen usar PoE con backhaul Ethernet. Las puertas de enlace exteriores son IP67 y pueden ofrecer Ethernet, 4G o ambos, lo cual importa en tejados, aparcamientos y sitios sin toma de datos.",
+    "Si la puerta de enlace necesita 4G, trátalo como una suscripción aparte y un modo de fallo aparte: una puerta de enlace que pierde el backhaul celular parece exactamente igual que una puerta de enlace sin sensores en rango hasta que verificas el estado del enlace ascendente."
+   ]
+  },
+  {
+   "h2": "Puerta de enlace, router, servidor de red",
+   "p": [
+    "Una puerta de enlace LoRaWAN no es un router celular, y un router no es una puerta de enlace. Muchos sitios necesitan ambos: una puerta de enlace para oír los sensores y un router para llevar ese tráfico a internet cuando no hay línea fija.",
+    "Tampoco la puerta de enlace es el servidor de red. Si autoaloja, ejecutas el servidor tú mismo; si usas una plataforma de fabricante, el servidor es suyo. La puerta de enlace es la parte intercambiable en el medio."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos sensores puede manejar una puerta de enlace LoRaWAN?",
+   "a": "Los fabricantes citan miles, pero el límite real es el tiempo de aire agregado. Mil sensores que reportan cada hora es cómodo; cien que reportan cada 30 segundos no lo es. Dimensiona por tiempo de aire, no por el número de nodos anunciado."
+  },
+  {
+   "q": "¿Necesito una puerta de enlace de la misma marca que mis sensores?",
+   "a": "No. Una puerta de enlace LoRaWAN reenvía cualquier trama LoRaWAN que oiga. Lo que debe coincidir es el decodificador de payload en el servidor de red, que es una cuestión de plataforma, no de puerta de enlace."
+  },
+  {
+   "q": "¿Dónde debe montarse una puerta de enlace en interiores?",
+   "a": "Alto, céntrico y libre de metal: el techo de un pasillo o una pared alta superan a un armario de montante. La altura de la antena y las obstrucciones importan más que el alcance declarado de la puerta de enlace."
+  },
+  {
+   "q": "¿Puerta de enlace interior o exterior?",
+   "a": "Interior para plantas y salas de máquinas; exterior IP67 cuando el área de cobertura incluye tejados, aparcamientos, patios o sitios remotos. Las unidades exteriores suelen costar más y necesitan protección contra sobretensiones y un kit de montaje."
+  },
+  {
+   "q": "¿Puede funcionar una puerta de enlace sin internet?",
+   "a": "Puede seguir recibiendo tramas, pero nada llega al servidor de aplicaciones, así que no se almacenan datos ni se generan alarmas. Si el sitio no tiene línea fija, elige una puerta de enlace con backhaul 4G y monitoriza el enlace ascendente."
+  },
+  {
+   "q": "¿Cuántas puertas de enlace necesita un edificio?",
+   "a": "Empieza con una por cada dos a cuatro pisos para una instalación comercial típica, luego haz un estudio. El hormigón denso, las salas de máquinas en sótano y los núcleos de ascensores aumentan la cifra."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

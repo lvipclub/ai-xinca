@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "pl",
+ "title": "Czym jest brama LoRaWAN? Zasięg, pojemność i lokalizacja",
+ "metaTitle": "Czym jest brama LoRaWAN? Zasięg i pojemność | XINCA",
+ "description": "Brama LoRaWAN to most radiowo-IP, a nie kontroler. Co robi, ile węzłów obsługuje, jaki backhaul wybrać i gdzie ją zamontować.",
+ "lede": "Brama LoRaWAN odbiera pakiety LoRa z czujników i przekazuje je do serwera sieciowego przez IP. Nie dekoduje wartości z czujników, nie przechowuje historii i nie jest kontrolerem — zrozumienie tego podziału zadań to różnica między działającą siecią a zgłoszeniem do wsparcia.",
+ "sections": [
+  {
+   "h2": "Most, nie mózg",
+   "p": [
+    "Brama uruchamia packet forwarder. Nasłuchuje na kanałach LoRa, opakowuje każdą odebraną ramkę w wiadomość UDP lub MQTT i wysyła ją w górę. Cała inteligencja — uwierzytelnianie urządzeń, usuwanie duplikatów, adaptacyjna szybkość transmisji, planowanie łącza w dół — znajduje się w serwerze sieciowym.",
+    "Dlatego jedna brama może obsługiwać czujniki od kilku dostawców jednocześnie i dlatego wymiana bramy nie wymaga ponownego provisioningu czujników. Jeśli dostawca twierdzi, że jego brama jest wymagana dla jego czujników, zapytaj, co dzieje się z formatem pakietu po zmianie bramy."
+   ]
+  },
+  {
+   "h2": "Zasięg: co oznacza liczba na opakowaniu",
+   "p": [
+    "Wartości zasięgu z kart katalogowych zakładają widoczność bezpośrednią. W budynku użytecznym pytaniem jest, ile kondygnacji i ile betonu dzieli czujnik od anteny. Brama w szafie pionu będzie działać gorzej niż brama zamontowana wysoko w suficie korytarza, nawet przy identycznym sprzęcie.",
+    "Dla typowej kondygnacji biurowej realistycznym punktem wyjścia jest jedna brama wewnętrzna na dwie do czterech kondygnacji, potwierdzona badaniem terenowym z węzłem testowym, a nie samym obliczeniem."
+   ]
+  },
+  {
+   "h2": "Pojemność to czas antenowy, nie liczba węzłów",
+   "p": [
+    "Dostawcy podają tysiące węzłów na bramę. Ta liczba zakłada, że każdy węzeł nadaje rzadko i krótko. Sto czujników raportujących co 30 sekund nasyci bramę, która bez problemu obsłużyłaby tysiąc raportujących co godzinę.",
+    "Przepisy dotyczące cyklu pracy w pasmach nielicencjonowanych również ograniczają, jak często urządzenie może nadawać. Gdy projekt wydaje się napięty, sprawdź łączny czas antenowy przed zakupem drugiej bramy — często prawdziwym winowajcą jest interwał raportowania."
+   ]
+  },
+  {
+   "h2": "Backhaul, zasilanie i obudowa",
+   "p": [
+    "Bramy wewnętrzne zwykle korzystają z PoE z backhaulem Ethernet. Bramy zewnętrzne mają stopień ochrony IP67 i mogą oferować Ethernet, 4G lub oba, co ma znaczenie na dachach, w parkingach i w lokalizacjach bez punktu danych.",
+    "Jeśli brama wymaga 4G, traktuj to jako osobną subskrypcję i osobny tryb awarii: brama, która traci backhaul komórkowy, wygląda dokładnie jak brama bez czujników w zasięgu, dopóki nie sprawdzisz statusu łącza w górę."
+   ]
+  },
+  {
+   "h2": "Brama, router, serwer sieciowy",
+   "p": [
+    "Brama LoRaWAN to nie router komórkowy, a router to nie brama. Wiele lokalizacji potrzebuje obu: bramy do nasłuchu czujników i routera do przesłania tego ruchu do internetu, gdy nie ma stałego łącza.",
+    "Brama to także nie serwer sieciowy. Jeśli hostujesz samodzielnie, sam prowadzisz serwer; jeśli korzystasz z platformy dostawcy, serwer należy do niego. Brama to wymienny element pośrodku."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Ile czujników obsłuży jedna brama LoRaWAN?",
+   "a": "Dostawcy podają tysiące, ale rzeczywistym ograniczeniem jest łączny czas antenowy. Tysiąc czujników raportujących co godzinę to komfort; sto raportujących co 30 sekund już nie. Dobieraj na podstawie czasu antenowego, a nie nagłówkowej liczby węzłów."
+  },
+  {
+   "q": "Czy potrzebuję bramy tej samej marki co moje czujniki?",
+   "a": "Nie. Brama LoRaWAN przekazuje każdą usłyszaną ramkę LoRaWAN. Zgodny musi być dekoder payloadu w serwerze sieciowym, co jest kwestią platformy, a nie bramy."
+  },
+  {
+   "q": "Gdzie zamontować bramę wewnątrz budynku?",
+   "a": "Wysoko, centralnie i z dala od metalu — sufit korytarza lub wysoka ściana bije szafę pionu. Wysokość anteny i przeszkody mają większe znaczenie niż deklarowany zasięg bramy."
+  },
+  {
+   "q": "Brama wewnętrzna czy zewnętrzna?",
+   "a": "Wewnętrzna do kondygnacji i pomieszczeń technicznych; zewnętrzna IP67, gdy obszar pokrycia obejmuje dachy, parkingi, podwórza lub odległe lokalizacje. Urządzenia zewnętrzne zwykle kosztują więcej i wymagają ochrony przeciwprzepięciowej oraz zestawu montażowego."
+  },
+  {
+   "q": "Czy brama może działać bez internetu?",
+   "a": "Może nadal odbierać ramki, ale nic nie dociera do serwera aplikacji, więc żadne dane nie są przechowywane ani alarmowane. Jeśli lokalizacja nie ma stałego łącza, wybierz bramę z backhaulem 4G i monitoruj łącze w górę."
+  },
+  {
+   "q": "Ile bram potrzebuje budynek?",
+   "a": "Zacznij od jednej na dwie do czterech kondygnacji dla typowego wykończenia biurowego, a następnie przeprowadź badanie terenowe. Gęsty beton, pomieszczenia techniczne w piwnicy i rdzenie windowe każdorazowo zwiększają tę liczbę."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

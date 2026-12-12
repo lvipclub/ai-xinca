@@ -1,0 +1,98 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "en",
+ "title": "What Is LoRaWAN? A Practical Guide for Building Engineers",
+ "metaTitle": "What Is LoRaWAN? Practical Guide for Buildings | XINCA",
+ "description": "How LoRaWAN works, what it costs to run, where it beats Wi-Fi and BLE, and what to check before specifying it for a commercial building.",
+ "lede": "LoRaWAN is a low-power, wide-area network protocol built for battery-powered sensors that send small amounts of data over long distances. This guide covers how the network is assembled, what range and capacity look like in practice, and where LoRaWAN is the wrong choice.",
+ "sections": [
+  {
+   "h2": "The four parts of a LoRaWAN network",
+   "p": [
+    "End nodes are the sensors and controllers. They transmit small payloads on a duty-cycled radio schedule and spend the rest of their life asleep, which is why a battery can last years.",
+    "Gateways are the radio receivers. They convert LoRa packets into IP traffic and forward them upstream. A gateway does no decoding of sensor values — it is a transparent bridge.",
+    "The network server handles authentication, duplicate suppression, adaptive data rate and routing. It is where a device is recognised as legitimate and where downlinks are scheduled.",
+    "The application server turns payloads into readings a building can use: CO₂ in ppm, temperature, leak status, occupancy counts. This is where your dashboard, BMS integration or analytics lives."
+   ]
+  },
+  {
+   "h2": "Range and capacity in practice",
+   "p": [
+    "Milesight quotes roughly 2 km in dense urban conditions and up to 15 km in rural line-of-sight. Treat those as best cases. Concrete, metal studs, lift cores and basement plant rooms all cut into the link budget, and a gateway placed in a riser will not cover the floor plates it was specified for.",
+    "A single gateway can serve thousands of nodes, but airtime is the real constraint. A sensor reporting every 15 minutes is a very different load from one reporting every 30 seconds. When a design gets tight, the fix is usually a longer reporting interval or a second gateway, not a bigger antenna."
+   ]
+  },
+  {
+   "h2": "Security is part of the protocol, not an add-on",
+   "p": [
+    "LoRaWAN encrypts payloads with AES-128 using keys that are unique per device. Devices join the network through a join procedure that authenticates them before they can send application data, and message integrity checks stop tampered frames from being accepted. Key material can be rotated over the air.",
+    "For a building operator this matters less as a cryptographic detail and more as a procurement question: who holds the root keys, and what happens to the sensors when the platform vendor changes? Ask before you buy, not after."
+   ]
+  },
+  {
+   "h2": "Where LoRaWAN earns its place",
+   "p": [
+    "It is strongest where devices are numerous, dispersed, battery-powered and send tiny messages: IAQ and CO₂ sensing, sub-metering, leak and flood detection, occupancy and desk sensing, cold-chain temperature logging, tank and bin level monitoring.",
+    "Because it runs in unlicensed ISM bands, there is no SIM contract per device and no recurring connectivity charge at the sensor. The cost sits in the gateways and the platform, which is why LoRaWAN tends to win on projects with dozens to thousands of points."
+   ]
+  },
+  {
+   "h2": "Where it does not fit",
+   "p": [
+    "It is not a video transport, a firmware-distribution pipe, or a hard real-time control bus. If you need sub-second closed-loop control, use a wired fieldbus. If you need to stream camera footage, use Wi-Fi HaLow, Ethernet or 4G/5G.",
+    "The honest test: if the sensor can wait a minute for its next uplink and the message fits in a few dozen bytes, LoRaWAN is a candidate. If either answer is no, it is not."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does LoRaWAN stand for?",
+   "a": "Long Range Wide Area Network. It is a media access control layer built on top of the LoRa radio modulation, standardised by the LoRa Alliance, and designed for low-power devices sending small payloads over kilometres."
+  },
+  {
+   "q": "How far can a LoRaWAN sensor reach?",
+   "a": "Milesight quotes about 2 km in urban environments and up to 15 km in rural line-of-sight. Indoors, expect a few floors per gateway in a commercial building, and plan a site survey rather than trusting the datasheet figure."
+  },
+  {
+   "q": "Do LoRaWAN sensors need a SIM card or data plan?",
+   "a": "No. LoRaWAN operates in unlicensed ISM bands, so there is no per-device cellular subscription. You pay for gateways, backhaul and the platform, not for each sensor's connectivity."
+  },
+  {
+   "q": "How long do LoRaWAN batteries actually last?",
+   "a": "Years, not months, but the figure is a function of reporting interval, spreading factor and payload size. A 15-minute interval on a small payload is very different from a 30-second interval; always recalculate for your own interval rather than accepting the headline number."
+  },
+  {
+   "q": "Is LoRaWAN secure enough for building data?",
+   "a": "Payloads are encrypted with AES-128 using per-device keys, devices authenticate at join, and message integrity checks reject tampered frames. The practical risk is key custody and vendor lock-in, not the radio layer."
+  },
+  {
+   "q": "Can one gateway cover a whole building?",
+   "a": "Often yes for sensors spread across floors, if the gateway is placed sensibly — usually high, central and away from the riser. Airtime capacity, not coverage, is what limits a dense deployment."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "label": "LoRa Alliance — About LoRaWAN",
+   "url": "https://lora-alliance.org/about-lorawan/",
+   "publisher": "LoRa Alliance"
+  },
+  {
+   "label": "Milesight UG65 LoRaWAN Gateway datasheet (PDF)",
+   "url": "https://resource.milesight.com/milesight/iot/document/ug65-datasheet-en.pdf",
+   "publisher": "Milesight"
+  },
+  {
+   "label": "Milesight EM320-TH Temperature & Humidity Sensor datasheet (PDF)",
+   "url": "https://resource.milesight.com/milesight/iot/document/em320-th-datasheet-en.pdf",
+   "publisher": "Milesight"
+  }
+ ],
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

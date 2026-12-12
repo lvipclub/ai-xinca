@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "es",
+ "title": "¿Qué es LoRaWAN? Guía práctica para ingenieros de edificios",
+ "metaTitle": "¿Qué es LoRaWAN? Guía práctica para edificios | XINCA",
+ "description": "Cómo funciona LoRaWAN, cuánto cuesta operarlo, dónde supera a Wi-Fi y BLE, y qué comprobar antes de especificarlo para un edificio comercial.",
+ "lede": "LoRaWAN es un protocolo de red de área amplia y baja potencia diseñado para sensores alimentados por batería que envían pequeñas cantidades de datos a largas distancias. Esta guía abarca cómo se ensambla la red, cómo son el alcance y la capacidad en la práctica, y dónde LoRaWAN es la elección equivocada.",
+ "sections": [
+  {
+   "h2": "Las cuatro partes de una red LoRaWAN",
+   "p": [
+    "Los nodos finales son los sensores y controladores. Transmiten cargas útiles pequeñas según un calendario de radio con ciclo de trabajo y pasan el resto de su vida dormidos, por lo que una batería puede durar años.",
+    "Las pasarelas son los receptores de radio. Convierten los paquetes LoRa en tráfico IP y los reenvían aguas arriba. Una pasarela no decodifica los valores de los sensores: es un puente transparente.",
+    "El servidor de red gestiona la autenticación, la supresión de duplicados, la tasa de datos adaptativa y el enrutamiento. Es donde un dispositivo se reconoce como legítimo y donde se programan los enlaces descendentes.",
+    "El servidor de aplicaciones convierte las cargas útiles en lecturas que un edificio puede usar: CO₂ en ppm, temperatura, estado de fugas, recuentos de ocupación. Aquí es donde reside tu panel de control, la integración con el BMS o el análisis."
+   ]
+  },
+  {
+   "h2": "Alcance y capacidad en la práctica",
+   "p": [
+    "Milesight indica aproximadamente 2 km en condiciones urbanas densas y hasta 15 km en línea de visión rural. Considera esas cifras como mejores casos. El hormigón, los montantes metálicos, los núcleos de ascensores y las salas de instalaciones en sótanos reducen el presupuesto de enlace, y una pasarela colocada en un patinillo no cubrirá las plantas para las que se especificó.",
+    "Una sola pasarela puede dar servicio a miles de nodos, pero el tiempo de aire es la restricción real. Un sensor que reporta cada 15 minutos supone una carga muy distinta de uno que reporta cada 30 segundos. Cuando un diseño se ajusta, la solución suele ser un intervalo de reporte más largo o una segunda pasarela, no una antena más grande."
+   ]
+  },
+  {
+   "h2": "La seguridad forma parte del protocolo, no es un añadido",
+   "p": [
+    "LoRaWAN cifra las cargas útiles con AES-128 usando claves únicas por dispositivo. Los dispositivos se unen a la red mediante un procedimiento de unión que los autentica antes de que puedan enviar datos de aplicación, y las comprobaciones de integridad de los mensajes impiden que se acepten tramas manipuladas. El material de claves puede rotarse por el aire.",
+    "Para un operador de edificios esto importa menos como detalle criptográfico y más como pregunta de adquisición: ¿quién custodia las claves raíz y qué ocurre con los sensores cuando cambia el proveedor de la plataforma? Pregúntalo antes de comprar, no después."
+   ]
+  },
+  {
+   "h2": "Dónde se gana su lugar LoRaWAN",
+   "p": [
+    "Es más fuerte donde los dispositivos son numerosos, dispersos, alimentados por batería y envían mensajes muy pequeños: sensórica de IAQ y CO₂, submedición, detección de fugas e inundaciones, sensórica de ocupación y de puestos de trabajo, registro de temperatura de cadena de frío, monitorización de niveles de depósitos y contenedores.",
+    "Como opera en bandas ISM no licenciadas, no hay contrato SIM por dispositivo ni cargo recurrente de conectividad en el sensor. El coste reside en las pasarelas y la plataforma, por lo que LoRaWAN tiende a imponerse en proyectos con decenas a miles de puntos."
+   ]
+  },
+  {
+   "h2": "Dónde no encaja",
+   "p": [
+    "No es un transporte de vídeo, un canal de distribución de firmware ni un bus de control de tiempo real estricto. Si necesitas control en bucle cerrado por debajo del segundo, usa un fieldbus cableado. Si necesitas transmitir imágenes de cámara, usa Wi-Fi HaLow, Ethernet o 4G/5G.",
+    "La prueba honesta: si el sensor puede esperar un minuto para su siguiente enlace ascendente y el mensaje cabe en unas pocas docenas de bytes, LoRaWAN es un candidato. Si alguna de las dos respuestas es no, no lo es."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Qué significa LoRaWAN?",
+   "a": "Long Range Wide Area Network (red de área amplia de largo alcance). Es una capa de control de acceso al medio construida sobre la modulación de radio LoRa, estandarizada por la LoRa Alliance y diseñada para dispositivos de baja potencia que envían cargas útiles pequeñas a lo largo de kilómetros."
+  },
+  {
+   "q": "¿Qué alcance puede tener un sensor LoRaWAN?",
+   "a": "Milesight indica unos 2 km en entornos urbanos y hasta 15 km en línea de visión rural. En interiores, cuenta con unas pocas plantas por pasarela en un edificio comercial, y planifica un estudio de sitio en lugar de fiarte de la cifra de la hoja de datos."
+  },
+  {
+   "q": "¿Necesitan los sensores LoRaWAN una tarjeta SIM o un plan de datos?",
+   "a": "No. LoRaWAN opera en bandas ISM no licenciadas, por lo que no hay suscripción celular por dispositivo. Pagas por las pasarelas, el backhaul y la plataforma, no por la conectividad de cada sensor."
+  },
+  {
+   "q": "¿Cuánto duran realmente las baterías LoRaWAN?",
+   "a": "Años, no meses, pero la cifra depende del intervalo de reporte, el factor de dispersión y el tamaño de la carga útil. Un intervalo de 15 minutos con una carga útil pequeña es muy distinto de uno de 30 segundos; recalcula siempre para tu propio intervalo en lugar de aceptar la cifra destacada."
+  },
+  {
+   "q": "¿Es LoRaWAN suficientemente seguro para los datos de un edificio?",
+   "a": "Las cargas útiles se cifran con AES-128 usando claves por dispositivo, los dispositivos se autentican en la unión y las comprobaciones de integridad de los mensajes rechazan las tramas manipuladas. El riesgo práctico es la custodia de las claves y el bloqueo con el proveedor, no la capa de radio."
+  },
+  {
+   "q": "¿Puede una sola pasarela cubrir todo un edificio?",
+   "a": "A menudo sí para sensores distribuidos entre plantas, si la pasarela se coloca de forma sensata —normalmente en alto, centrada y lejos del patinillo—. La capacidad de tiempo de aire, no la cobertura, es lo que limita un despliegue denso."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

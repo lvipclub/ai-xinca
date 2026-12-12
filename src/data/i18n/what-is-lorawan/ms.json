@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "ms",
+ "title": "Apakah Itu LoRaWAN? Panduan Praktikal untuk Jurutera Bangunan",
+ "metaTitle": "Apakah Itu LoRaWAN? Panduan Praktikal untuk Bangunan | XINCA",
+ "description": "Cara LoRaWAN berfungsi, kos operasinya, di mana ia mengatasi Wi-Fi dan BLE, dan perkara yang perlu disemak sebelum menetapkannya untuk bangunan komersial.",
+ "lede": "LoRaWAN ialah protokol rangkaian kawasan luas berkuasa rendah yang dibina untuk penderia berkuasa bateri yang menghantar data dalam jumlah kecil pada jarak jauh. Panduan ini merangkumi cara rangkaian dipasang, bagaimana julat dan kapasiti kelihatan dalam amalan, dan di mana LoRaWAN merupakan pilihan yang salah.",
+ "sections": [
+  {
+   "h2": "Empat bahagian rangkaian LoRaWAN",
+   "p": [
+    "Nod hujung ialah penderia dan pengawal. Ia menghantar muatan kecil mengikut jadual radio berkitar tugas dan menghabiskan sebahagian besar hayatnya dalam mod tidur, sebab itulah bateri boleh bertahan bertahun-tahun.",
+    "Gerbang ialah penerima radio. Ia menukar paket LoRa kepada trafik IP dan menghantarnya ke hulu. Gerbang tidak melakukan penyahkodan nilai penderia — ia ialah jambatan telus.",
+    "Pelayan rangkaian mengendalikan pengesahan, penindasan pendua, kadar data adaptif dan penghalaan. Di sinilah peranti diiktiraf sebagai sah dan di mana pautan bawah dijadualkan.",
+    "Pelayan aplikasi menukar muatan kepada bacaan yang boleh digunakan oleh bangunan: CO₂ dalam ppm, suhu, status kebocoran, kiraan penghunian. Di sinilah papan pemuka, integrasi BMS atau analitik anda berada."
+   ]
+  },
+  {
+   "h2": "Julat dan kapasiti dalam amalan",
+   "p": [
+    "Milesight menyatakan kira-kira 2 km dalam keadaan bandar padat dan sehingga 15 km dalam garis pandang luar bandar. Anggap angka tersebut sebagai kes terbaik. Konkrit, stud logam, teras lif dan bilik loji bawah tanah semuanya mengurangkan belanjawan pautan, dan gerbang yang diletakkan di dalam riser tidak akan meliputi plat lantai yang ditetapkan untuknya.",
+    "Satu gerbang boleh melayani ribuan nod, tetapi masa udara ialah kekangan sebenar. Penderia yang melapor setiap 15 minit mempunyai beban yang sangat berbeza daripada yang melapor setiap 30 saat. Apabila reka bentuk menjadi ketat, penyelesaiannya biasanya ialah selang pelaporan yang lebih panjang atau gerbang kedua, bukan antena yang lebih besar."
+   ]
+  },
+  {
+   "h2": "Keselamatan ialah sebahagian daripada protokol, bukan tambahan",
+   "p": [
+    "LoRaWAN menyulitkan muatan dengan AES-128 menggunakan kunci yang unik bagi setiap peranti. Peranti menyertai rangkaian melalui prosedur sertai yang mengesahkannya sebelum ia boleh menghantar data aplikasi, dan semakan integriti mesej menghalang bingkai yang diusik daripada diterima. Bahan kunci boleh diputar melalui udara.",
+    "Bagi pengendali bangunan, ini kurang penting sebagai butiran kriptografi dan lebih penting sebagai soalan perolehan: siapa yang memegang kunci akar, dan apa yang berlaku kepada penderia apabila vendor platform bertukar? Tanya sebelum membeli, bukan selepas."
+   ]
+  },
+  {
+   "h2": "Di mana LoRaWAN berbaloi",
+   "p": [
+    "Ia paling kuat di mana peranti banyak, tersebar, berkuasa bateri dan menghantar mesej kecil: penderiaan IAQ dan CO₂, pemeteran kecil, pengesanan kebocoran dan banjir, penderiaan penghunian dan meja, pengelogan suhu rantaian sejuk, pemantauan paras tangki dan tong sampah.",
+    "Kerana ia beroperasi dalam jalur ISM tanpa lesen, tiada kontrak SIM bagi setiap peranti dan tiada caj ketersambungan berulang pada penderia. Kosnya terletak pada gerbang dan platform, sebab itulah LoRaWAN cenderung menang dalam projek dengan berpuluh hingga beribu titik."
+   ]
+  },
+  {
+   "h2": "Di mana ia tidak sesuai",
+   "p": [
+    "Ia bukan pengangkutan video, saluran pengedaran firmware, atau bas kawalan masa nyata keras. Jika anda memerlukan kawalan gelung tertutup sub-saat, gunakan fieldbus berwayar. Jika anda perlu menstrim rakaman kamera, gunakan Wi-Fi HaLow, Ethernet atau 4G/5G.",
+    "Ujian yang jujur: jika penderia boleh menunggu seminit untuk pautan atas seterusnya dan mesejnya muat dalam beberapa dozen bait, LoRaWAN ialah calon. Jika mana-mana jawapannya tidak, ia bukan."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Apakah maksud LoRaWAN?",
+   "a": "Long Range Wide Area Network. Ia ialah lapisan kawalan akses media yang dibina di atas modulasi radio LoRa, distandardkan oleh LoRa Alliance, dan direka untuk peranti berkuasa rendah yang menghantar muatan kecil pada jarak kilometer."
+  },
+  {
+   "q": "Sejauh manakah penderia LoRaWAN boleh mencapai?",
+   "a": "Milesight menyatakan kira-kira 2 km dalam persekitaran bandar dan sehingga 15 km dalam garis pandang luar bandar. Di dalam bangunan, jangkakan beberapa tingkat bagi setiap gerbang dalam bangunan komersial, dan rancang tinjauan tapak daripada mempercayai angka helaian data."
+  },
+  {
+   "q": "Adakah penderia LoRaWAN memerlukan kad SIM atau pelan data?",
+   "a": "Tidak. LoRaWAN beroperasi dalam jalur ISM tanpa lesen, jadi tiada langganan selular bagi setiap peranti. Anda membayar untuk gerbang, backhaul dan platform, bukan untuk ketersambungan setiap penderia."
+  },
+  {
+   "q": "Berapa lamakah bateri LoRaWAN sebenarnya bertahan?",
+   "a": "Bertahun-tahun, bukan berbulan-bulan, tetapi angkanya bergantung pada selang pelaporan, faktor penyebaran dan saiz muatan. Selang 15 minit pada muatan kecil sangat berbeza daripada selang 30 saat; sentiasa kira semula untuk selang anda sendiri daripada menerima angka utama."
+  },
+  {
+   "q": "Adakah LoRaWAN cukup selamat untuk data bangunan?",
+   "a": "Muatan disulitkan dengan AES-128 menggunakan kunci setiap peranti, peranti disahkan semasa sertai, dan semakan integriti mesej menolak bingkai yang diusik. Risiko praktikal ialah penjagaan kunci dan penguncian vendor, bukan lapisan radio."
+  },
+  {
+   "q": "Bolehkah satu gerbang meliputi seluruh bangunan?",
+   "a": "Selalunya ya untuk penderia yang tersebar merentasi tingkat, jika gerbang diletakkan dengan wajar — biasanya tinggi, di tengah dan jauh daripada riser. Kapasiti masa udara, bukan liputan, yang mengehadkan penggunaan padat."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

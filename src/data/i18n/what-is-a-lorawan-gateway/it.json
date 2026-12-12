@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "it",
+ "title": "Che cos'è un gateway LoRaWAN? Copertura, capacità e posizionamento",
+ "metaTitle": "Che cos'è un gateway LoRaWAN? Copertura e capacità | XINCA",
+ "description": "Un gateway LoRaWAN è un ponte radio-IP, non un controller. Cosa fa, quanti nodi gestisce, quale backhaul scegliere e dove installarlo.",
+ "lede": "Un gateway LoRaWAN riceve i pacchetti LoRa dai sensori e li inoltra a un network server tramite IP. Non decodifica i valori dei sensori, non memorizza lo storico e non è un controller: comprendere questa divisione dei compiti è la differenza tra una rete funzionante e un ticket di assistenza.",
+ "sections": [
+  {
+   "h2": "Un ponte, non un cervello",
+   "p": [
+    "Il gateway esegue un packet forwarder. Ascolta sui canali LoRa, incapsula ogni frame ricevuto in un messaggio UDP o MQTT e lo invia a monte. Tutta l'intelligenza — autenticazione dei dispositivi, rimozione dei duplicati, adaptive data rate, pianificazione dei downlink — risiede nel network server.",
+    "Ecco perché un singolo gateway può servire sensori di più produttori contemporaneamente, e perché sostituire un gateway non richiede il riprovisioning dei sensori. Se un fornitore afferma che il suo gateway è indispensabile per i suoi sensori, chiedete cosa succede al formato dei pacchetti quando cambiate gateway."
+   ]
+  },
+  {
+   "h2": "Copertura: cosa significa il numero sulla scheda tecnica",
+   "p": [
+    "I valori di portata riportati nei datasheet presuppongono la linea di vista. In un edificio la domanda utile è quanti piani e quanto calcestruzzo si frappongono tra sensore e antenna. Un gateway in un armadio di montante darà prestazioni inferiori rispetto a uno installato in alto nel controsoffitto di un corridoio, anche con hardware identico.",
+    "Per un tipico piano commerciale, un gateway indoor ogni due-quattro piani è un punto di partenza realistico, da confermare con un sopralluogo con nodo di test piuttosto che con il solo calcolo."
+   ]
+  },
+  {
+   "h2": "La capacità è airtime, non numero di nodi",
+   "p": [
+    "I fornitori dichiarano migliaia di nodi per gateway. Quel valore presuppone che ogni nodo trasmetta raramente e brevemente. Cento sensori che trasmettono ogni 30 secondi satureranno un gateway che potrebbe tranquillamente gestirne mille con trasmissione oraria.",
+    "Anche le regole sul duty cycle nelle bande non licenziate limitano la frequenza di trasmissione di un dispositivo. Quando un progetto sembra stretto, verificate l'airtime aggregato prima di acquistare un secondo gateway: spesso il vero responsabile è l'intervallo di trasmissione."
+   ]
+  },
+  {
+   "h2": "Backhaul, alimentazione e involucro",
+   "p": [
+    "I gateway indoor di solito utilizzano PoE con backhaul Ethernet. I gateway outdoor sono IP67 e possono offrire Ethernet, 4G o entrambi, il che conta su tetti, parcheggi e siti privi di punto dati.",
+    "Se il gateway richiede il 4G, consideratelo un abbonamento separato e un modo di guasto separato: un gateway che perde il backhaul cellulare appare esattamente come un gateway senza sensori nel raggio d'azione finché non verificate lo stato dell'uplink."
+   ]
+  },
+  {
+   "h2": "Gateway, router, network server",
+   "p": [
+    "Un gateway LoRaWAN non è un router cellulare, e un router non è un gateway. Molti siti necessitano di entrambi: un gateway per ricevere i sensori e un router per portare quel traffico su Internet quando non c'è linea fissa.",
+    "Il gateway non è nemmeno il network server. Se lo ospitate internamente, gestite voi il server; se usate una piattaforma del fornitore, il server è loro. Il gateway è la parte intercambiabile nel mezzo."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quanti sensori può gestire un gateway LoRaWAN?",
+   "a": "I fornitori dichiarano migliaia, ma il limite reale è l'airtime aggregato. Mille sensori con trasmissione oraria sono gestibili; cento con trasmissione ogni 30 secondi no. Dimensionate sull'airtime, non sul numero di nodi dichiarato."
+  },
+  {
+   "q": "Serve un gateway della stessa marca dei miei sensori?",
+   "a": "No. Un gateway LoRaWAN inoltra qualsiasi frame LoRaWAN che riceve. Ciò che deve corrispondere è il decoder del payload nel network server, che è una questione di piattaforma, non di gateway."
+  },
+  {
+   "q": "Dove va installato un gateway all'interno?",
+   "a": "In alto, in posizione centrale e lontano dal metallo: il controsoffitto di un corridoio o una parete alta sono preferibili a un armadio di montante. L'altezza dell'antenna e gli ostacoli contano più della portata dichiarata del gateway."
+  },
+  {
+   "q": "Gateway indoor o outdoor?",
+   "a": "Indoor per piani e locali tecnici; outdoor IP67 quando l'area di copertura include tetti, parcheggi, cortili o siti remoti. Le unità outdoor di solito costano di più e richiedono protezione contro le sovratensioni e un kit di montaggio."
+  },
+  {
+   "q": "Un gateway può funzionare senza Internet?",
+   "a": "Può continuare a ricevere frame, ma nulla raggiunge l'application server, quindi nessun dato viene memorizzato o allarmato. Se il sito non ha linea fissa, scegliete un gateway con backhaul 4G e monitorate l'uplink."
+  },
+  {
+   "q": "Quanti gateway servono a un edificio?",
+   "a": "Partite con uno ogni due-quattro piani per un tipico allestimento commerciale, poi eseguite il sopralluogo. Calcestruzzo denso, locali tecnici interrati e vani ascensore aumentano ciascuno il numero."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "es",
+ "title": "¿Qué es una válvula independiente de la presión? EPIV explicada",
+ "metaTitle": "¿Qué es una válvula independiente de presión? EPIV | XINCA",
+ "description": "Las válvulas de control independientes de la presión combinan medición, control, equilibrado y cierre en una sola unidad. Lo que los ingenieros de edificios deben especificar e instalar correctamente",
+ "lede": "Las válvulas de equilibrado añaden un paso de puesta en marcha, un punto de fallo y una pérdida de carga permanente a cada terminal. Las válvulas de control independientes de la presión prometen eliminar ese trabajo. Pero ¿qué significa realmente la independencia de presión hidrónicamente, y qué debe seguir haciendo bien el especificador antes de que la válvula se instale en el tubo de retorno?",
+ "sections": [
+  {
+   "h2": "¿Qué es una válvula independiente de la presión?",
+   "p": [
+    "Una EPIV es una válvula de control caracterizada electrónica e independiente de la presión. No es un único componente, sino tres trabajando juntos: una válvula de control caracterizada, un tubo de medición con sensor de caudal ultrasónico y un actuador. Como el sensor de caudal mide el caudal real, la válvula mantiene el caudal de consigna independientemente de las fluctuaciones de presión en otras partes del circuito. La EPIV de Belimo combina cuatro funciones en una sola unidad: medición, control, equilibrado hidrónico y cierre. El cierre es estanco a las burbujas de aire hasta la tasa de fuga A según EN 12266-1, y el folleto indica 0% de fuga. Los tamaños van de 1/2 a 2 pulgadas NPT con rangos de GPM de 1,65 a 100, con cuerpos bridados de 2,5 a 6 pulgadas de 33 a 793 GPM."
+   ]
+  },
+  {
+   "h2": "Por qué importa la independencia de la presión",
+   "p": [
+    "En un circuito convencional, una válvula de equilibrado se ajusta en la puesta en marcha para dar el caudal de diseño en las condiciones de diseño. Cuando la presión cambia —a medida que otros terminales modulan— ese equilibrio se desplaza, y el caudal en la batería se desvía con él. Una válvula independiente de la presión elimina ese problema en su origen. Como la válvula es independiente de la presión, no hay válvula de equilibrado separada ni puesta en marcha de una válvula de equilibrado. Eso elimina un componente, un ajuste que puede alterarse y una pérdida de carga permanente del circuito. También significa que el caudal especificado se mantiene a medida que el sistema cambia, en lugar de solo en el momento en que el equilibrador dio el visto bueno."
+   ]
+  },
+  {
+   "h2": "Cómo mantiene el caudal la EPIV",
+   "p": [
+    "El sensor de caudal ultrasónico del tubo de medición lee el caudal real, y el actuador ajusta la válvula de control caracterizada para mantener la consigna. El caudal máximo puede ajustarse en campo hasta el 25% del nominal, de modo que un tamaño de cuerpo cubre una gama de servicios y se simplifica el stock. La característica de caudal es porcentaje igual, conmutable a lineal donde el intercambiador de calor tiene un comportamiento de transferencia lineal. La compensación patentada de temperatura y glicol mantiene la medición correcta con mezclas de glicol. Las opciones de comunicación son BACnet MS/TP, Modbus RTU y Belimo MP-Bus; el bus también puede usarse para monitorización mientras la válvula se acciona mediante una señal analógica. La configuración y el diagnóstico mediante NFC y la app Belimo Assistant 2 cubren identificación, cambios de parámetros y datos operativos."
+   ]
+  },
+  {
+   "h2": "Qué hacer bien en obra",
+   "p": [
+    "La independencia de la presión no elimina la disciplina de instalación. Montar en el lado de retorno cuando sea posible —Belimo lo recomienda para reducir la carga térmica sobre los elementos de sellado— y respetar la dirección de caudal marcada sin excepción. La calidad del agua debe cumplir VDI 2035, se recomiendan filtros centrales, y la válvula es solo para sistemas de agua cerrados. Si esto se hace mal, el sensor de caudal o los elementos de sellado pueden no rendir según lo especificado. La garantía de 5 años es una tranquilidad, no un sustituto de una instalación correcta. Los instaladores también deben confirmar el cableado del bus y la disposición de la señal analógica en la fase de diseño, para que las responsabilidades de monitorización y control estén claras antes de que la válvula llegue a obra."
+   ]
+  },
+  {
+   "h2": "Cuándo no usar una válvula independiente de la presión",
+   "p": [
+    "Una EPIV no es universal. Está pensada para sistemas de agua cerrados, por lo que los circuitos abiertos o de paso único quedan fuera de su alcance. La calidad del agua debe cumplir VDI 2035; cuando el agua del sistema no puede mantenerse en ese estándar, el sensor de caudal y los elementos de sellado están en riesgo. Si un proyecto no necesita medición de caudal, comunicación por bus ni caudal máximo ajustable en campo, una válvula de control más simple con una válvula de equilibrado separada puede ser la opción más económica. Y cuando el diseño depende de una válvula que no se monta en el retorno, o cuando no puede garantizarse la dirección del caudal, las condiciones de instalación deben resolverse antes de especificar la EPIV."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Qué significa independiente de la presión en una válvula de control?",
+   "a": "Significa que la válvula mantiene su caudal de consigna incluso cuando cambia la presión diferencial en el circuito. El caudal de una válvula de control convencional varía con la presión, por lo que se ajusta una válvula de equilibrado en la puesta en marcha para compensar. Una EPIV mide el caudal real con un sensor ultrasónico y ajusta la válvula para mantener la consigna, de modo que el caudal se mantiene en el valor de diseño a medida que otros terminales modulan."
+  },
+  {
+   "q": "¿Sustituye una válvula independiente de la presión a una válvula de equilibrado?",
+   "a": "Sí. Como la EPIV es independiente de la presión, no hay válvula de equilibrado separada ni puesta en marcha de una válvula de equilibrado. La función de equilibrado está integrada en la unidad junto con la medición, el control y el cierre. Eso elimina un componente del circuito, un ajuste que puede alterarse y una pérdida de carga permanente, mientras el caudal especificado se mantiene a medida que cambia la presión del sistema."
+  },
+  {
+   "q": "¿Debe montarse una EPIV en el suministro o en el retorno?",
+   "a": "Belimo recomienda el lado de retorno para reducir la carga térmica sobre los elementos de sellado. Debe respetarse la dirección de caudal marcada independientemente del lado utilizado. El montaje en el retorno es una recomendación más que una regla absoluta, pero cuando el diseño se aparta de ella, deben considerarse las implicaciones térmicas para los elementos de sellado antes de la instalación."
+  },
+  {
+   "q": "¿Qué calidad de agua necesita una válvula independiente de la presión?",
+   "a": "La calidad del agua debe cumplir VDI 2035, se recomiendan filtros centrales, y la válvula está pensada solo para sistemas de agua cerrados. Estos requisitos protegen el sensor de caudal ultrasónico del tubo de medición y los elementos de sellado. El tratamiento correcto del agua y los filtros forman parte de la especificación, no son un extra opcional, y la garantía de 5 años no los sustituye."
+  },
+  {
+   "q": "¿Puedo reducir el caudal máximo de una EPIV en campo?",
+   "a": "Sí. El caudal máximo puede ajustarse en campo hasta el 25% del nominal, de modo que un tamaño de cuerpo cubre una gama de servicios. Esto simplifica el stock y permite que un solo cuerpo de válvula sirva para diferentes servicios de terminal. El ajuste se realiza como parte de la configuración, y la característica de caudal es porcentaje igual, conmutable a lineal donde el intercambiador de calor tiene un comportamiento de transferencia lineal."
+  },
+  {
+   "q": "¿Qué opciones de comunicación admite la Belimo EPIV?",
+   "a": "Se admiten BACnet MS/TP, Modbus RTU y Belimo MP-Bus. El bus también puede usarse para monitorización mientras la válvula se acciona mediante una señal analógica, de modo que un proyecto puede combinar control analógico con supervisión basada en bus. La configuración y el diagnóstico mediante NFC y la app Belimo Assistant 2 cubren identificación, cambios de parámetros y datos operativos."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

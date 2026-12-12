@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "id",
+ "title": "Apa Itu Sensor LoRaWAN? Kelas, Baterai, dan Apa yang Sebenarnya Diukur",
+ "metaTitle": "Apa Itu Sensor LoRaWAN? Kelas dan Baterai | XINCA",
+ "description": "Apa yang membuat sensor menjadi LoRaWAN dan bukan sekadar nirkabel, perbedaan kelas perangkat A, B, dan C, serta bagaimana interval pelaporan memengaruhi masa pakai baterai.",
+ "lede": "Sensor LoRaWAN adalah perangkat ujung bertenaga baterai yang mengukur sesuatu di dunia fisik dan mengirimkannya sebagai payload terenkripsi kecil ke gateway. Radio hanyalah separuh cerita — kelas perangkat, interval pelaporan, dan metode commissioning menentukan apakah perangkat ini berfungsi di gedung Anda.",
+ "sections": [
+  {
+   "h2": "Apa yang membuat sensor menjadi LoRaWAN",
+   "p": [
+    "Tiga hal: radio LoRa, tumpukan protokol LoRaWAN (join, enkripsi, penghitung frame, adaptive data rate), dan definisi payload yang dipahami application server. Perangkat dengan radio LoRa tetapi protokol proprietary bukanlah LoRaWAN, meskipun materi pemasarannya menyebut LoRa.",
+    "Definisi payload lebih penting daripada yang diperkirakan pembeli. Dua sensor dari dua vendor bisa sama-sama LoRaWAN namun tetap memerlukan dekoder berbeda di server, itulah sebabnya pemilihan gateway biasanya kurang berdampak dibandingkan pemilihan platform."
+   ]
+  },
+  {
+   "h2": "Kelas perangkat: A, B, dan C",
+   "p": [
+    "Kelas A adalah default dan paling hemat energi. Perangkat mengirim, lalu mendengarkan sebentar pada dua jendela terjadwal. Semua hal lain diinisiasi oleh perangkat, sehingga downlink menunggu hingga uplink berikutnya.",
+    "Kelas B menambahkan jendela penerimaan terjadwal yang dipandu beacon oleh gateway, memberikan latensi downlink yang dapat diprediksi dengan konsekuensi tertentu pada baterai. Kelas C menjaga penerima tetap terbuka hampir terus-menerus — hanya untuk perangkat bertenaga listrik, dan merupakan pilihan tepat ketika Anda memerlukan perintah cepat.",
+    "Sebagian besar sensor gedung adalah Kelas A. Jika desain memerlukan respons perintah di bawah satu menit, itu adalah sinyal spesifikasi: entah menerima interval yang lebih panjang atau beralih ke perangkat bertenaga listrik."
+   ]
+  },
+  {
+   "h2": "Apa yang diukur",
+   "p": [
+    "Set umum untuk gedung adalah suhu dan kelembapan, CO₂, TVOC, dan PM2.5 untuk kualitas udara dalam ruangan; status kontak untuk pintu dan jendela; deteksi kebocoran; level ultrasonik atau radar untuk tangki dan tempat sampah; okupansi dan penghitungan orang; arus dan tegangan untuk pemantauan energi; kelembapan tanah dan cuaca untuk area luar.",
+    "Laju sampling dan laju pelaporan adalah pengaturan yang terpisah. Sensor dapat melakukan sampling setiap menit namun tetap melapor setiap 15 menit, yang memungkinkannya menangkap lonjakan tanpa menanggung biaya airtime untuk mengirim setiap sampel."
+   ]
+  },
+  {
+   "h2": "Commissioning adalah titik tempat proyek terhenti",
+   "p": [
+    "Sensor LoRaWAN harus di-join, diberi interval pelaporan, dan dipetakan ke lokasi di platform. Pada pemasangan 200 sensor, perbedaan antara perangkat dengan provisioning NFC atau Bluetooth dan perangkat yang memerlukan kabel serial diukur dalam hitungan hari.",
+    "Periksa tiga hal sebelum memesan: apakah perangkat dapat di-provision dari ponsel, apakah vendor menerbitkan dekoder payload, dan apakah key dapat diekspor sehingga Anda tidak terjebak jika platform berubah."
+   ]
+  },
+  {
+   "h2": "Masa pakai baterai adalah keputusan desain, bukan spesifikasi produk",
+   "p": [
+    "Angka masa pakai baterai yang diterbitkan mengasumsikan interval pelaporan tertentu. Kurangi interval menjadi setengahnya dan konsumsi energi per hari kurang lebih menjadi dua kali lipat; naikkan spreading factor untuk jangkauan lebih baik dan setiap pesan memakan airtime lebih banyak. Angka pada datasheet adalah titik awal, bukan janji.",
+    "Untuk sebuah gedung, pendekatan praktisnya adalah menetapkan interval yang benar-benar dibutuhkan use case — 15 menit umum untuk IAQ, 60 menit untuk pemantauan level — lalu menentukan ukuran baterai berdasarkan itu, dan memperlakukan sensor apa pun yang tidak mampu mencapai lima tahun pada interval tersebut sebagai item pemeliharaan dengan biaya."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Apakah sensor LoRaWAN sama dengan sensor LoRa?",
+   "a": "Tidak. LoRa adalah modulasi radio; LoRaWAN adalah protokol jaringan di atasnya. Perangkat dapat menggunakan LoRa tanpa berbicara LoRaWAN, dan karenanya tidak akan bergabung dengan network server standar."
+  },
+  {
+   "q": "Apa perbedaan antara Kelas A, B, dan C?",
+   "a": "Kelas A hanya mendengarkan setelah mengirim — daya terendah, paling banyak digunakan sensor. Kelas B menambahkan jendela penerimaan berbasis beacon untuk downlink yang dapat diprediksi. Kelas C menjaga penerima tetap terbuka dan ditujukan untuk perangkat bertenaga listrik yang memerlukan perintah cepat."
+  },
+  {
+   "q": "Seberapa sering sensor LoRaWAN harus melapor?",
+   "a": "Sesuaikan interval dengan konsekuensi dari peristiwa yang terlewat. IAQ dan okupansi umumnya menggunakan 5 hingga 15 menit; level, kebocoran, dan cold-chain sering menggunakan 30 hingga 60 menit dengan alarm berbasis ambang di antaranya."
+  },
+  {
+   "q": "Apakah saya memerlukan satu gateway per jenis sensor?",
+   "a": "Tidak. Satu gateway melayani semua sensor LoRaWAN dalam jangkauan terlepas dari vendornya, asalkan network server dapat mendekode payload mereka. Gateway khusus vendor yang hanya menerima sensor mereka sendiri mengalahkan tujuannya."
+  },
+  {
+   "q": "Dapatkah sensor LoRaWAN berkomunikasi dengan BMS?",
+   "a": "Ya, secara tidak langsung. Application server atau platform mengekspos nilai melalui BACnet, Modbus, MQTT, atau API, dan BMS membacanya di sana. Sensor itu sendiri tidak pernah berbicara BACnet."
+  },
+  {
+   "q": "Apa yang harus saya periksa sebelum membeli 200 unit?",
+   "a": "Provisioning berbasis ponsel, dekoder payload yang diterbitkan, key yang dapat diekspor, masa pakai baterai yang dinyatakan pada interval aktual Anda, dan apakah rating enclosure sesuai dengan ruangan tempat perangkat akan dipasang."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

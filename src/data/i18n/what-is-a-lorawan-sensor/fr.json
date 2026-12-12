@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "fr",
+ "title": "Qu'est-ce qu'un capteur LoRaWAN ? Classes, batteries et ce qu'il mesure réellement",
+ "metaTitle": "Qu'est-ce qu'un capteur LoRaWAN ? Classes et batteries | XINCA",
+ "description": "Ce qui fait qu'un capteur est LoRaWAN et pas seulement sans fil, en quoi diffèrent les classes d'appareils A, B et C, et comment l'intervalle de transmission conditionne l'autonomie de la batterie.",
+ "lede": "Un capteur LoRaWAN est un appareil terminal alimenté par batterie qui mesure une grandeur physique et l'envoie sous forme de petite charge utile chiffrée à une passerelle. La radio ne représente que la moitié de l'histoire — la classe de l'appareil, l'intervalle de transmission et la méthode de mise en service déterminent s'il fonctionnera dans votre bâtiment.",
+ "sections": [
+  {
+   "h2": "Ce qui fait qu'un capteur est LoRaWAN",
+   "p": [
+    "Trois éléments : une radio LoRa, une pile protocolaire LoRaWAN (join, chiffrement, compteurs de trames, débit de données adaptatif) et une définition de charge utile que le serveur d'application comprend. Un appareil doté d'une radio LoRa mais d'un protocole propriétaire n'est pas LoRaWAN, même si le marketing parle de LoRa.",
+    "La définition de la charge utile compte plus que ne l'imaginent les acheteurs. Deux capteurs de deux fournisseurs peuvent tous deux être LoRaWAN et exiger néanmoins des décodeurs différents au niveau du serveur, ce qui explique pourquoi le choix de la passerelle est généralement moins déterminant que celui de la plateforme."
+   ]
+  },
+  {
+   "h2": "Classes d'appareils : A, B et C",
+   "p": [
+    "La classe A est la classe par défaut et la plus économe en énergie. L'appareil émet, puis écoute brièvement lors de deux fenêtres planifiées. Tout le reste est initié par l'appareil, de sorte que les downlinks attendent le prochain uplink.",
+    "La classe B ajoute des fenêtres de réception planifiées, balisées par la passerelle, ce qui offre une latence de downlink prévisible au prix d'une certaine consommation de batterie. La classe C maintient le récepteur ouvert presque en permanence — réservée aux appareils alimentés sur secteur, et le bon choix lorsqu'il faut des commandes rapides.",
+    "La plupart des capteurs de bâtiment sont de classe A. Si une conception exige une réponse aux commandes en moins d'une minute, c'est un signal de spécification : soit accepter un intervalle plus long, soit passer à un appareil alimenté."
+   ]
+  },
+  {
+   "h2": "Ce qu'ils mesurent",
+   "p": [
+    "L'ensemble courant en bâtiment comprend la température et l'humidité, le CO₂, les COV totaux et les PM2,5 pour la qualité de l'air intérieur ; l'état de contact pour portes et fenêtres ; la détection de fuite ; le niveau par ultrasons ou radar pour cuves et bacs ; l'occupation et le comptage de personnes ; le courant et la tension pour le suivi énergétique ; l'humidité du sol et la météo pour l'extérieur.",
+    "La fréquence d'échantillonnage et la fréquence de transmission sont des réglages distincts. Un capteur peut échantillonner chaque minute et ne transmettre que toutes les 15 minutes, ce qui lui permet de détecter un pic sans payer le coût de temps d'antenne lié à la transmission de chaque échantillon."
+   ]
+  },
+  {
+   "h2": "La mise en service, là où les projets s'enlisent",
+   "p": [
+    "Un capteur LoRaWAN doit être joint, doté d'un intervalle de transmission et associé à un emplacement dans la plateforme. Sur une installation de 200 capteurs, la différence entre un appareil doté d'un provisionnement NFC ou Bluetooth et un appareil nécessitant un câble série se mesure en jours.",
+    "Vérifiez trois points avant de commander : l'appareil peut-il être provisionné depuis un téléphone, le fournisseur publie-t-il le décodeur de charge utile, et les clés peuvent-elles être exportées afin de ne pas être bloqué en cas de changement de plateforme."
+   ]
+  },
+  {
+   "h2": "L'autonomie de la batterie est une décision de conception, pas une caractéristique produit",
+   "p": [
+    "Les chiffres d'autonomie publiés supposent un intervalle de transmission donné. Divisez l'intervalle par deux et vous doublez approximativement l'énergie consommée par jour ; augmentez le facteur d'étalement pour une meilleure portée et chaque message coûte plus de temps d'antenne. Le chiffre de la fiche technique est un point de départ, pas une promesse.",
+    "Pour un bâtiment, l'approche pratique consiste à fixer l'intervalle dont le cas d'usage a réellement besoin — 15 minutes est courant pour la QAI, 60 minutes pour le suivi de niveau — puis à dimensionner la batterie en conséquence, et à traiter tout capteur incapable de tenir cinq ans à cet intervalle comme un poste de maintenance avec un coût associé."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Un capteur LoRaWAN est-il identique à un capteur LoRa ?",
+   "a": "Non. LoRa est la modulation radio ; LoRaWAN est le protocole réseau qui la surmonte. Un appareil peut utiliser LoRa sans parler LoRaWAN, et il ne pourra alors pas se joindre à un serveur de réseau standard."
+  },
+  {
+   "q": "Quelle est la différence entre les classes A, B et C ?",
+   "a": "La classe A n'écoute qu'après avoir émis — consommation la plus faible, la plupart des capteurs. La classe B ajoute des fenêtres de réception balisées pour des downlinks prévisibles. La classe C maintient le récepteur ouvert et s'adresse aux appareils alimentés sur secteur nécessitant des commandes rapides."
+  },
+  {
+   "q": "À quelle fréquence un capteur LoRaWAN doit-il transmettre ?",
+   "a": "Adaptez l'intervalle aux conséquences d'un événement manqué. La QAI et l'occupation utilisent couramment 5 à 15 minutes ; le niveau, les fuites et la chaîne du froid utilisent souvent 30 à 60 minutes, avec des alarmes déclenchées par seuil entre-temps."
+  },
+  {
+   "q": "Faut-il une passerelle par type de capteur ?",
+   "a": "Non. Une seule passerelle dessert tous les capteurs LoRaWAN à portée, quel que soit le fournisseur, à condition que le serveur de réseau puisse décoder leurs charges utiles. Les passerelles propres à un fournisseur qui n'acceptent que leurs propres capteurs vont à l'encontre de l'intérêt de la technologie."
+  },
+  {
+   "q": "Un capteur LoRaWAN peut-il communiquer avec une GTB ?",
+   "a": "Oui, indirectement. Le serveur d'application ou la plateforme expose les valeurs via BACnet, Modbus, MQTT ou une API, et la GTB les lit à cet endroit. Le capteur lui-même ne parle jamais BACnet."
+  },
+  {
+   "q": "Que vérifier avant d'en acheter 200 ?",
+   "a": "Le provisionnement depuis un téléphone, un décodeur de charge utile publié, des clés exportables, une autonomie annoncée à votre intervalle réel, et l'adéquation de l'indice de protection du boîtier avec la pièce où il sera installé."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "belimo-sensor-commissioning-nfc",
+ "locale": "fr",
+ "title": "Belimo Smart Sensors : mise en service NFC expliquée",
+ "metaTitle": "Mise en service NFC des capteurs Belimo | XINCA",
+ "description": "Comment les capteurs d'ambiance Belimo utilisent le NFC et l'app Assistant 2 pour la mise en service, la signification de la LED d'état et les réglages à décider avant la mise sous tension.",
+ "lede": "La mise en service des capteurs d'ambiance sur site consomme un temps dont vous disposez rarement. Interrupteurs DIP, séquences de mise sous tension et visites répétées s'additionnent. Les capteurs d'ambiance actuels de Belimo déplacent ce travail vers le NFC et l'app Assistant 2, de sorte que les réglages peuvent être écrits avant la mise sous tension de l'appareil — et vérifiés avant de quitter l'étage.",
+ "sections": [
+  {
+   "h2": "Ce qu'est la mise en service NFC sur les capteurs intelligents Belimo",
+   "p": [
+    "Les capteurs d'ambiance Belimo sont mis en service via NFC à l'aide de l'app Belimo Assistant 2 plutôt que par interrupteurs DIP. La différence pratique est que les réglages peuvent être écrits dans le capteur avant la mise sous tension de l'appareil. Vous approchez un téléphone du capteur, l'app lit ou écrit la configuration, et l'appareil conserve cette configuration jusqu'à sa mise sous tension sur site. Comme il n'y a pas d'interrupteurs physiques à régler, il n'y a ni ambiguïté de position d'interrupteur à vérifier, ni capot à retirer simplement pour modifier un paramètre. La même app guide également la calibration manuelle du point zéro sur les modèles qui la prennent en charge, de sorte que configuration et calibration sont réunies dans un seul outil plutôt que réparties entre matériel et logiciel."
+   ]
+  },
+  {
+   "h2": "Pourquoi c'est important : moins de temps sur site et moins de retours",
+   "p": [
+    "Le temps de mise en service à un étage se perd généralement à cause des séquences, pas des capteurs eux-mêmes. Avec des interrupteurs DIP, l'appareil doit en général être sous tension et accessible avant de pouvoir le régler, et toute modification impose de revenir à l'appareil. La mise en service NFC change l'ordre des opérations : les réglages peuvent être écrits avant la mise sous tension du capteur, si bien que la configuration peut se faire avant ou pendant l'installation plutôt qu'après la mise sous tension. Cela réduit le nombre de déplacements vers un plafond ou une gaine technique et permet de confirmer la configuration d'un capteur dans l'app au lieu d'interpréter des positions d'interrupteurs. Pour les installateurs qui livrent des étages par phases, la possibilité de préconfigurer les appareils hors plafond constitue le principal gain de temps."
+   ]
+  },
+  {
+   "h2": "Comment ça fonctionne : app, NFC et LED d'état",
+   "p": [
+    "Vous configurez le capteur avec l'app Belimo Assistant 2 via NFC. L'app écrit les réglages, et la LED d'état sur l'appareil indique son état : vert signifie opérationnel, clignotant signifie un avertissement, et éteint signifie soit un problème de câblage ou d'alimentation, soit que la LED a été désactivée. Ce dernier point compte lors du dépannage — une LED éteinte n'est pas automatiquement un défaut. Sur les modèles qui auto-calibrent le point zéro toutes les 12 heures, la routine dure environ 15 secondes, si bien qu'un bref changement de comportement pendant cette fenêtre est attendu plutôt qu'un défaut. La calibration manuelle du point zéro est guidée dans l'app lorsque vous devez la réaliser délibérément."
+   ]
+  },
+  {
+   "h2": "Ce qu'il faut bien faire sur site avant la mise sous tension du capteur",
+   "p": [
+    "Décidez vos réglages avant la mise sous tension de l'appareil, car c'est l'avantage que procure le NFC. Confirmez la plage et la configuration de sortie dont vous avez besoin, et sur la plateforme actuelle de capteurs de pression différentielle d'air, notez que les plages sont librement évolutives, que le débit volumique est calculé et que les sorties analogiques sont configurables par pas de 1 V et 1 mA. Confirmez le protocole de bus — les capteurs de la nouvelle plateforme prennent en charge BACnet MS/TP, Modbus RTU et Belimo MP-Bus — afin que l'appareil corresponde au réseau qu'il rejoindra. Décidez si le NFC doit être définitivement désactivé pour un bâtiment à sensibilité sécurité ; l'app confirme à plusieurs reprises car la désactivation est irréversible. Enfin, prévoyez la fenêtre d'auto-calibration sur les modèles qui remettent à zéro toutes les 12 heures."
+   ]
+  },
+  {
+   "h2": "Quand ne pas utiliser la mise en service NFC",
+   "p": [
+    "Il existe des cas où la mise en service NFC n'est pas le bon choix. Si le bâtiment est à sensibilité sécurité, le NFC peut être définitivement désactivé — et comme cette action est irréversible et que l'app confirme à plusieurs reprises, c'est une décision à prendre délibérément au stade de la configuration, et non quelque chose à annuler plus tard. Si le NFC est désactivé, prévoyez comment l'appareil sera configuré et entretenu sans lui. Traitez aussi la LED d'état avec prudence : comme éteint peut signifier que la LED a été désactivée plutôt qu'un défaut, ne vous fiez pas à une LED éteinte seule comme diagnostic. Et lorsqu'un modèle auto-calibre son point zéro toutes les 12 heures pendant environ 15 secondes, planifiez les contrôles pour que cette routine ne soit pas interprétée à tort comme une instabilité."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Les capteurs d'ambiance Belimo peuvent-ils être configurés avant leur mise sous tension ?",
+   "a": "Oui. Les capteurs d'ambiance Belimo sont mis en service via NFC avec l'app Belimo Assistant 2 au lieu d'interrupteurs DIP, et les réglages peuvent être écrits avant la mise sous tension de l'appareil. Cela vous permet de configurer les capteurs avant ou pendant l'installation plutôt que d'attendre leur mise sous tension, ce qui réduit les déplacements vers les plafonds ou les gaines techniques et vous permet de confirmer la configuration dans l'app."
+  },
+  {
+   "q": "Que signifie la LED d'état sur un capteur Belimo ?",
+   "a": "La LED d'état indique l'état de l'appareil : vert signifie opérationnel, clignotant signifie un avertissement, et éteint signifie soit un problème de câblage ou d'alimentation, soit que la LED a été désactivée. Comme éteint peut signifier que la LED a été délibérément désactivée, une LED éteinte ne prouve pas à elle seule un défaut — vérifiez l'alimentation et le câblage avant de supposer que le capteur est en panne."
+  },
+  {
+   "q": "Le NFC peut-il être désactivé sur les capteurs Belimo ?",
+   "a": "Oui. Le NFC peut être définitivement désactivé pour les bâtiments à sensibilité sécurité. L'app Belimo Assistant 2 confirme à plusieurs reprises avant de le faire car la désactivation est irréversible. Traitez cela comme une décision au stade de la configuration : une fois le NFC désactivé, vous avez besoin d'un autre plan pour configurer et entretenir cet appareil, alors confirmez l'exigence avant de le désactiver."
+  },
+  {
+   "q": "À quelle fréquence les capteurs Belimo auto-calibrent-ils le point zéro ?",
+   "a": "Certains modèles auto-calibrent le point zéro toutes les 12 heures, et la routine dure environ 15 secondes. Un bref changement de comportement pendant cette fenêtre est attendu. La calibration manuelle du point zéro est également disponible et guidée dans l'app Belimo Assistant 2, de sorte que vous pouvez l'effectuer délibérément lorsque nécessaire plutôt que d'attendre la routine automatique."
+  },
+  {
+   "q": "Quels protocoles les capteurs de la nouvelle plateforme Belimo prennent-ils en charge ?",
+   "a": "Les capteurs de la nouvelle plateforme prennent en charge BACnet MS/TP, Modbus RTU et Belimo MP-Bus. Confirmez le protocole dont vous avez besoin avant la mise sous tension du capteur afin que l'appareil corresponde au réseau qu'il rejoindra. Sur la plateforme actuelle de capteurs de pression différentielle d'air, les plages sont librement évolutives, le débit volumique est calculé et les sorties analogiques sont configurables par pas de 1 V et 1 mA."
+  },
+  {
+   "q": "Que dois-je décider avant de mettre sous tension un capteur Belimo ?",
+   "a": "Décidez la plage et la configuration de sortie, le protocole de bus (BACnet MS/TP, Modbus RTU ou Belimo MP-Bus), et si le NFC doit être définitivement désactivé pour un bâtiment à sensibilité sécurité — en gardant à l'esprit que la désactivation est irréversible et que l'app confirme à plusieurs reprises. Prévoyez aussi la fenêtre d'auto-calibration sur les modèles qui remettent à zéro toutes les 12 heures pendant environ 15 secondes."
+  }
+ ],
+ "videoId": "KMI-Wb-B6Cc",
+ "videoTitle": "Webinar: How Belimo's Smart Sensors Revolutionize Installation and Building Control",
+ "videoDuration": "PT54M08S",
+ "videoUpload": "2025-12-12",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo sensors product documentation",
+   "url": "https://www.belimo.com/us/en_US/products/sensors",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "Belimo Assistant 2 app documentation",
+   "url": "https://www.belimo.com/us/en_US/products/software",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Belimo sensors and NFC commissioning",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

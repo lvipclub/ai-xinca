@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "nl",
+ "title": "Wat is een druk-onafhankelijke regelaar? EPIV uitgelegd",
+ "metaTitle": "Wat is een druk-onafhankelijke regelaar? EPIV | XINCA",
+ "description": "Druk-onafhankelijke regelkleppen combineren meten, regelen, balanceren en afsluiten in één unit. Wat gebouwtechnici correct moeten specificeren en installeren",
+ "lede": "Balanceerkleppen voegen een inregelstap, een storingspunt en een permanent drukverlies toe aan elke terminal. Druk-onafhankelijke regelkleppen beloven dat werk weg te nemen. Maar wat betekent druk-onafhankelijkheid hydronisch gezien eigenlijk, en wat moet een specifier nog goed doen voordat de klep op de retourleiding gaat?",
+ "sections": [
+  {
+   "h2": "Wat is een druk-onafhankelijke klep?",
+   "p": [
+    "Een EPIV is een elektronische druk-onafhankelijke karakteristieke regelklep. Het is geen enkel component maar drie die samenwerken: een karakteristieke regelklep, een meetbuis met ultrasone flowsensor en een actuator. Omdat de flowsensor het werkelijke debiet meet, houdt de klep het ingestelde debiet vast ongeacht drukfluctuaties elders in het circuit. De EPIV van Belimo combineert vier functies in één unit: meten, regelen, hydronisch balanceren en afsluiten. Afsluiten is luchtdicht tot lekkageklasse A volgens EN 12266-1, en de brochure vermeldt 0% lekkage. Maten lopen van 1/2 tot 2 inch NPT met GPM-bereiken van 1,65 tot 100, met geflensde 2,5 tot 6 inch behuizingen van 33 tot 793 GPM."
+   ]
+  },
+  {
+   "h2": "Waarom druk-onafhankelijkheid ertoe doet",
+   "p": [
+    "In een conventioneel circuit wordt een balanceerklep bij de inregeling ingesteld om ontwerpdebiet bij ontwerpcondities te geven. Wanneer de druk verandert — doordat andere terminals moduleren — verschuift die balans, en het debiet bij de coil drijft mee. Een druk-onafhankelijke klep lost dat probleem bij de bron op. Omdat de klep druk-onafhankelijk is, is er geen aparte balanceerklep en geen inregeling van een balanceerklep. Dat schrapt een component, een instelling die verstoord kan worden, en een permanent drukverlies uit het circuit. Het betekent ook dat het gespecificeerde debiet wordt vastgehouden terwijl het systeem beweegt, in plaats van alleen op het moment dat de balancer het aftekende."
+   ]
+  },
+  {
+   "h2": "Hoe de EPIV het debiet vasthoudt",
+   "p": [
+    "De ultrasone flowsensor van de meetbuis leest het werkelijke debiet, en de actuator past de karakteristieke regelklep aan om het setpoint vast te houden. Het maximumdebiet kan in het veld worden teruggebracht tot 25% van nominaal, zodat één behuizingsmaat een reeks taken dekt en de voorraad wordt vereenvoudigd. De debietkarakteristiek is gelijk percentage, omschakelbaar naar lineair waar de warmtewisselaar lineair overdrachtsgedrag heeft. Gepatenteerde temperatuur- en glycolcompensatie houdt de meting correct bij glycolmengsels. Communicatieopties zijn BACnet MS/TP, Modbus RTU en Belimo MP-Bus; de bus kan ook worden gebruikt voor monitoring terwijl de klep door een analoog signaal wordt aangestuurd. Configuratie en diagnostiek via NFC en de Belimo Assistant 2-app omvatten identificatie, parameterwijzigingen en operationele gegevens."
+   ]
+  },
+  {
+   "h2": "Wat je op locatie goed moet doen",
+   "p": [
+    "Druk-onafhankelijkheid neemt de installatiediscipline niet weg. Monteer indien mogelijk aan de retourzijde — Belimo beveelt dit aan om de thermische belasting op afdichtingselementen te verlagen — en neem de gemarkeerde stromingsrichting zonder uitzondering in acht. De waterkwaliteit moet voldoen aan VDI 2035, centrale strainers worden aanbevolen, en de klep is uitsluitend voor gesloten watersystemen. Doe dit verkeerd en de flowsensor of afdichtingselementen presteren mogelijk niet zoals gespecificeerd. De garantie van 5 jaar is een geruststelling, geen vervanging voor correcte installatie. Aannemers moeten ook in de ontwerpfase de busbekabeling en de analoge signaalopstelling bevestigen, zodat verantwoordelijkheden voor monitoring en regeling duidelijk zijn voordat de klep op locatie aankomt."
+   ]
+  },
+  {
+   "h2": "Wanneer geen druk-onafhankelijke klep te gebruiken",
+   "p": [
+    "Een EPIV is niet universeel. Hij is bedoeld voor gesloten watersystemen, dus open of once-through circuits vallen buiten zijn toepassingsgebied. De waterkwaliteit moet voldoen aan VDI 2035; waar het systeemwater niet op dat niveau kan worden gehouden, lopen de flowsensor en afdichtingselementen risico. Als een project geen behoefte heeft aan debietmeting, buscommunicatie of in het veld instelbaar maximumdebiet, kan een eenvoudiger regelklep met een aparte balanceerklep de economischer keuze zijn. En waar het ontwerp uitgaat van een klep die niet op de retour is gemonteerd, of waar de stromingsrichting niet kan worden gegarandeerd, moeten de installatiecondities worden opgelost voordat de EPIV wordt gespecificeerd."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Wat betekent druk-onafhankelijk bij een regelklep?",
+   "a": "Het betekent dat de klep het ingestelde debiet vasthoudt, zelfs wanneer het differentiaaldruk over het circuit verandert. Het debiet van een conventionele regelklep varieert met de druk, dus wordt bij de inregeling een balanceerklep ingesteld om te compenseren. Een EPIV meet het werkelijke debiet met een ultrasone sensor en past de klep aan om het setpoint te handhaven, zodat het debiet op de ontwerpwaarde blijft terwijl andere terminals moduleren."
+  },
+  {
+   "q": "Vervangt een druk-onafhankelijke klep een balanceerklep?",
+   "a": "Ja. Omdat de EPIV druk-onafhankelijk is, is er geen aparte balanceerklep en geen inregeling van een balanceerklep. De balanceerfunctie is in de unit ingebouwd naast meten, regelen en afsluiten. Dat verwijdert een component uit het circuit, een instelling die verstoord kan worden, en een permanent drukverlies, terwijl het gespecificeerde debiet wordt vastgehouden terwijl de systeemdruk beweegt."
+  },
+  {
+   "q": "Moet een EPIV op de aanvoer of retour worden gemonteerd?",
+   "a": "Belimo beveelt de retourzijde aan om de thermische belasting op de afdichtingselementen te verlagen. De gemarkeerde stromingsrichting moet in acht worden genomen ongeacht welke zijde wordt gebruikt. Montage aan de retourzijde is een aanbeveling en geen absolute regel, maar waar het ontwerp daarvan afwijkt, moeten de thermische implicaties voor de afdichtingselementen vóór installatie worden overwogen."
+  },
+  {
+   "q": "Welke waterkwaliteit heeft een druk-onafhankelijke klep nodig?",
+   "a": "De waterkwaliteit moet voldoen aan VDI 2035, centrale strainers worden aanbevolen, en de klep is uitsluitend bedoeld voor gesloten watersystemen. Deze eisen beschermen de ultrasone flowsensor van de meetbuis en de afdichtingselementen. Correcte waterbehandeling en strainers maken deel uit van de specificatie, niet als optie, en de garantie van 5 jaar vervangt ze niet."
+  },
+  {
+   "q": "Kan ik het maximumdebiet van een EPIV in het veld verlagen?",
+   "a": "Ja. Het maximumdebiet kan in het veld worden teruggebracht tot 25% van nominaal, zodat één behuizingsmaat een reeks taken dekt. Dit vereenvoudigt de voorraad en laat één klephuis verschillende terminaltaken bedienen. De instelling wordt onderdeel van de configuratie, en de debietkarakteristiek is gelijk percentage, omschakelbaar naar lineair waar de warmtewisselaar lineair overdrachtsgedrag heeft."
+  },
+  {
+   "q": "Welke communicatieopties ondersteunt de Belimo EPIV?",
+   "a": "BACnet MS/TP, Modbus RTU en Belimo MP-Bus worden ondersteund. De bus kan ook worden gebruikt voor monitoring terwijl de klep door een analoog signaal wordt aangestuurd, zodat een project analoge regeling kan combineren met busgebaseerd toezicht. Configuratie en diagnostiek via NFC en de Belimo Assistant 2-app omvatten identificatie, parameterwijzigingen en operationele gegevens."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "nl",
+ "title": "Wat is een LoRaWAN-sensor? Klassen, batterijen en wat hij daadwerkelijk meet",
+ "metaTitle": "Wat is een LoRaWAN-sensor? Klassen en batterijen | XINCA",
+ "description": "Wat een sensor LoRaWAN maakt in plaats van alleen draadloos, hoe apparaatklassen A, B en C verschillen, en hoe het rapportage-interval de batterijduur bepaalt.",
+ "lede": "Een LoRaWAN-sensor is een batterijgevoed eindapparaat dat iets in de fysieke wereld meet en dat als een kleine versleutelde payload naar een gateway stuurt. De radio is maar de helft van het verhaal — de apparaatklasse, het rapportage-interval en de inbedrijfstellingsmethode bepalen of hij in uw gebouw werkt.",
+ "sections": [
+  {
+   "h2": "Wat een sensor LoRaWAN maakt",
+   "p": [
+    "Drie dingen: een LoRa-radio, een LoRaWAN-protocolstack (join, versleuteling, frame counters, adaptive data rate) en een payloaddefinitie die de applicatieserver begrijpt. Een apparaat met een LoRa-radio maar een eigen protocol is geen LoRaWAN, ook als de marketing LoRa zegt.",
+    "De payloaddefinitie is belangrijker dan kopers verwachten. Twee sensoren van twee leveranciers kunnen beide LoRaWAN zijn en toch verschillende decoders op de server vereisen; daarom is de keuze van de gateway meestal minder bepalend dan de keuze van het platform."
+   ]
+  },
+  {
+   "h2": "Apparaatklassen: A, B en C",
+   "p": [
+    "Klasse A is de standaard en het zuinigst in energie. Het apparaat zendt, en luistert daarna kort in twee geplande vensters. Al het overige wordt door het apparaat geïnitieerd, dus downlinks wachten tot de volgende uplink.",
+    "Klasse B voegt geplande ontvangstvensters toe die door de gateway worden gebeaconed, wat een voorspelbare downlink-latentie geeft tegen enige batterijkosten. Klasse C houdt de ontvanger vrijwel continu open — alleen voor netgevoede apparaten, en de juiste keuze wanneer u snelle commando's nodig hebt.",
+    "De meeste gebouwsensoren zijn klasse A. Als een ontwerp een commandorespons van minder dan een minuut vereist, is dat een specificatiesignaal: accepteer een langer interval of stap over op een gevoed apparaat."
+   ]
+  },
+  {
+   "h2": "Wat ze meten",
+   "p": [
+    "De gangbare set voor gebouwen is temperatuur en luchtvochtigheid, CO₂, TVOC en PM2.5 voor binnenluchtkwaliteit; contactstatus voor deuren en ramen; lekdetectie; ultrasone of radar-niveaumeting voor tanks en containers; bezetting en personentelling; stroom en spanning voor energiemonitoring; bodemvochtigheid en weer voor buiten.",
+    "Bemonsteringsfrequentie en rapportagefrequentie zijn afzonderlijke instellingen. Een sensor kan elke minuut meten en toch elke 15 minuten rapporteren; zo vangt hij een piek op zonder de airtime-kosten te betalen van elke meting verzenden."
+   ]
+  },
+  {
+   "h2": "Inbedrijfstelling is waar projecten vastlopen",
+   "p": [
+    "Een LoRaWAN-sensor moet worden gejoined, een rapportage-interval krijgen en aan een locatie in het platform worden gekoppeld. Bij een uitrusting van 200 sensoren wordt het verschil tussen een apparaat met NFC- of Bluetooth-provisioning en een dat een seriële kabel nodig heeft, in dagen gemeten.",
+    "Controleer drie dingen voordat u bestelt: kan het apparaat vanaf een telefoon worden geprovisioneerd, publiceert de leverancier de payloaddecoder, en kunnen sleutels worden geëxporteerd zodat u niet vastzit als het platform verandert."
+   ]
+  },
+  {
+   "h2": "Batterijduur is een ontwerpbeslissing, geen productspecificatie",
+   "p": [
+    "Gepubliceerde batterijcijfers gaan uit van een rapportage-interval. Halveer het interval en u verdubbelt ruwweg de energie per dag; verhoog de spreading factor voor beter bereik en elk bericht kost meer airtime. Het getal op de datasheet is een uitgangspunt, geen belofte.",
+    "Voor een gebouw is de praktische aanpak: stel het interval vast dat de use case daadwerkelijk nodig heeft — 15 minuten is gangbaar voor IAQ, 60 minuten voor niveaumonitoring — dimension eer vervolgens de batterij daarop, en behandel elke sensor die op dat interval geen vijf jaar haalt als een onderhoudspost met een kostenplaatje."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is een LoRaWAN-sensor hetzelfde als een LoRa-sensor?",
+   "a": "Nee. LoRa is de radiomodulatie; LoRaWAN is het netwerkprotocol daarbovenop. Een apparaat kan LoRa gebruiken zonder LoRaWAN te spreken, en zal dan niet joinen op een standaard netwerkserver."
+  },
+  {
+   "q": "Wat is het verschil tussen klasse A, B en C?",
+   "a": "Klasse A luistert alleen nadat het heeft gezonden — laagste vermogen, de meeste sensoren. Klasse B voegt gebeaconde ontvangstvensters toe voor voorspelbare downlinks. Klasse C houdt de ontvanger open en is voor netgevoede apparaten die snelle commando's nodig hebben."
+  },
+  {
+   "q": "Hoe vaak moet een LoRaWAN-sensor rapporteren?",
+   "a": "Stem het interval af op de consequentie van een gemist event. IAQ en bezetting gebruiken gangbaar 5 tot 15 minuten; niveau, lek en cold-chain vaak 30 tot 60 minuten met drempelgeactiveerde alarmen daartussen."
+  },
+  {
+   "q": "Heb ik een gateway per sensortype nodig?",
+   "a": "Nee. Eén gateway bedient alle LoRaWAN-sensoren binnen bereik, ongeacht de leverancier, mits de netwerkserver hun payloads kan decoderen. Leveranciersspecifieke gateways die alleen hun eigen sensoren accepteren, ondermijnen het principe."
+  },
+  {
+   "q": "Kan een LoRaWAN-sensor met een BMS communiceren?",
+   "a": "Ja, indirect. De applicatieserver of het platform stelt de waarden beschikbaar via BACnet, Modbus, MQTT of een API, en het BMS leest ze daar. De sensor zelf spreekt nooit BACnet."
+  },
+  {
+   "q": "Wat moet ik controleren voordat ik er 200 koop?",
+   "a": "Provisioning vanaf een telefoon, een gepubliceerde payloaddecoder, exporteerbare sleutels, een opgegeven batterijduur bij uw werkelijke interval, en of de behuizingsclassificatie past bij de ruimte waar hij naartoe gaat."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

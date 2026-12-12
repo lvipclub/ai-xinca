@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "fi",
+ "title": "Moottoroidut vyöhykeventtiilit: miten ne toimivat ja milloin sellaista käytetään",
+ "metaTitle": "Moottoroitu vyöhykeventtiili: on/off vs moduloiva | XINCA",
+ "description": "Miten moottoroidut vyöhykeventtiilit toimivat, miten niitä ohjataan lämmityspiirissä, yleisimmät viat ja miten valitaan on/off- ja moduloivan venttiilin välillä.",
+ "lede": "Jumiin jäävä, suriseva tai pumpun käynnistämättä jättävä vyöhykeventtiili voi muuttaa yksinkertaisen lämmityspiirin huoltokäynniksi. Ymmärtämällä, mitä moottoroitu vyöhykeventtiili tekee, miten sitä kytketään ja sopiiko on/off- vai moduloiva yksikkö kuormalle, voidaan suurin osa näistä ongelmista estää jo ennen asennusta.",
+ "sections": [
+  {
+   "h2": "Mitä moottoroitu vyöhykeventtiili tekee",
+   "p": [
+    "Moottoroitu vyöhykeventtiili ohjaa veden virtausta lämmitys- tai jäähdytyspiirin osassa. Honeywell V4043 tarjoaa esimerkiksi kaksiasentoisen, suoraläpivirtaavan vesi-ohjauksen, ja se koostuu toimilaiteen moottorista ja venttiilirungosta. Kaksiasentoisessa venttiilissä toimilaitteen moottori ajaa venttiilin täysin auki tai täysin kiinni termostaatin tai säätimen kytketyn koskettimen ohjaamana. Se ei asetu väliasentoihin. Joissakin malleissa, kuten tietyissä V8043 5000 -sarjan yksiköissä, jotka on mitoitettu jopa 300 psi:n tuloveden käyttöpaineelle, on sisäänrakennettu apurajakytkin. Tämä kytkin mahdollistaa apulaitteiden sekvensoinnin, esimerkiksi pumpun tai polttimen käynnistämisen vasta, kun venttiili on auki."
+   ]
+  },
+  {
+   "h2": "Missä vyöhykeventtiili sijaitsee piirissä",
+   "p": [
+    "Venttiili asennetaan yhtä vyöhykettä palvelevaan putkistoon, jolloin se eristää tai päästää virtauksen kyseiselle kuormalle koko järjestelmän sijaan. Kaksitieventtiili muuttaa virtausta kuorman läpi; kolmitieventtiili ohjaa virtausta kahden reitin välillä. Toimilaite on kytketty termostaattiin tai säätimen, joka pyytää lämpöä, ja venttiilirunko sijaitsee meno- tai paluuputkessa suunnittelun mukaisesti. Jos apurajakytkin on asennettu, se kytketään pumpun tai polttimen ohjauspiiriin, jotta laitteet käyvät vasta, kun venttiili on saavuttanut aukiasentonsa. Tämä sekvensointi suojaa kattilaa ja pumppua kuivakäynniltä suljettua venttiiliä vasten."
+   ]
+  },
+  {
+   "h2": "Miten venttiiliä ohjataan",
+   "p": [
+    "Kaksiasentoisia venttiileitä ohjataan termostaatin tai säätimen kytketyllä koskettimella, ei suhteellisella signaalilla. Kosketin sulkeutuu, toimilaitteen moottori ajaa venttiilin auki ja rajakytkin vahvistaa asennon, jos sellainen on asennettu. Kun kosketin avautuu, toimilaitteen moottori palauttaa venttiilin kiinni. Moduloiva venttiili on erilainen: se ottaa 0-10 V tai vastaavan signaalin ja asettuu väliasentoihin ohjaamaan virtausta tai lämpötilaa. Myös toimilaitteen käyttäytyminen virtakatkoksessa on tärkeää. Jousipalautteiset toimilaitteet ajavat venttiilin määritettyyn asentoon, kun virta katkeaa; ilman jousipalautusta olevat toimilaitteet pysyvät paikallaan. V4043:ssa on käsikäyttöinen avaaja, joten venttiiliä voidaan käyttää sähkökatkon aikana, ja se palaa automaattiseen asentoonsa, kun virta palautuu."
+   ]
+  },
+  {
+   "h2": "Mikä menee pieleen asennuspaikalla",
+   "p": [
+    "Useimmat viat johtuvat oletuksista johdotuksesta tai toimilaitteen käyttäytymisestä. Liittimien merkinnät ja johdinten värit vaihtelevat mallien välillä, joten toimilaitteen johdotuskaavio on auktoriteetti, ei nyrkkisääntö. Venttiili, joka ei koskaan avaudu, voi olla ohjauskoskettimen ongelma eikä viallinen moottori; venttiili, joka ei koskaan käynnistä pumppua, voi johtua väärään piiriin kytketystä rajakytkimestä. Venttiili, joka pysyy paikallaan virtakatkoksen jälkeen, voi olla ilman jousipalautusta oleva yksikkö, joka toimii suunnitellusti. V4043:n käsikäyttöinen avaaja mahdollistaa käytön sähkökatkon aikana, mutta venttiili palaa automaattiseen asentoonsa, kun virta palautuu, joten se ei ole pysyvä ohitus. Tarkista kaavio ennen toimilaitteen tuomitsemista."
+   ]
+  },
+  {
+   "h2": "Valinta on/off- ja moduloivan venttiilin välillä",
+   "p": [
+    "Valitse kaksiasentoinen venttiili, kun vyöhyke tarvitsee on/off-ohjauksen: termostaatti pyytää, venttiili avautuu, pumppu tai poltin sekvensoidaan rajakytkimen kautta ja vyöhyke käy mitoitusvirralla. Tämä sopii useimpiin kotitalouksien ja pienten liiketilojen vyöhykkeisiin. Valitse moduloiva venttiili, kun kuorma tarvitsee välivirtausta tai lämpötilan säätöä, koska se ottaa 0-10 V tai vastaavan signaalin ja asettuu väliasentoihin täysin auki tai kiinni -asennon sijaan. Sitten päätetään kaksi- vai kolmitieventtiilistä: kaksitieventtiili muuttaa virtausta kuorman läpi, kolmitieventtiili ohjaa virtausta kahden reitin välillä. Lopuksi määritetään jousipalautteinen tai ilman jousipalautusta oleva toimilaite sen mukaan, mitä järjestelmän on tehtävä virtakatkoksessa."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Mikä on ero kaksiasentoisen ja moduloivan vyöhykeventtiilin välillä?",
+   "a": "Kaksiasentoinen venttiili on joko täysin auki tai täysin kiinni, ja sitä ohjataan termostaatin tai säätimen kytketyllä koskettimella. Moduloiva venttiili ottaa 0-10 V tai vastaavan signaalin ja asettuu väliasentoihin ohjaamaan virtausta tai lämpötilaa. Kaksiasentoinen sopii on/off-vyöhykkeisiin; moduloiva sopii kuormille, jotka tarvitsevat suhteellista säätöä."
+  },
+  {
+   "q": "Miten moottoroitua vyöhykeventtiiliä ohjataan?",
+   "a": "Kaksiasentoista venttiiliä ohjataan termostaatin tai säätimen kytketyllä koskettimella, ei suhteellisella signaalilla. Kosketin sulkeutuu ja toimilaitteen moottori ajaa venttiilin auki; kun se avautuu, rajakytkin voi käynnistää pumpun tai polttimen, jos sellainen on asennettu. Kun kosketin avautuu, venttiili palaa kiinni."
+  },
+  {
+   "q": "Mitä apurajakytkin tekee vyöhykeventtiilissä?",
+   "a": "Sisäänrakennettu apurajakytkin mahdollistaa apulaitteiden sekvensoinnin, esimerkiksi pumpun tai polttimen käynnistämisen vasta, kun venttiili on auki. Tietyissä V8043 5000 -sarjan malleissa on tämä ominaisuus. Se estää pumppua tai poltinta käymästä suljettua venttiiliä vasten."
+  },
+  {
+   "q": "Voinko avata vyöhykeventtiilin manuaalisesti sähkökatkon aikana?",
+   "a": "Honeywell V4043:ssa on käsikäyttöinen avaaja, joten venttiiliä voidaan käyttää sähkökatkon aikana. Venttiili palaa automaattiseen asentoonsa, kun virta palautuu, joten käsikäyttöinen avaaja on tarkoitettu tilapäiseen käyttöön, ei pysyväksi ohitukseksi. Tarkista toimilaitteen kaaviosta oikea menettely."
+  },
+  {
+   "q": "Pitäisikö minun käyttää kaksi- vai kolmitieventtiiliä?",
+   "a": "Kaksitieventtiili muuttaa virtausta kuorman läpi, joten se sopii vyöhykkeelle, joka yksinkertaisesti kytketään päälle tai pois. Kolmitieventtiili ohjaa virtausta kahden reitin välillä, mikä sopii vaihto- tai ohjausjärjestelyihin. Valinta riippuu putkistosta ja siitä, mitä vyöhykkeen on tehtävä, ei toimilaitteesta."
+  },
+  {
+   "q": "Miksi vyöhykeventtiilin johdotus ei vastaa kaaviota?",
+   "a": "Liittimien merkinnät ja johdinten värit vaihtelevat mallien välillä, joten toimilaitteen johdotuskaavio on auktoriteetti, ei nyrkkisääntö. Kytke aina kyseisen toimilaitteen mukana toimitettuun kaavioon. Jos venttiili ei avaudu tai käynnistä pumppua, tarkista ohjauskosketin ja rajakytkinpiiri ennen toimilaitteen vaihtamista."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

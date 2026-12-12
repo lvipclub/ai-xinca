@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "vi",
+ "title": "Cổng LoRaWAN là gì? Vùng phủ, dung lượng và vị trí lắp đặt",
+ "metaTitle": "Cổng LoRaWAN là gì? Vùng phủ và dung lượng | XINCA",
+ "description": "Cổng LoRaWAN là cầu nối vô tuyến sang IP, không phải bộ điều khiển. Nó làm gì, chịu được bao nhiêu node, chọn backhaul nào và lắp ở đâu.",
+ "lede": "Cổng LoRaWAN nhận gói LoRa từ cảm biến và chuyển tiếp lên network server qua IP. Nó không giải mã giá trị cảm biến, không lưu lịch sử và không phải bộ điều khiển — hiểu rõ sự phân chia nhiệm vụ này là khác biệt giữa một mạng hoạt động được và một ticket hỗ trợ.",
+ "sections": [
+  {
+   "h2": "Cầu nối, không phải bộ não",
+   "p": [
+    "Cổng chạy packet forwarder. Nó lắng nghe trên các kênh LoRa, bọc mỗi khung nhận được vào một thông điệp UDP hoặc MQTT rồi gửi lên trên. Toàn bộ phần trí tuệ — xác thực thiết bị, loại bỏ trùng lặp, tốc độ dữ liệu thích ứng, lập lịch downlink — nằm ở network server.",
+    "Đó là lý do một cổng có thể phục vụ cảm biến từ nhiều nhà cung cấp cùng lúc, và vì sao thay cổng không cần cấp phát lại cảm biến. Nếu nhà cung cấp nói rằng phải dùng cổng của họ cho cảm biến của họ, hãy hỏi điều gì xảy ra với định dạng gói khi bạn đổi cổng."
+   ]
+  },
+  {
+   "h2": "Vùng phủ: con số trên hộp có nghĩa gì",
+   "p": [
+    "Thông số tầm phủ trên datasheet giả định đường truyền thẳng. Trong tòa nhà, câu hỏi hữu ích là có bao nhiêu tầng và bao nhiêu bê tông giữa cảm biến và anten. Một cổng trong tủ riser sẽ hoạt động kém hơn cổng lắp cao trên trần hành lang, dù phần cứng giống hệt.",
+    "Với một mặt bằng thương mại điển hình, một cổng trong nhà cho mỗi hai đến bốn tầng là điểm khởi đầu thực tế, được xác nhận bằng khảo sát hiện trường với node thử thay vì chỉ tính toán."
+   ]
+  },
+  {
+   "h2": "Dung lượng là airtime, không phải số node",
+   "p": [
+    "Nhà cung cấp quảng cáo hàng nghìn node mỗi cổng. Con số đó giả định mỗi node truyền không thường xuyên và ngắn. Một trăm cảm biến báo mỗi 30 giây sẽ làm bão hòa một cổng mà lẽ ra có thể thoải mái chịu được một nghìn cảm biến báo mỗi giờ.",
+    "Quy định duty cycle trong băng tần không cấp phép cũng giới hạn tần suất truyền của thiết bị. Khi thiết kế có vẻ căng, hãy kiểm tra tổng airtime trước khi mua cổng thứ hai — thường thì chu kỳ báo cáo mới là thủ phạm thực sự."
+   ]
+  },
+  {
+   "h2": "Backhaul, nguồn và vỏ bảo vệ",
+   "p": [
+    "Cổng trong nhà thường dùng PoE với backhaul Ethernet. Cổng ngoài trời đạt IP67 và có thể có Ethernet, 4G hoặc cả hai, điều này quan trọng trên mái nhà, bãi đỗ xe và các công trường không có điểm cắm dữ liệu.",
+    "Nếu cổng cần 4G, hãy coi đó là một gói thuê bao riêng và một chế độ lỗi riêng: cổng mất backhaul di động trông giống hệt cổng không có cảm biến trong tầm cho đến khi bạn kiểm tra trạng thái uplink."
+   ]
+  },
+  {
+   "h2": "Cổng, router, network server",
+   "p": [
+    "Cổng LoRaWAN không phải router di động, và router không phải cổng. Nhiều công trường cần cả hai: một cổng để nghe cảm biến, và một router để đưa lưu lượng đó lên internet khi không có đường truyền cố định.",
+    "Cổng cũng không phải network server. Nếu tự vận hành, bạn tự chạy server; nếu dùng nền tảng của nhà cung cấp, server là của họ. Cổng là phần có thể thay thế ở giữa."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Một cổng LoRaWAN xử lý được bao nhiêu cảm biến?",
+   "a": "Nhà cung cấp quảng cáo hàng nghìn, nhưng giới hạn thực sự là tổng airtime. Một nghìn cảm biến báo mỗi giờ là thoải mái; một trăm cảm biến báo mỗi 30 giây thì không. Hãy tính theo airtime, không theo con số node trên tiêu đề."
+  },
+  {
+   "q": "Tôi có cần cổng cùng hãng với cảm biến không?",
+   "a": "Không. Cổng LoRaWAN chuyển tiếp bất kỳ khung LoRaWAN nào nó nghe được. Thứ phải khớp là bộ giải mã payload tại network server, đó là vấn đề của nền tảng chứ không phải của cổng."
+  },
+  {
+   "q": "Nên lắp cổng ở đâu trong nhà?",
+   "a": "Cao, trung tâm và tránh kim loại — trần hành lang hoặc tường cao tốt hơn tủ riser. Chiều cao anten và vật cản quan trọng hơn tầm phủ ghi trên cổng."
+  },
+  {
+   "q": "Cổng trong nhà hay ngoài trời?",
+   "a": "Trong nhà cho mặt bằng tầng và phòng kỹ thuật; ngoài trời IP67 khi vùng phủ bao gồm mái nhà, bãi đỗ xe, sân hoặc công trường xa. Thiết bị ngoài trời thường đắt hơn và cần bảo vệ chống sét lan truyền cùng bộ lắp đặt."
+  },
+  {
+   "q": "Cổng có hoạt động được khi không có internet không?",
+   "a": "Nó vẫn tiếp tục nhận khung, nhưng không có gì đến được application server, nên không có dữ liệu nào được lưu hay báo động. Nếu công trường không có đường truyền cố định, hãy chọn cổng có backhaul 4G và giám sát uplink."
+  },
+  {
+   "q": "Một tòa nhà cần bao nhiêu cổng?",
+   "a": "Bắt đầu với một cổng cho mỗi hai đến bốn tầng cho một công trình thương mại điển hình, sau đó khảo sát. Bê tông dày, phòng kỹ thuật tầng hầm và lõi thang máy đều đẩy con số lên."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

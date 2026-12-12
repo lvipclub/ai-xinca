@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "fi",
+ "title": "Differentiaalipainelähettimen valinta",
+ "metaTitle": "Differentiaalipainelähettimen valinta | XINCA",
+ "description": "Näin valitset ja asennat differentiaalipainelähettimen: mittausalueen valinta, asennus, kytkentä ja ryömintä luotettavien pitkäaikaismittausten varmistamiseksi.",
+ "lede": "Differentiaalipainelähettimestä on hyötyä vain, jos sen lukema pysyy luotettavana asennuksen jälkeen. Mittausalue, asennus, kytkentä ja ryömintä vaikuttavat kaikki pitkäaikaistarkkuuteen. Tässä oppaassa selitetään, miten Series MS Magnesense -lähetin valitaan ja asennetaan, jotta talotekniikan suunnittelijat ja urakoitsijat saavat luotettavia mittauksia vuosiksi.",
+ "sections": [
+  {
+   "h2": "Mitä differentiaalipainelähetin mittaa",
+   "p": [
+    "Series MS Magnesense mittaa ilman ja syttymättömien yhteensopivien kaasujen paine-eroa. Se voidaan myös asettaa ilmoittamaan ilmavirran nopeutta, mikä tekee siitä hyödyllisen sekä virtauksen todentamiseen että paineen seurantaan. Mittaus on kahden paineyhteen välinen ero, joten sekä korkea- että matalapainepuoli on kytkettävä oikein, jotta lukemalla olisi merkitystä. Prosessiliitäntä on 3/16 tuuman sisähalkaisijalla varustettu letku. Kotelo on NEMA 4X (IP66), joten laite voidaan asentaa alueille, jotka saatetaan pestä tai jotka altistuvat pölylle ja kosteudelle. Sen ymmärtäminen, mitä laite todella vertaa, on ensimmäinen askel kohti luotettavaa lukemaa."
+   ]
+  },
+  {
+   "h2": "Oikean mittausalueen valinta",
+   "p": [
+    "Mittausalueen valinta määrää sekä erottelukyvyn että tarkkuuden. Series MS tarjoaa 0.25, 0.5, 2, 5, 10, 15 ja 25 in w.c. -alueet sekä 0.1 in w.c. ja 1 in w.c. -alueet. Tarkkuus on +/-1 % täydestä asteikosta alueilla 0.25, 0.5, 2, 5, 10, 15 ja 25 in w.c. sekä +/-2 % alueilla 0.1 in w.c. ja 1 in w.c. ja kaikilla kaksisuuntaisilla alueilla. Valitse alue, jolla normaali käyttöpaine osuu asteikon yläosaan, koska tarkkuus ilmoitetaan prosentteina täydestä asteikosta. Yksikkö, joka on mitoitettu selvästi todellista painetta suuremmaksi, antaa suuremman absoluuttisen virheen. Suurin käyttöpaine on 1 psi, ja murtumispaine on 10 psi."
+   ]
+  },
+  {
+   "h2": "Vakaan lukeman mahdollistava asennus",
+   "p": [
+    "Asenna lähetin pystysuoralle pinnalle liitännät alaspäin. Tämä asento estää kosteuden pääsyn yhteisiin tai kaapeliläpivientiin ja pitää kalvon pystysuorassa, jolloin painovoima ei vaikuta siihen. Kanava-asennuksessa pidä anturi etäällä puhaltimista, kulmista, lämmitys- ja jäähdytyspattereista sekä muista laitteista, jotka häiritsevät mitattavaa painetta. Nämä häiriöt aiheuttavat turbulenssia ja vääriä paine-eroja, joita mikään kalibrointi ei voi korjata. Kotelo on NEMA 4X (IP66), mutta tämä luokitus edellyttää laitteen oikeaa asennusta. Huono asennuspaikka on yksi yleisimmistä syistä siihen, että lähetin näyttää ryömivän tai antavan virheellisiä lukemia."
+   ]
+  },
+  {
+   "h2": "Lähettimen oikea kytkentä",
+   "p": [
+    "Kytkentä riippuu valitusta yksiköstä. Kaksijohtimiset yksiköt toimivat 10-35 VDC -jännitteellä ja antavat 4-20 mA -lähdön; niitä ei saa käyttää vaihtovirralla. Kolmijohtimiset yksiköt toimivat 17-36 VDC -jännitteellä tai eristetyllä 21.6-33 VAC -jännitteellä ja antavat 0-10 V tai 0-5 V -lähdön. Varmista ennen virran kytkemistä, että syöttö vastaa yksikköä, ja pidä kaapeliläpivienti alaspäin osana asennusasentoa. Lähtötyyppi vaikuttaa myös siihen, miten rakennuksen hallintajärjestelmä tulkitsee signaalin. Neliöjuurilähtö voidaan valita pitot-putkille ja vastaaville virtausantureille; juuri tämä muuttaa painelukeman nopeuslukemaksi. Aseta lähtötila ennen käyttöönottoa, jotta BAS vastaanottaa odotetun signaalin."
+   ]
+  },
+  {
+   "h2": "Lukeman tarkkuuden säilyttäminen vuosien ajan",
+   "p": [
+    "Stabiilisuus on +/-1 % täydestä asteikosta vuodessa, joten jonkinasteinen muutos ajan myötä on normaalia. Vuosittaista uudelleenkalibrointia suositellaan. Molempien yhteiden tuuletus ilmakehään ja nollauksen uusiminen on rutiininomainen kenttätarkistus. Nolla ja alue asetetaan digitaalisilla painikkeilla, ja tehdaskalibrointi palautetaan pitämällä molempia painikkeita noin 4-5 sekuntia. Vasteaika on kentällä säädettävä 0.5-15 sekunnin aikavakio, mikä antaa 95 %:n vasteen 1.5-45 sekunnissa; pidempi aikavakio tasoittaa kohisevia lukemia mutta hidastaa vastetta todellisiin muutoksiin. Laite ei ole kentällä huollettavissa, joten jos tarkistus osoittaa nollauksen ulkopuolisen vian, vaihto on käytännöllinen ratkaisu."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Mitä differentiaalipainelähetin mittaa?",
+   "a": "Se mittaa kahden paineyhteen välistä eroa. Series MS Magnesense mittaa ilman ja syttymättömien yhteensopivien kaasujen paine-eroa, ja se voidaan asettaa ilmoittamaan ilmavirran nopeutta. Molemmat yhteet on kytkettävä oikein, jotta lukema olisi merkityksellinen. Prosessiliitäntä on 3/16 tuuman sisähalkaisijalla varustettu letku, ja kotelo on NEMA 4X (IP66)."
+  },
+  {
+   "q": "Miten valitsen differentiaalipainelähettimen mittausalueen?",
+   "a": "Valitse alue, jolla normaali käyttöpaine osuu asteikon yläosaan, koska tarkkuus on prosentteina täydestä asteikosta. Series MS tarjoaa 0.25, 0.5, 2, 5, 10, 15 ja 25 in w.c. -alueet sekä 0.1 in w.c. ja 1 in w.c. -alueet. Tarkkuus on +/-1 % täydestä asteikosta useimmilla alueilla ja +/-2 % alueilla 0.1 in w.c., 1 in w.c. ja kaikilla kaksisuuntaisilla alueilla."
+  },
+  {
+   "q": "Miten differentiaalipainelähetin tulisi asentaa?",
+   "a": "Asenna se pystysuoralle pinnalle liitännät alaspäin, jotta kosteus ei pääse yhteisiin tai kaapeliläpivientiin ja jotta kalvo pysyy pystysuorassa eikä painovoima vaikuta siihen. Kanava-asennuksessa pidä anturi etäällä puhaltimista, kulmista, lämmitys- ja jäähdytyspattereista sekä muista laitteista, jotka häiritsevät mitattavaa painetta. Oikea asento ja sijainti estävät monia näennäisiä lukemavirheitä."
+  },
+  {
+   "q": "Voinko käyttää kaksijohtimista lähetintä vaihtovirralla?",
+   "a": "Et. Kaksijohtimiset yksiköt toimivat 10-35 VDC -jännitteellä ja antavat 4-20 mA -lähdön; niitä ei saa käyttää vaihtovirralla. Kolmijohtimiset yksiköt toimivat 17-36 VDC -jännitteellä tai eristetyllä 21.6-33 VAC -jännitteellä ja antavat 0-10 V tai 0-5 V -lähdön. Tarkista syöttö yksikköä vasten ennen virran kytkemistä ja varmista rakennuksen hallintajärjestelmän odottama lähtötyyppi, jotta signaali tulkitaan oikein."
+  },
+  {
+   "q": "Kuinka usein differentiaalipainelähetin tulisi kalibroida uudelleen?",
+   "a": "Vuosittaista uudelleenkalibrointia suositellaan. Stabiilisuus on +/-1 % täydestä asteikosta vuodessa, joten jonkinasteinen muutos ajan myötä on normaalia. Molempien yhteiden tuuletus ilmakehään ja nollauksen uusiminen on rutiininomainen kenttätarkistus. Nolla ja alue asetetaan digitaalisilla painikkeilla, ja tehdaskalibrointi palautetaan pitämällä molempia painikkeita noin 4-5 sekuntia. Laite ei ole kentällä huollettavissa."
+  },
+  {
+   "q": "Miten saan nopeuslukeman differentiaalipainelähettimestä?",
+   "a": "Valitse neliöjuurilähtö. Neliöjuurilähtö voidaan valita pitot-putkille ja vastaaville virtausantureille; juuri tämä muuttaa painelukeman nopeuslukemaksi. Series MS voidaan asettaa ilmoittamaan ilmavirran nopeutta. Aseta lähtötila ennen käyttöönottoa, jotta rakennuksen hallintajärjestelmä vastaanottaa odotetun signaalin ja näyttää nopeuden paineen sijaan."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "ms",
+ "title": "Apakah Itu Injap Bebas Tekanan? EPIV Dijelaskan",
+ "metaTitle": "Apakah Itu Injap Bebas Tekanan? EPIV Dijelaskan | XINCA",
+ "description": "Injap kawalan bebas tekanan menggabungkan pengukuran, kawalan, pengimbangan dan tutup dalam satu unit. Apa yang jurutera bangunan mesti tentukan dan pasang dengan betul",
+ "lede": "Injap pengimbang menambah langkah pentauliahan, titik kegagalan dan penurunan tekanan kekal pada setiap terminal. Injap kawalan bebas tekanan menjanjikan untuk menghapuskan kerja itu. Tetapi apakah sebenarnya maksud kebebasan tekanan secara hidronik, dan apakah yang masih perlu dilakukan oleh penentu spesifikasi dengan betul sebelum injap dipasang pada paip pemulangan?",
+ "sections": [
+  {
+   "h2": "Apakah itu injap bebas tekanan?",
+   "p": [
+    "EPIV ialah injap kawalan berciri bebas tekanan elektronik. Ia bukan komponen tunggal tetapi tiga komponen yang berfungsi bersama: injap kawalan berciri, paip pengukur dengan sensor aliran ultrasonik, dan penggerak. Oleh kerana sensor aliran mengukur aliran sebenar, injap mengekalkan aliran yang ditetapkan tanpa mengira turun naik tekanan di tempat lain dalam litar. EPIV Belimo menggabungkan empat fungsi dalam satu unit: pengukuran, kawalan, pengimbangan hidronik dan tutup. Tutup adalah kedap gelembung udara mengikut kadar kebocoran A menurut EN 12266-1, dan brosur menyatakan 0% kebocoran. Saiz terdiri daripada 1/2 hingga 2 inci NPT dengan julat GPM dari 1.65 hingga 100, dengan badan bebibir 2.5 hingga 6 inci dari 33 hingga 793 GPM."
+   ]
+  },
+  {
+   "h2": "Mengapa kebebasan tekanan penting",
+   "p": [
+    "Dalam litar konvensional, injap pengimbang ditetapkan semasa pentauliahan untuk memberikan aliran reka bentuk pada keadaan reka bentuk. Apabila tekanan berubah — apabila terminal lain memodulasi — imbangan itu beralih, dan aliran pada gegelung hanyut bersamanya. Injap bebas tekanan menghapuskan masalah itu pada sumbernya. Oleh kerana injap itu bebas tekanan, tiada injap pengimbang berasingan dan tiada pentauliahan injap pengimbang. Itu menghapuskan satu komponen, satu tetapan yang boleh terganggu, dan penurunan tekanan kekal daripada litar. Ia juga bermakna aliran yang ditentukan dikekalkan semasa sistem bergerak, bukan hanya pada saat pengimbang menandatangani."
+   ]
+  },
+  {
+   "h2": "Bagaimana EPIV mengekalkan aliran",
+   "p": [
+    "Sensor aliran ultrasonik paip pengukur membaca aliran sebenar, dan penggerak melaraskan injap kawalan berciri untuk mengekalkan titik set. Aliran maksimum boleh ditetapkan di lapangan sehingga 25% daripada nominal, jadi satu saiz badan meliputi julat tugas dan stok dipermudahkan. Ciri aliran ialah peratusan sama, boleh ditukar kepada linear di mana penukar haba mempunyai tingkah laku pemindahan linear. Pampasan suhu dan glikol yang dipatenkan memastikan pengukuran tepat dengan campuran glikol. Pilihan komunikasi ialah BACnet MS/TP, Modbus RTU dan Belimo MP-Bus; bas juga boleh digunakan untuk pemantauan semasa injap dipacu oleh isyarat analog. Konfigurasi dan diagnostik melalui NFC dan aplikasi Belimo Assistant 2 merangkumi pengenalan, perubahan parameter dan data operasi."
+   ]
+  },
+  {
+   "h2": "Apa yang perlu dilakukan dengan betul di tapak",
+   "p": [
+    "Kebebasan tekanan tidak menghapuskan disiplin pemasangan. Pasang di bahagian pemulangan jika boleh — Belimo mengesyorkannya untuk mengurangkan beban terma pada elemen pengedap — dan perhatikan arah aliran yang ditanda tanpa pengecualian. Kualiti air mesti memenuhi VDI 2035, penapis pusat disyorkan, dan injap adalah untuk sistem air tertutup sahaja. Jika ini salah, sensor aliran atau elemen pengedap mungkin tidak berfungsi seperti yang ditentukan. Waranti 5 tahun adalah keselesaan, bukan pengganti pemasangan yang betul. Kontraktor juga harus mengesahkan pendawaian bas dan susunan isyarat analog pada peringkat reka bentuk, supaya tanggungjawab pemantauan dan kawalan jelas sebelum injap tiba di tapak."
+   ]
+  },
+  {
+   "h2": "Bila tidak boleh menggunakan injap bebas tekanan",
+   "p": [
+    "EPIV tidak universal. Ia bertujuan untuk sistem air tertutup, jadi litar terbuka atau sekali lalu di luar skopnya. Kualiti air mesti memenuhi VDI 2035; jika air sistem tidak dapat dikekalkan pada standard itu, sensor aliran dan elemen pengedap berisiko. Jika projek tidak memerlukan pengukuran aliran, komunikasi bas atau aliran maksimum yang ditetapkan di lapangan, injap kawalan yang lebih mudah dengan injap pengimbang berasingan mungkin pilihan yang lebih ekonomi. Dan jika reka bentuk bergantung pada injap yang tidak dipasang pada pemulangan, atau jika arah aliran tidak dapat dijamin, keadaan pemasangan harus diselesaikan sebelum EPIV ditentukan."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Apakah maksud bebas tekanan pada injap kawalan?",
+   "a": "Ia bermaksud injap mengekalkan aliran yang ditetapkan walaupun tekanan pembezaan merentasi litar berubah. Aliran injap kawalan konvensional berubah dengan tekanan, jadi injap pengimbang ditetapkan semasa pentauliahan untuk mengimbangi. EPIV mengukur aliran sebenar dengan sensor ultrasonik dan melaraskan injap untuk mengekalkan titik set, jadi aliran kekal pada nilai reka bentuk semasa terminal lain memodulasi."
+  },
+  {
+   "q": "Adakah injap bebas tekanan menggantikan injap pengimbang?",
+   "a": "Ya. Oleh kerana EPIV bebas tekanan, tiada injap pengimbang berasingan dan tiada pentauliahan injap pengimbang. Fungsi pengimbangan terbina dalam unit bersama pengukuran, kawalan dan tutup. Itu menghapuskan satu komponen daripada litar, satu tetapan yang boleh terganggu, dan penurunan tekanan kekal, sementara aliran yang ditentukan dikekalkan semasa tekanan sistem bergerak."
+  },
+  {
+   "q": "Patutkah EPIV dipasang pada bekalan atau pemulangan?",
+   "a": "Belimo mengesyorkan bahagian pemulangan untuk mengurangkan beban terma pada elemen pengedap. Arah aliran yang ditanda mesti dipatuhi tanpa mengira bahagian yang digunakan. Pemasangan di bahagian pemulangan adalah cadangan bukan peraturan mutlak, tetapi jika reka bentuk menyimpang daripadanya, implikasi terma untuk elemen pengedap harus dipertimbangkan sebelum pemasangan."
+  },
+  {
+   "q": "Apakah kualiti air yang diperlukan oleh injap bebas tekanan?",
+   "a": "Kualiti air mesti memenuhi VDI 2035, penapis pusat disyorkan, dan injap adalah untuk sistem air tertutup sahaja. Keperluan ini melindungi sensor aliran ultrasonik paip pengukur dan elemen pengedap. Rawatan air dan penapis yang betul adalah sebahagian daripada spesifikasi, bukan tambahan pilihan, dan waranti 5 tahun tidak menggantikannya."
+  },
+  {
+   "q": "Bolehkah saya mengurangkan aliran maksimum EPIV di lapangan?",
+   "a": "Ya. Aliran maksimum boleh ditetapkan di lapangan sehingga 25% daripada nominal, jadi satu saiz badan meliputi julat tugas. Ini memudahkan stok dan membolehkan satu badan injap melayani tugas terminal yang berbeza. Tetapan dibuat sebagai sebahagian daripada konfigurasi, dan ciri aliran ialah peratusan sama, boleh ditukar kepada linear di mana penukar haba mempunyai tingkah laku pemindahan linear."
+  },
+  {
+   "q": "Apakah pilihan komunikasi yang disokong oleh Belimo EPIV?",
+   "a": "BACnet MS/TP, Modbus RTU dan Belimo MP-Bus disokong. Bas juga boleh digunakan untuk pemantauan semasa injap dipacu oleh isyarat analog, jadi projek boleh menggabungkan kawalan analog dengan pengawasan berasaskan bas. Konfigurasi dan diagnostik melalui NFC dan aplikasi Belimo Assistant 2 merangkumi pengenalan, perubahan parameter dan data operasi."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

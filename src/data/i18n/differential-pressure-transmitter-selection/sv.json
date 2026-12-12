@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "sv",
+ "title": "Så väljer du en differentialtryckgivare",
+ "metaTitle": "Så väljer du en differentialtryckgivare | XINCA",
+ "description": "Så väljer och installerar du en differentialtryckgivare: val av mätområde, montering, kabeldragning och drift för tillförlitliga långtidsmätningar.",
+ "lede": "En differentialtryckgivare är bara användbar om dess mätvärde förblir tillförlitligt efter installationen. Mätområde, montering, kabeldragning och drift påverkar alla långsiktig noggrannhet. Den här guiden förklarar hur du väljer och installerar en Series MS Magnesense-givare så att fastighetsingenjörer och entreprenörer får tillförlitliga mätningar i många år.",
+ "sections": [
+  {
+   "h2": "Vad en differentialtryckgivare mäter",
+   "p": [
+    "Series MS Magnesense mäter differentialtryck i luft och icke brännbara kompatibla gaser. Den kan även ställas in för att visa lufthastighet, vilket gör den användbar både för flödesverifiering och tryckövervakning. Mätningen är skillnaden mellan två tryckportar, så både hög- och lågsidan måste anslutas korrekt för att mätvärdet ska betyda något. Processanslutningen är 3/16 inch ID-slang. Kapslingen är NEMA 4X (IP66), så enheten kan installeras i områden som kan spolas av eller utsättas för damm och fukt. Att förstå vad enheten faktiskt jämför är det första steget mot ett tillförlitligt mätvärde."
+   ]
+  },
+  {
+   "h2": "Val av rätt mätområde",
+   "p": [
+    "Valet av mätområde avgör både upplösning och noggrannhet. Series MS finns i mätområdena 0,25, 0,5, 2, 5, 10, 15 och 25 in w.c., samt 0,1 in w.c. och 1 in w.c. Noggrannheten är +/-1 % av fullt skalvärde för mätområdena 0,25, 0,5, 2, 5, 10, 15 och 25 in w.c., och +/-2 % för 0,1 in w.c. och 1 in w.c. samt för alla bidirektionella mätområden. Välj ett mätområde där det normala drifttrycket ligger i den övre delen av mätspannet, eftersom noggrannheten anges som en procentandel av fullt skalvärde. En enhet som dimensionerats långt över det faktiska trycket får ett större absolut fel. Maximalt drifttryck är 1 psi, med en brottgräns på 10 psi."
+   ]
+  },
+  {
+   "h2": "Montering för ett stabilt mätvärde",
+   "p": [
+    "Montera givaren på en vertikal yta med anslutningarna riktade nedåt. Denna orientering hindrar fukt från att tränga in i portarna eller kabelgenomföringen, och den håller membranet vertikalt så att gravitationen inte påverkar det. Vid kanalmontering ska sonden hållas borta från fläktar, hörn, värme- och kylbatterier och annan utrustning som stör det uppmätta trycket. Sådana störningar skapar turbulens och falska differenser som ingen kalibrering kan korrigera. Kapslingen är NEMA 4X (IP66), men den klassningen förutsätter att enheten är korrekt installerad. En dålig monteringsplats är en av de vanligaste orsakerna till att en givare verkar drifta eller visa fel."
+   ]
+  },
+  {
+   "h2": "Korrekt kabeldragning av givaren",
+   "p": [
+    "Kabeldragningen beror på vald enhet. Tvåtrådiga enheter matas med 10-35 VDC och ger 4-20 mA; de får inte användas med växelström. Tretrådiga enheter matas med 17-36 VDC eller isolerad 21,6-33 VAC och ger 0-10 V eller 0-5 V. Kontrollera att matningen matchar enheten innan strömmen slås på, och håll kabelgenomföringen riktad nedåt som en del av monteringsorienteringen. Utgångstypen påverkar också hur signalen tolkas av fastighetens styrsystem. En kvadratrotsutgång kan väljas för pitotrör och liknande flödesgivare; det är detta som omvandlar ett tryckvärde till ett hastighetsvärde. Ställ in utgångsläget före idrifttagningen så att BAS tar emot den förväntade signalen."
+   ]
+  },
+  {
+   "h2": "Att hålla mätvärdet noggrant under många år",
+   "p": [
+    "Stabiliteten är +/-1 % av fullt skalvärde per år, så viss förändring över tid är normal. Årlig omkalibrering rekommenderas. Att avlufta båda portarna mot atmosfären och nollställa är den rutinmässiga fältkontrollen. Noll och spann ställs in med digitala tryckknappar, och fabrikskalibreringen återställs genom att hålla båda knapparna intryckta i cirka 4 till 5 sekunder. Svarstiden är en fältjusterbar tidskonstant på 0,5 till 15 sekunder, vilket ger ett 95 %-svar på 1,5 till 45 sekunder; en längre tidskonstant jämnar ut brusiga mätvärden men gör svaret på verkliga förändringar långsammare. Enheten är inte fältreparerbar, så om en kontroll visar ett fel som går utöver nollställning är utbyte den praktiska lösningen."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Vad mäter en differentialtryckgivare?",
+   "a": "Den mäter skillnaden mellan två tryckportar. Series MS Magnesense mäter differentialtryck i luft och icke brännbara kompatibla gaser, och den kan ställas in för att visa lufthastighet. Båda portarna måste anslutas korrekt för att mätvärdet ska vara meningsfullt. Processanslutningen är 3/16 inch ID-slang, och kapslingen är NEMA 4X (IP66)."
+  },
+  {
+   "q": "Hur väljer jag mätområde för en differentialtryckgivare?",
+   "a": "Välj ett mätområde där det normala drifttrycket ligger i den övre delen av mätspannet, eftersom noggrannheten anges som en procentandel av fullt skalvärde. Series MS finns i mätområdena 0,25, 0,5, 2, 5, 10, 15 och 25 in w.c., samt 0,1 in w.c. och 1 in w.c. Noggrannheten är +/-1 % av fullt skalvärde för de flesta mätområden och +/-2 % för 0,1 in w.c., 1 in w.c. och alla bidirektionella mätområden."
+  },
+  {
+   "q": "Hur ska en differentialtryckgivare monteras?",
+   "a": "Montera den på en vertikal yta med anslutningarna riktade nedåt så att fukt inte kan tränga in i portarna eller kabelgenomföringen, och så att membranet förblir vertikalt och gravitationen inte påverkar det. Vid kanalmontering ska sonden hållas borta från fläktar, hörn, värme- och kylbatterier och annan utrustning som stör det uppmätta trycket. Korrekt orientering och placering förebygger många skenbara mätfel."
+  },
+  {
+   "q": "Kan jag använda en tvåtrådig givare med växelströmsmatning?",
+   "a": "Nej. Tvåtrådiga enheter matas med 10-35 VDC och ger 4-20 mA; de får inte användas med växelström. Tretrådiga enheter matas med 17-36 VDC eller isolerad 21,6-33 VAC och ger 0-10 V eller 0-5 V. Kontrollera matningen mot enheten innan strömmen slås på, och bekräfta vilken utgångstyp fastighetens styrsystem förväntar sig så att signalen tolkas korrekt."
+  },
+  {
+   "q": "Hur ofta bör en differentialtryckgivare omkalibreras?",
+   "a": "Årlig omkalibrering rekommenderas. Stabiliteten är +/-1 % av fullt skalvärde per år, så viss förändring över tid är normal. Att avlufta båda portarna mot atmosfären och nollställa är den rutinmässiga fältkontrollen. Noll och spann ställs in med digitala tryckknappar, och fabrikskalibreringen återställs genom att hålla båda knapparna intryckta i cirka 4 till 5 sekunder. Enheten är inte fältreparerbar."
+  },
+  {
+   "q": "Hur får jag ett hastighetsvärde från en differentialtryckgivare?",
+   "a": "Välj kvadratrotsutgången. En kvadratrotsutgång kan väljas för pitotrör och liknande flödesgivare; det är detta som omvandlar ett tryckvärde till ett hastighetsvärde. Series MS kan ställas in för att visa lufthastighet. Ställ in utgångsläget före idrifttagningen så att fastighetens styrsystem tar emot den förväntade signalen och visar hastighet i stället för tryck."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

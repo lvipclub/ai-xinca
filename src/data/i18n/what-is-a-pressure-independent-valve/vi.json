@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "vi",
+ "title": "Van điều khiển độc lập áp suất là gì? Giải thích về EPIV",
+ "metaTitle": "Van độc lập áp suất là gì? Giải thích EPIV | XINCA",
+ "description": "Van điều khiển độc lập áp suất kết hợp đo lưu lượng, điều khiển, cân bằng và đóng ngắt trong một thiết bị. Những gì kỹ sư tòa nhà cần chỉ định và lắp đặt đúng cách",
+ "lede": "Van cân bằng bổ sung một bước chạy thử, một điểm có thể hỏng hóc và một tổn thất áp suất thường trực cho mỗi thiết bị đầu cuối. Van điều khiển độc lập áp suất hứa hẹn loại bỏ công việc đó. Nhưng độc lập áp suất thực sự có ý nghĩa gì về mặt thủy lực, và người chỉ định vẫn phải nắm chắc điều gì trước khi van được lắp trên ống hồi?",
+ "sections": [
+  {
+   "h2": "Van độc lập áp suất là gì?",
+   "p": [
+    "EPIV là van điều khiển đặc tính điện tử độc lập áp suất. Đây không phải một linh kiện đơn lẻ mà là ba bộ phận làm việc cùng nhau: một van điều khiển đặc tính, một ống đo có cảm biến lưu lượng siêu âm và một bộ truyền động. Vì cảm biến lưu lượng đo lưu lượng thực tế, van giữ lưu lượng đặt bất kể dao động áp suất ở nơi khác trong mạch. EPIV của Belimo kết hợp bốn chức năng trong một thiết bị: đo lưu lượng, điều khiển, cân bằng thủy lực và đóng ngắt. Chức năng đóng ngắt kín khí theo mức rò rỉ A của EN 12266-1, và tài liệu quảng cáo nêu mức rò rỉ 0%. Kích cỡ từ 1/2 đến 2 inch NPT với dải GPM từ 1,65 đến 100, cùng các thân van mặt bích 2,5 đến 6 inch từ 33 đến 793 GPM."
+   ]
+  },
+  {
+   "h2": "Vì sao độc lập áp suất quan trọng",
+   "p": [
+    "Trong một mạch thông thường, van cân bằng được đặt khi chạy thử để cho lưu lượng thiết kế ở điều kiện thiết kế. Khi áp suất thay đổi — do các thiết bị đầu cuối khác điều biến — sự cân bằng đó dịch chuyển, và lưu lượng qua coil cũng trôi theo. Van độc lập áp suất loại bỏ vấn đề đó ngay từ gốc. Vì van độc lập áp suất, không cần van cân bằng riêng và không cần chạy thử van cân bằng. Điều đó loại bỏ một linh kiện, một cài đặt có thể bị xáo trộn và một tổn thất áp suất thường trực khỏi mạch. Nó cũng có nghĩa lưu lượng được chỉ định được giữ nguyên khi hệ thống thay đổi, chứ không chỉ tại thời điểm người cân bằng nghiệm thu."
+   ]
+  },
+  {
+   "h2": "EPIV giữ lưu lượng như thế nào",
+   "p": [
+    "Cảm biến lưu lượng siêu âm của ống đo đọc lưu lượng thực tế, và bộ truyền động điều chỉnh van điều khiển đặc tính để giữ điểm đặt. Lưu lượng tối đa có thể được đặt tại hiện trường xuống còn 25% danh định, nên một cỡ thân van đáp ứng nhiều nhiệm vụ và đơn giản hóa tồn kho. Đặc tính lưu lượng là phần trăm bằng nhau, có thể chuyển sang tuyến tính khi bộ trao đổi nhiệt có đặc tính truyền nhiệt tuyến tính. Bù nhiệt độ và glycol được cấp bằng sáng chế giữ phép đo chính xác với hỗn hợp glycol. Các tùy chọn truyền thông là BACnet MS/TP, Modbus RTU và Belimo MP-Bus; bus cũng có thể dùng để giám sát trong khi van được điều khiển bằng tín hiệu tương tự. Cấu hình và chẩn đoán qua NFC và ứng dụng Belimo Assistant 2 bao gồm nhận dạng, thay đổi tham số và dữ liệu vận hành."
+   ]
+  },
+  {
+   "h2": "Những điều cần làm đúng tại công trường",
+   "p": [
+    "Độc lập áp suất không loại bỏ kỷ luật lắp đặt. Nên lắp ở phía hồi — Belimo khuyến nghị điều này để giảm tải nhiệt lên các phần tử làm kín — và tuyệt đối tuân thủ chiều dòng chảy được đánh dấu. Chất lượng nước phải đáp ứng VDI 2035, nên dùng lưới lọc trung tâm, và van chỉ dành cho hệ thống nước kín. Làm sai những điều này thì cảm biến lưu lượng hoặc các phần tử làm kín có thể không hoạt động như chỉ định. Bảo hành 5 năm là một sự an tâm, không thay thế cho việc lắp đặt đúng. Nhà thầu cũng nên xác nhận cách đi dây bus và bố trí tín hiệu tương tự ở giai đoạn thiết kế, để trách nhiệm giám sát và điều khiển rõ ràng trước khi van đến công trường."
+   ]
+  },
+  {
+   "h2": "Khi nào không nên dùng van độc lập áp suất",
+   "p": [
+    "EPIV không phải van vạn năng. Nó dành cho hệ thống nước kín, nên các mạch hở hoặc mạch một lần không thuộc phạm vi sử dụng. Chất lượng nước phải đáp ứng VDI 2035; nếu nước hệ thống không thể duy trì theo tiêu chuẩn đó, cảm biến lưu lượng và các phần tử làm kín sẽ gặp rủi ro. Nếu dự án không cần đo lưu lượng, truyền thông bus hoặc đặt lưu lượng tối đa tại hiện trường, một van điều khiển đơn giản hơn cùng van cân bằng riêng có thể là lựa chọn kinh tế hơn. Và nếu thiết kế dựa vào việc van không được lắp ở phía hồi, hoặc không thể đảm bảo chiều dòng chảy, cần giải quyết các điều kiện lắp đặt trước khi chỉ định EPIV."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Độc lập áp suất trên van điều khiển có nghĩa là gì?",
+   "a": "Nghĩa là van giữ lưu lượng đặt ngay cả khi áp suất chênh lệch qua mạch thay đổi. Lưu lượng của van điều khiển thông thường thay đổi theo áp suất, nên van cân bằng được đặt khi chạy thử để bù trừ. EPIV đo lưu lượng thực tế bằng cảm biến siêu âm và điều chỉnh van để duy trì điểm đặt, nên lưu lượng giữ ở giá trị thiết kế khi các thiết bị đầu cuối khác điều biến."
+  },
+  {
+   "q": "Van độc lập áp suất có thay thế van cân bằng không?",
+   "a": "Có. Vì EPIV độc lập áp suất, không cần van cân bằng riêng và không cần chạy thử van cân bằng. Chức năng cân bằng được tích hợp trong thiết bị cùng với đo lưu lượng, điều khiển và đóng ngắt. Điều đó loại bỏ một linh kiện khỏi mạch, một cài đặt có thể bị xáo trộn và một tổn thất áp suất thường trực, đồng thời lưu lượng được chỉ định được giữ khi áp suất hệ thống thay đổi."
+  },
+  {
+   "q": "Nên lắp EPIV ở phía cấp hay phía hồi?",
+   "a": "Belimo khuyến nghị phía hồi để giảm tải nhiệt lên các phần tử làm kín. Phải tuân thủ chiều dòng chảy được đánh dấu bất kể dùng phía nào. Lắp ở phía hồi là khuyến nghị chứ không phải quy tắc tuyệt đối, nhưng nếu thiết kế đi khác đi, cần xem xét tác động nhiệt lên các phần tử làm kín trước khi lắp đặt."
+  },
+  {
+   "q": "Van độc lập áp suất cần chất lượng nước như thế nào?",
+   "a": "Chất lượng nước phải đáp ứng VDI 2035, nên dùng lưới lọc trung tâm, và van chỉ dành cho hệ thống nước kín. Các yêu cầu này bảo vệ cảm biến lưu lượng siêu âm của ống đo và các phần tử làm kín. Xử lý nước và lưới lọc đúng là một phần của chỉ định, không phải tùy chọn thêm, và bảo hành 5 năm không thay thế cho chúng."
+  },
+  {
+   "q": "Có thể giảm lưu lượng tối đa của EPIV tại hiện trường không?",
+   "a": "Có. Lưu lượng tối đa có thể được đặt tại hiện trường xuống còn 25% danh định, nên một cỡ thân van đáp ứng nhiều nhiệm vụ. Điều này đơn giản hóa tồn kho và cho phép một thân van phục vụ các nhiệm vụ thiết bị đầu cuối khác nhau. Việc đặt được thực hiện như một phần của cấu hình, và đặc tính lưu lượng là phần trăm bằng nhau, có thể chuyển sang tuyến tính khi bộ trao đổi nhiệt có đặc tính truyền nhiệt tuyến tính."
+  },
+  {
+   "q": "Belimo EPIV hỗ trợ những tùy chọn truyền thông nào?",
+   "a": "Hỗ trợ BACnet MS/TP, Modbus RTU và Belimo MP-Bus. Bus cũng có thể dùng để giám sát trong khi van được điều khiển bằng tín hiệu tương tự, nên dự án có thể kết hợp điều khiển tương tự với giám sát qua bus. Cấu hình và chẩn đoán qua NFC và ứng dụng Belimo Assistant 2 bao gồm nhận dạng, thay đổi tham số và dữ liệu vận hành."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

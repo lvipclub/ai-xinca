@@ -1,0 +1,694 @@
+{
+ "generated_at": "2026-12-10",
+ "source": "shopify admin api 2026-01",
+ "articles": {
+  "what-is-lorawan": [
+   {
+    "handle": "milesight-ug65",
+    "title": "Milesight UG65-Eth Commercial LoRawan Gateway IP65 BACnet PoE WIFI HVAC",
+    "status": "ACTIVE",
+    "price": 3890.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_d73dc09a-c725-479f-96f0-476a959a49eb.jpg?v=1770352269",
+    "imageAlt": "Controllers - Milesight UG65-Eth Commercial LoRawan Gateway IP65 BACnet PoE WIFI HVAC",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug67",
+    "title": "Milesight UG67 Outdoor LoRaWAN Gateway IP67 8-Channel",
+    "status": "ACTIVE",
+    "price": 7980.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/UG67.jpg?v=1796294069",
+    "imageAlt": "Milesight UG67 Outdoor LoRaWAN Gateway IP67 8-Channel",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug56",
+    "title": "Milesight UG56-Eth Industrial LoRawan® Gateway BACnet PoE Blind Spot Ap",
+    "status": "ACTIVE",
+    "price": 2680.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/milesight-ug56_1200x1200_5f899dd7-6c93-40f9-bcca-d851fcab7e01.jpg?v=1770352572",
+    "imageAlt": "Controllers - Milesight UG56-Eth Industrial LoRawan® Gateway BACnet PoE Blind Spot Ap",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug65-4g",
+    "title": "Milesight UG65-4G Commercial LoRawan® Gateway IP65 BACnet PoE WIFI",
+    "status": "ACTIVE",
+    "price": 4980.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/UG65-LoRaWAN-Gateway-1.webp?v=1785228223",
+    "imageAlt": "Milesight UG65-4G Commercial LoRawan® Gateway IP65 BACnet PoE WIFI",
+    "available": true
+   },
+   {
+    "handle": "milesight-sg50",
+    "title": "Milesight SG50 Solar LoRaWAN Gateway IP67 Cellular Backhaul",
+    "status": "ACTIVE",
+    "price": 10800.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/Milesight-SG50-Solar-Gateway.jpg?v=1796295516",
+    "imageAlt": "Milesight SG50 Solar LoRaWAN Gateway IP67 Cellular Backhaul",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug63",
+    "title": "Milesight UG63 Mini LoRawan Gateway PoE Type-c Blind Spot Ap Fleet",
+    "status": "ACTIVE",
+    "price": 1880.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_c5caa1d1-f40a-45a7-a90f-342906b35fe5.jpg?v=1770352267",
+    "imageAlt": "Controllers - Milesight UG63 Mini LoRawan Gateway PoE Type-c Blind Spot Ap Fleet",
+    "available": true
+   },
+   {
+    "handle": "milesight-em320-th",
+    "title": "Milesight IP67 FDA Air Temperature & Humidity Sensor Data Logger HVAC",
+    "status": "ACTIVE",
+    "price": 780.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_7009e076-0df0-4c80-9c01-d1c905cc9ead.jpg?v=1770352180",
+    "imageAlt": "Sensors - Milesight IP67 FDA Air Temperature & Humidity Sensor Data Logger HVAC",
+    "available": true
+   },
+   {
+    "handle": "milesight-am103",
+    "title": "Milesight AM103 Indoor Air Quality Monitor LoRa IAQ CO2 Relative Humidity eInk Battery",
+    "status": "ACTIVE",
+    "price": 1860.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_4ef1e105-6f30-40c8-9afb-bbc33966aec4.jpg?v=1770352248",
+    "imageAlt": "Sensors - Milesight AM103 Indoor Air Quality Monitor LoRa IAQ CO2 Relative Humidity eInk Battery",
+    "available": true
+   }
+  ],
+  "what-is-a-lorawan-sensor": [
+   {
+    "handle": "milesight-am103",
+    "title": "Milesight AM103 Indoor Air Quality Monitor LoRa IAQ CO2 Relative Humidity eInk Battery",
+    "status": "ACTIVE",
+    "price": 1860.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_4ef1e105-6f30-40c8-9afb-bbc33966aec4.jpg?v=1770352248",
+    "imageAlt": "Sensors - Milesight AM103 Indoor Air Quality Monitor LoRa IAQ CO2 Relative Humidity eInk Battery",
+    "available": true
+   },
+   {
+    "handle": "milesight-am307",
+    "title": "Milesight AM307 Indoor Environment Monitor LoRa IAQ IEQ CO₂ eInk Battery IoT",
+    "status": "ACTIVE",
+    "price": 2980.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_00f7c404-acf0-47d4-9a1d-b6b472cac4af.jpg?v=1770352650",
+    "imageAlt": "Sensors - Milesight AM307 Indoor Environment Monitor LoRa IAQ IEQ CO₂ eInk Battery IoT",
+    "available": true
+   },
+   {
+    "handle": "milesight-em320-th",
+    "title": "Milesight IP67 FDA Air Temperature & Humidity Sensor Data Logger HVAC",
+    "status": "ACTIVE",
+    "price": 780.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_7009e076-0df0-4c80-9c01-d1c905cc9ead.jpg?v=1770352180",
+    "imageAlt": "Sensors - Milesight IP67 FDA Air Temperature & Humidity Sensor Data Logger HVAC",
+    "available": true
+   },
+   {
+    "handle": "milesight-em300-th",
+    "title": "Milesight EM300-TH Air Temperature & Humidity Sensor Battery LoRa IP67",
+    "status": "ACTIVE",
+    "price": 630.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_60c7a818-c9d4-4f89-8976-e3f56a292a26.jpg?v=1770352219",
+    "imageAlt": "Sensors - Milesight EM300-TH Air Temperature & Humidity Sensor Battery LoRa IP67",
+    "available": true
+   },
+   {
+    "handle": "milesight-ws302",
+    "title": "Milesight Wireless Sound Level Sensor Dba Dbc Leq Lmax LoRa Battery",
+    "status": "ACTIVE",
+    "price": 580.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_c434a8e7-2f89-4f03-8f53-ff7a1faed701.jpg?v=1770352262",
+    "imageAlt": "Sensors - Milesight Wireless Sound Level Sensor Dba Dbc Leq Lmax LoRa Battery",
+    "available": true
+   },
+   {
+    "handle": "milesight-ws303",
+    "title": "Milesight Mini Leak Detection Sensor 0.5mm Wetness D2D Buzzer Alert",
+    "status": "ACTIVE",
+    "price": 480.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_a617fd69-3cac-44d6-9441-f270d38d0026.jpg?v=1770352227",
+    "imageAlt": "Detectors - Milesight Mini Leak Detection Sensor 0.5mm Wetness D2D Buzzer Alert",
+    "available": true
+   },
+   {
+    "handle": "milesight-vs321",
+    "title": "Milesight VS321 Wireless AI Occupancy Sensor Ambient Sensors",
+    "status": "ACTIVE",
+    "price": 1180.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/43-cropped.png?v=1796294377",
+    "imageAlt": "Milesight VS321 Wireless AI Occupancy Sensor Ambient Sensors",
+    "available": true
+   },
+   {
+    "handle": "milesight-em500-pt100",
+    "title": "Milesight EM500-PT100 Industrial Temperature Sensor PT100 IP67 Battery LoRa",
+    "status": "ACTIVE",
+    "price": 1580.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_85ac5b4e-c70a-4f5f-8d62-86a79934f770.jpg?v=1770352178",
+    "imageAlt": "Sensors - Milesight EM500-PT100 Industrial Temperature Sensor PT100 IP67 Battery LoRa",
+    "available": true
+   }
+  ],
+  "what-is-a-lorawan-gateway": [
+   {
+    "handle": "milesight-ug63",
+    "title": "Milesight UG63 Mini LoRawan Gateway PoE Type-c Blind Spot Ap Fleet",
+    "status": "ACTIVE",
+    "price": 1880.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_c5caa1d1-f40a-45a7-a90f-342906b35fe5.jpg?v=1770352267",
+    "imageAlt": "Controllers - Milesight UG63 Mini LoRawan Gateway PoE Type-c Blind Spot Ap Fleet",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug65",
+    "title": "Milesight UG65-Eth Commercial LoRawan Gateway IP65 BACnet PoE WIFI HVAC",
+    "status": "ACTIVE",
+    "price": 3890.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_d73dc09a-c725-479f-96f0-476a959a49eb.jpg?v=1770352269",
+    "imageAlt": "Controllers - Milesight UG65-Eth Commercial LoRawan Gateway IP65 BACnet PoE WIFI HVAC",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug67",
+    "title": "Milesight UG67 Outdoor LoRaWAN Gateway IP67 8-Channel",
+    "status": "ACTIVE",
+    "price": 7980.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/UG67.jpg?v=1796294069",
+    "imageAlt": "Milesight UG67 Outdoor LoRaWAN Gateway IP67 8-Channel",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug56",
+    "title": "Milesight UG56-Eth Industrial LoRawan® Gateway BACnet PoE Blind Spot Ap",
+    "status": "ACTIVE",
+    "price": 2680.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/milesight-ug56_1200x1200_5f899dd7-6c93-40f9-bcca-d851fcab7e01.jpg?v=1770352572",
+    "imageAlt": "Controllers - Milesight UG56-Eth Industrial LoRawan® Gateway BACnet PoE Blind Spot Ap",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug65-4g",
+    "title": "Milesight UG65-4G Commercial LoRawan® Gateway IP65 BACnet PoE WIFI",
+    "status": "ACTIVE",
+    "price": 4980.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/UG65-LoRaWAN-Gateway-1.webp?v=1785228223",
+    "imageAlt": "Milesight UG65-4G Commercial LoRawan® Gateway IP65 BACnet PoE WIFI",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug56-4g",
+    "title": "Milesight UG56-4G Industrial LoRawan® Gateway BACnet PoE 4G Access Point HVAC",
+    "status": "ACTIVE",
+    "price": 3680.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/milesight-ug56_1200x1200_eb39b51e-7f82-407e-9584-9f983a82df5d.jpg?v=1770352575",
+    "imageAlt": "Controllers - Milesight UG56-4G Industrial LoRawan® Gateway BACnet PoE 4G Access Point HVAC",
+    "available": true
+   },
+   {
+    "handle": "milesight-sg50",
+    "title": "Milesight SG50 Solar LoRaWAN Gateway IP67 Cellular Backhaul",
+    "status": "ACTIVE",
+    "price": 10800.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/Milesight-SG50-Solar-Gateway.jpg?v=1796295516",
+    "imageAlt": "Milesight SG50 Solar LoRaWAN Gateway IP67 Cellular Backhaul",
+    "available": true
+   },
+   {
+    "handle": "milesight-ts60x",
+    "title": "Milesight TS60x 4G Cold Chain Temperature Humidity Sensor IP67",
+    "status": "ACTIVE",
+    "price": 760.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/TS60X-food-cold-chain.jpg?v=1796282260",
+    "imageAlt": "Milesight TS60x 4G Cold Chain Temperature Humidity Sensor IP67",
+    "available": true
+   }
+  ],
+  "what-is-wifi-halow": [
+   {
+    "handle": "milesight-ug67",
+    "title": "Milesight UG67 Outdoor LoRaWAN Gateway IP67 8-Channel",
+    "status": "ACTIVE",
+    "price": 7980.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/UG67.jpg?v=1796294069",
+    "imageAlt": "Milesight UG67 Outdoor LoRaWAN Gateway IP67 8-Channel",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug65",
+    "title": "Milesight UG65-Eth Commercial LoRawan Gateway IP65 BACnet PoE WIFI HVAC",
+    "status": "ACTIVE",
+    "price": 3890.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_d73dc09a-c725-479f-96f0-476a959a49eb.jpg?v=1770352269",
+    "imageAlt": "Controllers - Milesight UG65-Eth Commercial LoRawan Gateway IP65 BACnet PoE WIFI HVAC",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug63",
+    "title": "Milesight UG63 Mini LoRawan Gateway PoE Type-c Blind Spot Ap Fleet",
+    "status": "ACTIVE",
+    "price": 1880.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_c5caa1d1-f40a-45a7-a90f-342906b35fe5.jpg?v=1770352267",
+    "imageAlt": "Controllers - Milesight UG63 Mini LoRawan Gateway PoE Type-c Blind Spot Ap Fleet",
+    "available": true
+   },
+   {
+    "handle": "milesight-sg50",
+    "title": "Milesight SG50 Solar LoRaWAN Gateway IP67 Cellular Backhaul",
+    "status": "ACTIVE",
+    "price": 10800.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/Milesight-SG50-Solar-Gateway.jpg?v=1796295516",
+    "imageAlt": "Milesight SG50 Solar LoRaWAN Gateway IP67 Cellular Backhaul",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug56",
+    "title": "Milesight UG56-Eth Industrial LoRawan® Gateway BACnet PoE Blind Spot Ap",
+    "status": "ACTIVE",
+    "price": 2680.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/milesight-ug56_1200x1200_5f899dd7-6c93-40f9-bcca-d851fcab7e01.jpg?v=1770352572",
+    "imageAlt": "Controllers - Milesight UG56-Eth Industrial LoRawan® Gateway BACnet PoE Blind Spot Ap",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug65-4g",
+    "title": "Milesight UG65-4G Commercial LoRawan® Gateway IP65 BACnet PoE WIFI",
+    "status": "ACTIVE",
+    "price": 4980.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/UG65-LoRaWAN-Gateway-1.webp?v=1785228223",
+    "imageAlt": "Milesight UG65-4G Commercial LoRawan® Gateway IP65 BACnet PoE WIFI",
+    "available": true
+   },
+   {
+    "handle": "milesight-ug56-4g",
+    "title": "Milesight UG56-4G Industrial LoRawan® Gateway BACnet PoE 4G Access Point HVAC",
+    "status": "ACTIVE",
+    "price": 3680.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/milesight-ug56_1200x1200_eb39b51e-7f82-407e-9584-9f983a82df5d.jpg?v=1770352575",
+    "imageAlt": "Controllers - Milesight UG56-4G Industrial LoRawan® Gateway BACnet PoE 4G Access Point HVAC",
+    "available": true
+   },
+   {
+    "handle": "milesight-am307",
+    "title": "Milesight AM307 Indoor Environment Monitor LoRa IAQ IEQ CO₂ eInk Battery IoT",
+    "status": "ACTIVE",
+    "price": 2980.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/maxresdefault_00f7c404-acf0-47d4-9a1d-b6b472cac4af.jpg?v=1770352650",
+    "imageAlt": "Sensors - Milesight AM307 Indoor Environment Monitor LoRa IAQ IEQ CO₂ eInk Battery IoT",
+    "available": true
+   }
+  ],
+  "what-is-a-pressure-independent-valve": [
+   {
+    "handle": "belimo-m2415-ep",
+    "title": "Belimo Replacement Flow Sensor for EPIV Ultrasonic ½\" 15 mm M2415-EP",
+    "status": "ACTIVE",
+    "price": 7080.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/Belimo-M2415-EP_DN15.jpg?v=1770370058",
+    "imageAlt": "Belimo M2415-EP ultrasonic flow sensor mounted on 15mm pipe for EPIV valve retrofit in water system with IP54 housing",
+    "available": true,
+    "productType": "Accessories"
+   },
+   {
+    "handle": "belimo-m2420-ep",
+    "title": "Belimo Replacement Flow Sensor for EPIV Ultrasonic ¾\" 20 mm M2420-EP",
+    "status": "ACTIVE",
+    "price": 7160.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/Belimo-M2420-EP_DN20.jpg?v=1770370059",
+    "imageAlt": "Belimo M2420-EP 20mm ultrasonic flow sensor retrofit installed in EPIV water piping with IP54 electronic housing and temperature compensation",
+    "available": true,
+    "productType": "Accessories"
+   },
+   {
+    "handle": "belimo-m2425-ep",
+    "title": "Belimo Replacement Flow Sensor for EPIV Ultrasonic 1\" 25 mm M2425-EP",
+    "status": "ACTIVE",
+    "price": 9390.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/Belimo-M2425-EP_DN25.jpg?v=1770370062",
+    "imageAlt": "Belimo M2425-EP ultrasonic flow sensor installed in 25mm water pipe for EPIV valve retrofit with IP54 rating",
+    "available": true,
+    "productType": "Accessories"
+   },
+   {
+    "handle": "belimo-ep050-lrx-e",
+    "title": "Belimo 2-way PICCV EPIV 24V IoT DN15 ½\" Internal Thread GPM 6.6 EP050 LRX-E",
+    "status": "ACTIVE",
+    "price": 11150.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/EP032R2_BAC_af344956-f1a2-4df7-a073-d560ec05f16a.jpg?v=1770363976",
+    "imageAlt": "Belimo EPIV DN15 ½ inch 24V IoT characterized control valve with actuator in HVAC water piping system",
+    "available": true,
+    "productType": "Valve Sets"
+   },
+   {
+    "handle": "belimo-ep075-lrx-e",
+    "title": "Belimo 2-way PICCV EPIV Actuator 24V IoT DN 20 ¾\" Internal Thread GPM11",
+    "status": "ACTIVE",
+    "price": 11650.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/EP032R2_BAC_9f426c33-6be6-43d2-ba38-361a11aa1431.jpg?v=1770363974",
+    "imageAlt": "Belimo 2-way PICCV EPIV 24V IoT actuator valve DN20 mounted on piping in HVAC water system for flow control",
+    "available": true,
+    "productType": "Valve Sets"
+   },
+   {
+    "handle": "belimo-ep100-lrx-e",
+    "title": "Belimo 2-way PICCV EPIV IoT 24 V DN25 1\" Internal Thread GPM 18.2 HVAC",
+    "status": "ACTIVE",
+    "price": 12630.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/EP032R2_BAC_416c818f-07bb-43d3-ab53-55eaf1bea274.jpg?v=1770363972",
+    "imageAlt": "Belimo 2-way PICCV EPIV IoT 24V DN25 valve set with metallic body, threaded connection, and orange electronic actuator on white background",
+    "available": true,
+    "productType": "Valve Sets"
+   },
+   {
+    "handle": "belimo-m2432-ep",
+    "title": "Belimo Replacement Flow Sensor for EPIV Ultrasonic 1¼\" 32 mm M2432-EP",
+    "status": "ACTIVE",
+    "price": 14440.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/Belimo-M2432-EP_DN32.jpg?v=1770370063",
+    "imageAlt": "Belimo M2432-EP 32mm ultrasonic flow sensor mounted on pipe for EPIV retrofit in water flow control system",
+    "available": true,
+    "productType": "Accessories"
+   },
+   {
+    "handle": "belimo-p3050b6-ks-lrx24-lp-ep6",
+    "title": "Belimo 6-way PICCV EPIV BACnet DN15 ½\" Nonfail-safe 24V MFT/Program IoT",
+    "status": "ACTIVE",
+    "price": 14880.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/P3075B6-S_LRX24-LP-EP6_05e0ad2a-981a-4c8e-96a2-e250b25fdab1.jpg?v=1770366841",
+    "imageAlt": "Belimo 6-way EPIV PICCV actuator mounted on pipes in HVAC system for water flow control DN15 ½ inch 24V BACnet",
+    "available": true,
+    "productType": "Valve Sets"
+   }
+  ],
+  "belimo-sensor-commissioning-nfc": [
+   {
+    "handle": "belimo-a-22d-a03",
+    "title": "Belimo Stainless Steel Room Sensor Passive NTC10K EXT-RT-SS10K2 HVAC",
+    "status": "ACTIVE",
+    "price": 70.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/belimo-a-22ap-a04_1_00fd480f-6d29-415b-b6d2-bb186bec608c.jpg?v=1770350858",
+    "imageAlt": "Accessories - Belimo Stainless Steel Room Sensor Passive NTC10K EXT-RT-SS10K2 HVAC",
+    "available": true,
+    "productType": "Accessories"
+   },
+   {
+    "handle": "belimo-a-22d-a05",
+    "title": "Belimo Mounting Flange for Sensor Probe 6mm Upto 260°C Brass A-22D-A05",
+    "status": "ACTIVE",
+    "price": 170.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/belimo-a-22ap-a04_1_ea41f2cd-be2e-4fde-afc8-a240e7875233.jpg?v=1770350861",
+    "imageAlt": "Accessories - Belimo Mounting Flange for Sensor Probe 6mm Upto 260°C Brass A-22D-A05",
+    "available": true,
+    "productType": "Accessories"
+   },
+   {
+    "handle": "belimo-01ct-1bh",
+    "title": "Belimo Cable Temperature Sensor PT1000 50 mm Probe Length Cable 2m HVAC",
+    "status": "ACTIVE",
+    "price": 220.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/PIC_EU_01CT-1.._4C-product_retina__73416.1639504959.jpg?v=1770350470",
+    "imageAlt": "Belimo PT1000 temperature sensor with 50mm stainless steel probe and 2m coiled grey cable on white background",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "belimo-01st-1q3",
+    "title": "Belimo Contact Temperature Sensor NTC20K Cable 2m 01ST-1Q3 HVAC Air",
+    "status": "ACTIVE",
+    "price": 220.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/PIC_EU_01ST-1.._4C-product_retina__39648.1641404373.jpg?v=1770351328",
+    "imageAlt": "Sensors - Belimo Contact Temperature Sensor NTC20K Cable 2m 01ST-1Q3 HVAC Air",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "belimo-01st-1l3",
+    "title": "Belimo Contact Temperature Sensor NTC10K Cable 2m 01ST-1L3 HVAC Air",
+    "status": "ACTIVE",
+    "price": 220.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/PIC_EU_01ST-1.._4C-product_retina__39648.1641404373_79699c2e-ac4e-45bf-ad2e-3eea4a97fd52.jpg?v=1770351340",
+    "imageAlt": "Sensors - Belimo Contact Temperature Sensor NTC10K Cable 2m 01ST-1L3 HVAC Air",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "belimo-01st-1c3",
+    "title": "Belimo Contact Temperature Sensor Ni1000 Cable 2m 01ST-1C3 HVAC Air",
+    "status": "ACTIVE",
+    "price": 220.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/PIC_EU_01ST-1.._4C-product_retina__39648.1641404373_4616c0ce-dfe3-4d2e-aa9b-cfccb29eada3.jpg?v=1770351333",
+    "imageAlt": "Sensors - Belimo Contact Temperature Sensor Ni1000 Cable 2m 01ST-1C3 HVAC Air",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "belimo-01st-1b3",
+    "title": "Belimo Contact Temperature Sensor PT1000 Cable 2m 01ST-1B3 HVAC Air",
+    "status": "ACTIVE",
+    "price": 220.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/PIC_EU_01ST-1.._4C-product_retina__39648.1641404373_57fececa-4300-421c-b0ad-66432653a15d.jpg?v=1770351336",
+    "imageAlt": "Sensors - Belimo Contact Temperature Sensor PT1000 Cable 2m 01ST-1B3 HVAC Air",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "belimo-01st-1d3",
+    "title": "Belimo Contact Temperature Sensor Ni1000TK5000 Cable 2m 01ST-1D3 HVAC",
+    "status": "ACTIVE",
+    "price": 220.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/PIC_EU_01ST-1.._4C-product_retina__39648.1641404373_606019e0-61a3-4e26-819f-5405544c06c9.jpg?v=1770351338",
+    "imageAlt": "Sensors - Belimo Contact Temperature Sensor Ni1000TK5000 Cable 2m 01ST-1D3 HVAC",
+    "available": true,
+    "productType": "Sensors"
+   }
+  ],
+  "differential-pressure-transmitter-selection": [
+   {
+    "handle": "dwyer-adps-04-2-n",
+    "title": "Dwyer Air Differential Pressure Switch 30…400 Pa ADPS-04-2-N HVAC Air",
+    "status": "ACTIVE",
+    "price": 230.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/dwyer-adps-03-2-n_1.jpg?v=1770350628",
+    "imageAlt": "Switches - Dwyer Air Differential Pressure Switch 30…400 Pa ADPS-04-2-N HVAC Air",
+    "available": true,
+    "productType": "Switches"
+   },
+   {
+    "handle": "dwyer-adps-08-2-n",
+    "title": "Dwyer Air Differential Pressure Switch 20…300 Pa ADPS-08-2-N HVAC Air",
+    "status": "ACTIVE",
+    "price": 230.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/dwyer-adps-03-2-n_1_724b6d39-2605-4106-84df-e38476d3e9c5.jpg?v=1770350834",
+    "imageAlt": "Dwyer ADPS-03-2-N air pressure switch with transparent cover, grey base, and 0.2-2.0\" WC rating shown on EU packaging",
+    "available": true,
+    "productType": "Switches"
+   },
+   {
+    "handle": "dwyer-adps-03-2-n",
+    "title": "Dwyer Air Differential Pressure Switch 50…500 Pa ADPS-03-2-N HVAC Air",
+    "status": "ACTIVE",
+    "price": 230.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/dwyer-adps-03-2-n_1_1659b8f6-bc2e-4902-8154-25b7d76e40e1.jpg?v=1770350836",
+    "imageAlt": "Switches - Dwyer Air Differential Pressure Switch 50…500 Pa ADPS-03-2-N HVAC Air",
+    "available": true,
+    "productType": "Switches"
+   },
+   {
+    "handle": "dwyer-ms-111",
+    "title": "Dwyer Air Differential Pressure Transmitter 250…1250 Pa 4…20mA 24V HVAC",
+    "status": "ACTIVE",
+    "price": 1060.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/DWYER-INSTRUMENTS-MS-111.jpg?v=1770350655",
+    "imageAlt": "Sensors - Dwyer Air Differential Pressure Transmitter 250…1250 Pa 4…20mA 24V HVAC",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "dwyer-ms-321",
+    "title": "Dwyer Air Differential Pressure Transmitter 25…100 Pa 0…10V 24V HVAC",
+    "status": "ACTIVE",
+    "price": 1060.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/ms-311-magnesense-differential-pressure-transmiiter.jpg?v=1770351089",
+    "imageAlt": "Sensors - Dwyer Air Differential Pressure Transmitter 25…100 Pa 0…10V 24V HVAC",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "dwyer-ms-311",
+    "title": "Dwyer Air Differential Pressure Transmitter 250…1250 Pa 0…10V 24V HVAC",
+    "status": "ACTIVE",
+    "price": 1060.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/dwyer-ms-311-magnesense-differential-pressure-transmitter.jpg?v=1770351092",
+    "imageAlt": "Sensors - Dwyer Air Differential Pressure Transmitter 250…1250 Pa 0…10V 24V HVAC",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "dwyer-msx-w12-pa",
+    "title": "Dwyer Air Differential Pressure Transmitter Wall Mount 250…1250 Pa 24V",
+    "status": "ACTIVE",
+    "price": 1060.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/MS2_NoScreenWithBrackets_600x600_1_4c7c01e0-23df-4e65-be2c-be03f65bdac4.gif?v=1705054942",
+    "imageAlt": "Wall-mounted Dwyer Magnesense II air pressure sensor with IP66 rating and 24V operation",
+    "available": true,
+    "productType": "Sensors"
+   },
+   {
+    "handle": "dwyer-msx-w10-pa",
+    "title": "Dwyer Air Differential Pressure Transmitter Wall Mount 25…125 Pa 0…10V 4…20mA 24V",
+    "status": "ACTIVE",
+    "price": 1060.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/MS2_NoScreenWithBrackets_600x600_1_6e898d30-ee05-4e6d-a43a-dee1b063a3bc.gif?v=1705054945",
+    "imageAlt": "Dwyer Magnesense II air pressure sensor wall mount, metallic housing with white label, IP66 rated for industrial use",
+    "available": true,
+    "productType": "Sensors"
+   }
+  ],
+  "motorised-zone-valve-how-it-works": [
+   {
+    "handle": "honeywell-v4043a1720b",
+    "title": "Honeywell ¾\" 2-way Spring-return FCU Valve & Actuator 220VAC V4043A1720B",
+    "status": "ACTIVE",
+    "price": 450.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/product_2_0_20190918_102017.jpg?v=1770350704",
+    "imageAlt": "Valve Actuators - Honeywell ¾\" 2-way Spring-return FCU Valve & Actuator 220VAC V4043A1720B",
+    "available": true,
+    "productType": "Valve Actuators"
+   },
+   {
+    "handle": "honeywell-v4043c1354b",
+    "title": "Honeywell V4043 1/2\" 3/4\" 2-way Spring-return FCU Valve & Actuator 220V",
+    "status": "ACTIVE",
+    "price": 450.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/files/Honeywell-V4043C1354B-FCU-Valve_1.jpg?v=1776078976",
+    "imageAlt": "Valve Sets - Honeywell V4043 1/2\" 3/4\" 2-way Spring-return FCU Valve & Actuator 220V ¾\"",
+    "available": true,
+    "productType": "Valve Sets"
+   },
+   {
+    "handle": "johnson-va-7010-8503-c",
+    "title": "Johnson Controls Motorized Actuator 230VAC VA-7010-8503-C HVAC Water",
+    "status": "ACTIVE",
+    "price": 285.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/johnson-controls-va-7010-8001.jpg?v=1770350714",
+    "imageAlt": "Blue-capped Johnson Controls VA-7010 electric actuator for 230V water ball valves, IP40 rated, brass base, field-mountable",
+    "available": true,
+    "productType": "Valve Actuators"
+   },
+   {
+    "handle": "johnson-vg4400gc-c",
+    "title": "Johnson Controls ¾\" 2-way Zone Valve Hi Cap Close-off Kv2.6 VG4400GC-C",
+    "status": "ACTIVE",
+    "price": 195.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/20230921_97d87f.jpg?v=1770350721",
+    "imageAlt": "Johnson Controls ¾\" zone valve in HVAC system, PN20, water flow control for FCU applications",
+    "available": true,
+    "productType": "Valves"
+   },
+   {
+    "handle": "johnson-vg4400hc-c",
+    "title": "Johnson Controls 1\" 2-way Zone Valve Hi Cap Close-off Kv3.1 VG4400HC-C",
+    "status": "ACTIVE",
+    "price": 290.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/20230921_97d87f_d8c8afde-9b7e-4db1-80ff-54566b26731d.jpg?v=1770350723",
+    "imageAlt": "Valves - Johnson Controls 1\" 2-way Zone Valve Hi Cap Close-off Kv3.1 VG4400HC-C",
+    "available": true,
+    "productType": "Valves"
+   },
+   {
+    "handle": "johnson-vg4400fc-c",
+    "title": "Johnson Controls ½\" 2-way Zone Valve Hi Cap Close-off Kv2.2 VG4400FC-C",
+    "status": "ACTIVE",
+    "price": 180.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/20230921_97d87f_e6ed7c00-e5b7-4614-9d1e-e22e540fec77.jpg?v=1770351200",
+    "imageAlt": "Valves - Johnson Controls ½\" 2-way Zone Valve Hi Cap Close-off Kv2.2 VG4400FC-C",
+    "available": true,
+    "productType": "Valves"
+   },
+   {
+    "handle": "johnson-vg4800gc-c",
+    "title": "Johnson Controls ¾\" 3-way Zone Valve VG4800GC-C HVAC Water-side",
+    "status": "ACTIVE",
+    "price": 200.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/valvula-globo-honeywell-2553.jpg?v=1770352020",
+    "imageAlt": "Johnson Controls ¾\" water zone valve VG4800GC-C in HVAC system, PN20, 20mm, ball valve regulating flow for FCU applications",
+    "available": true,
+    "productType": "Valves"
+   },
+   {
+    "handle": "johnson-vg4800fc-c",
+    "title": "Johnson Controls ½\" 3-way Zone Valve VG4800FC-C HVAC Water-side",
+    "status": "ACTIVE",
+    "price": 210.0,
+    "currency": "HKD",
+    "image": "https://cdn.shopify.com/s/files/1/0561/0409/1734/products/valvula-globo-honeywell-2553_e29fc58d-8e7c-4d5b-be1f-e33d73dc5cd1.jpg?v=1770352023",
+    "imageAlt": "Johnson Controls ½\" 3-way water zone valve VG4800FC-C in HVAC system, PN20, 15mm, ball valve for FCU applications",
+    "available": true,
+    "productType": "Valves"
+   }
+  ]
+ }
+}

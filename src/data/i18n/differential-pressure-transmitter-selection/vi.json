@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "vi",
+ "title": "Cách chọn cảm biến áp suất vi sai",
+ "metaTitle": "Cách chọn cảm biến áp suất vi sai | XINCA",
+ "description": "Cách chọn và lắp đặt cảm biến áp suất vi sai: chọn dải đo, lắp đặt, đấu dây và độ trôi để có số đọc tin cậy lâu dài.",
+ "lede": "Cảm biến áp suất vi sai chỉ hữu ích khi số đọc của nó vẫn đáng tin cậy sau khi lắp đặt. Dải đo, cách lắp đặt, đấu dây và độ trôi đều ảnh hưởng đến độ chính xác lâu dài. Hướng dẫn này giải thích cách chọn và lắp đặt cảm biến Series MS Magnesense để kỹ sư và nhà thầu cơ điện công trình có được số đo tin cậy trong nhiều năm.",
+ "sections": [
+  {
+   "h2": "Cảm biến áp suất vi sai đo gì",
+   "p": [
+    "Series MS Magnesense đo áp suất vi sai của không khí và các loại khí tương thích không cháy. Thiết bị cũng có thể được cài đặt để báo tốc độ gió, nhờ đó hữu ích cho cả việc kiểm tra lưu lượng lẫn giám sát áp suất. Phép đo là chênh lệch giữa hai cổng áp suất, vì vậy cả phía áp cao và áp thấp đều phải được kết nối đúng thì số đọc mới có ý nghĩa. Kết nối quá trình dùng ống có đường kính trong 3/16 inch. Vỏ thiết bị đạt NEMA 4X (IP66), nên có thể lắp ở những khu vực có thể bị rửa trôi hoặc tiếp xúc với bụi và ẩm. Hiểu rõ thiết bị thực sự so sánh điều gì là bước đầu tiên để có số đọc đáng tin cậy."
+   ]
+  },
+  {
+   "h2": "Chọn đúng dải đo",
+   "p": [
+    "Việc chọn dải đo quyết định cả độ phân giải lẫn độ chính xác. Series MS có các dải 0.25, 0.5, 2, 5, 10, 15 và 25 in w.c., cùng các dải 0.1 in w.c. và 1 in w.c. Độ chính xác là +/-1% toàn thang trên các dải 0.25, 0.5, 2, 5, 10, 15 và 25 in w.c., và +/-2% trên các dải 0.1 in w.c., 1 in w.c. và tất cả các dải hai chiều. Hãy chọn dải mà áp suất vận hành bình thường nằm ở phần trên của thang đo, vì độ chính xác được tính theo phần trăm toàn thang. Một thiết bị có dải lớn hơn nhiều so với áp suất thực tế sẽ có sai số tuyệt đối lớn hơn. Áp suất vận hành tối đa là 1 psi, với khả năng chịu áp đột biến 10 psi."
+   ]
+  },
+  {
+   "h2": "Lắp đặt để có số đọc ổn định",
+   "p": [
+    "Lắp cảm biến trên bề mặt thẳng đứng với các kết nối hướng xuống dưới. Hướng này ngăn hơi ẩm xâm nhập vào các cổng hoặc lỗ luồn cáp, đồng thời giữ màng ngăn ở vị trí thẳng đứng để trọng lực không ảnh hưởng đến nó. Khi lắp trên ống gió, giữ đầu dò tránh xa quạt, góc cua, dàn nóng/lạnh và các thiết bị khác làm nhiễu áp suất đang được đo. Những nhiễu động đó tạo ra dòng xoáy và chênh lệch sai mà không mức hiệu chuẩn nào có thể khắc phục được. Vỏ thiết bị đạt NEMA 4X (IP66), nhưng xếp hạng đó chỉ đúng khi thiết bị được lắp đặt đúng cách. Vị trí lắp đặt kém là một trong những nguyên nhân phổ biến nhất khiến cảm biến có vẻ bị trôi hoặc đọc sai."
+   ]
+  },
+  {
+   "h2": "Đấu dây cảm biến đúng cách",
+   "p": [
+    "Việc đấu dây phụ thuộc vào thiết bị được chọn. Thiết bị hai dây dùng 10-35 VDC và xuất 4-20 mA; không được dùng với nguồn AC. Thiết bị ba dây dùng 17-36 VDC hoặc 21.6-33 VAC cách ly và xuất 0-10 V hoặc 0-5 V. Hãy xác nhận nguồn cấp phù hợp với thiết bị trước khi cấp điện, và giữ lỗ luồn cáp hướng xuống dưới như một phần của hướng lắp đặt. Loại đầu ra cũng ảnh hưởng đến cách hệ thống quản lý tòa nhà diễn giải tín hiệu. Có thể chọn đầu ra căn bậc hai cho ống pitot và các cảm biến lưu lượng tương tự; đây chính là yếu tố biến số đọc áp suất thành số đọc tốc độ. Hãy cài đặt chế độ đầu ra trước khi chạy thử nghiệm thu để BAS nhận được tín hiệu như mong đợi."
+   ]
+  },
+  {
+   "h2": "Duy trì độ chính xác của số đọc qua nhiều năm",
+   "p": [
+    "Độ ổn định là +/-1% toàn thang mỗi năm, nên có thay đổi theo thời gian là bình thường. Nên hiệu chuẩn lại hằng năm. Xả cả hai cổng ra khí quyển và đặt lại điểm không là bước kiểm tra hiện trường thường quy. Điểm không và độ dốc được cài bằng các nút nhấn kỹ thuật số, và hiệu chuẩn nhà máy được khôi phục bằng cách giữ cả hai nút khoảng 4 đến 5 giây. Thời gian đáp ứng là hằng số thời gian 0.5 đến 15 giây, điều chỉnh được tại hiện trường, cho đáp ứng 95% trong 1.5 đến 45 giây; hằng số thời gian dài hơn sẽ làm mượt các số đọc nhiễu nhưng làm chậm đáp ứng với thay đổi thực. Thiết bị không thể sửa chữa tại hiện trường, vì vậy nếu kiểm tra cho thấy lỗi vượt quá việc đặt lại điểm không, thì thay thế là giải pháp thực tế."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Cảm biến áp suất vi sai đo gì?",
+   "a": "Thiết bị đo chênh lệch giữa hai cổng áp suất. Series MS Magnesense đo áp suất vi sai của không khí và các loại khí tương thích không cháy, và có thể được cài đặt để báo tốc độ gió. Cả hai cổng phải được kết nối đúng thì số đọc mới có ý nghĩa. Kết nối quá trình dùng ống có đường kính trong 3/16 inch, và vỏ thiết bị đạt NEMA 4X (IP66)."
+  },
+  {
+   "q": "Làm thế nào để chọn dải đo cho cảm biến áp suất vi sai?",
+   "a": "Hãy chọn dải mà áp suất vận hành bình thường nằm ở phần trên của thang đo, vì độ chính xác được tính theo phần trăm toàn thang. Series MS có các dải 0.25, 0.5, 2, 5, 10, 15 và 25 in w.c., cùng các dải 0.1 in w.c. và 1 in w.c. Độ chính xác là +/-1% toàn thang trên hầu hết các dải và +/-2% trên các dải 0.1 in w.c., 1 in w.c. và tất cả các dải hai chiều."
+  },
+  {
+   "q": "Cảm biến áp suất vi sai nên được lắp đặt như thế nào?",
+   "a": "Lắp trên bề mặt thẳng đứng với các kết nối hướng xuống dưới để hơi ẩm không thể xâm nhập vào các cổng hoặc lỗ luồn cáp, đồng thời giữ màng ngăn thẳng đứng để trọng lực không ảnh hưởng đến nó. Khi lắp trên ống gió, giữ đầu dò tránh xa quạt, góc cua, dàn nóng/lạnh và các thiết bị khác làm nhiễu áp suất đang được đo. Định hướng và vị trí đúng giúp ngăn nhiều lỗi số đọc bề ngoài."
+  },
+  {
+   "q": "Tôi có thể dùng cảm biến hai dây với nguồn AC không?",
+   "a": "Không. Thiết bị hai dây dùng 10-35 VDC và xuất 4-20 mA; không được dùng với nguồn AC. Thiết bị ba dây dùng 17-36 VDC hoặc 21.6-33 VAC cách ly và xuất 0-10 V hoặc 0-5 V. Hãy kiểm tra nguồn cấp so với thiết bị trước khi cấp điện, và xác nhận loại đầu ra mà hệ thống quản lý tòa nhà mong đợi để tín hiệu được diễn giải đúng."
+  },
+  {
+   "q": "Bao lâu nên hiệu chuẩn lại cảm biến áp suất vi sai?",
+   "a": "Nên hiệu chuẩn lại hằng năm. Độ ổn định là +/-1% toàn thang mỗi năm, nên có thay đổi theo thời gian là bình thường. Xả cả hai cổng ra khí quyển và đặt lại điểm không là bước kiểm tra hiện trường thường quy. Điểm không và độ dốc được cài bằng các nút nhấn kỹ thuật số, và hiệu chuẩn nhà máy được khôi phục bằng cách giữ cả hai nút khoảng 4 đến 5 giây. Thiết bị không thể sửa chữa tại hiện trường."
+  },
+  {
+   "q": "Làm thế nào để có số đọc tốc độ từ cảm biến áp suất vi sai?",
+   "a": "Hãy chọn đầu ra căn bậc hai. Có thể chọn đầu ra căn bậc hai cho ống pitot và các cảm biến lưu lượng tương tự; đây chính là yếu tố biến số đọc áp suất thành số đọc tốc độ. Series MS có thể được cài đặt để báo tốc độ gió. Hãy cài đặt chế độ đầu ra trước khi chạy thử nghiệm thu để hệ thống quản lý tòa nhà nhận được tín hiệu như mong đợi và hiển thị tốc độ thay vì áp suất."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

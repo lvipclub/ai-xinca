@@ -1,0 +1,96 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "en",
+ "title": "What Is a LoRaWAN Gateway? Coverage, Capacity and Placement",
+ "metaTitle": "What Is a LoRaWAN Gateway? Coverage and Capacity | XINCA",
+ "description": "A LoRaWAN gateway is a radio-to-IP bridge, not a controller. What it does, how many nodes it carries, which backhaul to choose and where to mount it.",
+ "lede": "A LoRaWAN gateway receives LoRa packets from sensors and forwards them to a network server over IP. It does not decode your sensor values, it does not store history and it is not a controller — understanding that division of labour is the difference between a working network and a support ticket.",
+ "sections": [
+  {
+   "h2": "A bridge, not a brain",
+   "p": [
+    "The gateway runs a packet forwarder. It listens on the LoRa channels, wraps each received frame in a UDP or MQTT message and sends it upstream. All the intelligence — device authentication, duplicate removal, adaptive data rate, downlink scheduling — lives in the network server.",
+    "That is why one gateway can serve sensors from several vendors at once, and why swapping a gateway does not require re-provisioning sensors. If a vendor tells you their gateway is required for their sensors, ask what happens to the packet format when you change gateway."
+   ]
+  },
+  {
+   "h2": "Coverage: what the number on the box means",
+   "p": [
+    "Datasheet range figures assume line of sight. In a building the useful question is how many floors and how much concrete sit between sensor and antenna. A gateway in a riser cupboard will underperform a gateway mounted high in a corridor ceiling, even with identical hardware.",
+    "For a typical commercial floor plate, one indoor gateway per two to four floors is a realistic starting point, confirmed by a site survey with a test node rather than by calculation alone."
+   ]
+  },
+  {
+   "h2": "Capacity is airtime, not node count",
+   "p": [
+    "Vendors quote thousands of nodes per gateway. That figure assumes each node transmits infrequently and briefly. A hundred sensors reporting every 30 seconds will saturate a gateway that could happily carry a thousand reporting hourly.",
+    "Duty cycle rules in unlicensed bands also cap how often a device may transmit. When a design feels tight, check the aggregate airtime before buying a second gateway — often the reporting interval is the real culprit."
+   ]
+  },
+  {
+   "h2": "Backhaul, power and enclosure",
+   "p": [
+    "Indoor gateways usually take PoE with Ethernet backhaul. Outdoor gateways are IP67 and may offer Ethernet, 4G or both, which matters on roofs, in car parks and on sites without a data drop.",
+    "If the gateway needs 4G, treat that as a separate subscription and a separate failure mode: a gateway that loses cellular backhaul looks exactly like a gateway with no sensors in range until you check the uplink status."
+   ]
+  },
+  {
+   "h2": "Gateway, router, network server",
+   "p": [
+    "A LoRaWAN gateway is not a cellular router, and a router is not a gateway. Many sites need both: a gateway to hear the sensors, and a router to get that traffic to the internet when there is no fixed line.",
+    "Nor is the gateway the network server. If you self-host, you run the server yourself; if you use a vendor platform, the server is theirs. The gateway is the interchangeable part in the middle."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many sensors can one LoRaWAN gateway handle?",
+   "a": "Vendors quote thousands, but the real limit is aggregate airtime. A thousand sensors reporting hourly is comfortable; a hundred reporting every 30 seconds is not. Size on airtime, not on the headline node count."
+  },
+  {
+   "q": "Do I need a gateway from the same brand as my sensors?",
+   "a": "No. A LoRaWAN gateway forwards any LoRaWAN frame it hears. What must match is the payload decoder at the network server, which is a platform concern rather than a gateway one."
+  },
+  {
+   "q": "Where should a gateway be mounted indoors?",
+   "a": "High, central and clear of metal — a corridor ceiling or a high wall beats a riser cupboard. Antenna height and obstruction matter more than the gateway's stated range."
+  },
+  {
+   "q": "Indoor or outdoor gateway?",
+   "a": "Indoor for floor plates and plant rooms; IP67 outdoor when the coverage area includes roofs, car parks, yards or remote sites. Outdoor units usually cost more and need surge protection and a mounting kit."
+  },
+  {
+   "q": "Can a gateway work without internet?",
+   "a": "It can keep receiving frames, but nothing reaches the application server, so no data is stored or alarmed. If the site has no fixed line, choose a gateway with 4G backhaul and monitor the uplink."
+  },
+  {
+   "q": "How many gateways does a building need?",
+   "a": "Start with one per two to four floors for a typical commercial fit-out, then survey. Dense concrete, basement plant and lift cores each push the number up."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "label": "LoRa Alliance — About LoRaWAN",
+   "url": "https://lora-alliance.org/about-lorawan/",
+   "publisher": "LoRa Alliance"
+  },
+  {
+   "label": "Milesight UG63 Mini LoRaWAN Gateway datasheet (PDF)",
+   "url": "https://resource.milesight.com/milesight/iot/document/ug63-datasheet-en.pdf",
+   "publisher": "Milesight"
+  },
+  {
+   "label": "Milesight UG67 Outdoor LoRaWAN Gateway datasheet (PDF)",
+   "url": "https://resource.milesight.com/milesight/iot/document/ug67-datasheet-en.pdf",
+   "publisher": "Milesight"
+  }
+ ],
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-wifi-halow",
+ "locale": "fi",
+ "title": "Mikä on Wi-Fi HaLow? 802.11ah rakennuksiin, jotka tarvitsevat IP:tä ja kantamaa",
+ "metaTitle": "Mikä on Wi-Fi HaLow? 802.11ah selitettynä | XINCA",
+ "description": "Wi-Fi HaLow kuljettaa IP:tä alle 1 GHz:n radiolla: pidempi kantama kuin tavallisella Wi-Fi:llä, enemmän kaistanleveyttä kuin LoRaWAN. Mihin se sopii ja missä LoRaWAN voittaa edelleen.",
+ "lede": "Wi-Fi HaLow on IEEE 802.11ah -standardi: tavallinen IP-verkko siirrettynä alle 1 GHz:n taajuusalueelle, jotta se kantaa pidemmälle ja kuluttaa vähemmän virtaa kuin 2,4 tai 5 GHz:n Wi-Fi. Se sijoittuu LoRaWANin ja tavanomaisen Wi-Fi:n väliin, ja juuri tämä välimaasto hämmentää projekteja.",
+ "sections": [
+  {
+   "h2": "Mitä 802.11ah todella muuttaa",
+   "p": [
+    "Kolme asiaa: matalampi taajuus, kapeammat kanavat ja akkukäyttöisille laitteille suunniteltu virransäästömekanismi. Alle 1 GHz läpäisee seiniä paremmin kuin 2,4 GHz, ja kapeat kanavat keskittävät linkkibudjettia, joten laite pitää yhteyden etäisyydellä, jolla tavallinen Wi-Fi katkeaa.",
+    "Koska kyse on edelleen 802.11:stä, HaLow-laite on IP-isäntä. Ei yhdyskäytäväprotokollan käännöstä, ei hyötykuorman dekooderia — se saa osoitteen ja puhuu TCP/IP:tä kuten mikä tahansa muu asiakas."
+   ]
+  },
+  {
+   "h2": "Missä se voittaa LoRaWANin",
+   "p": [
+    "Kaistanleveys ja latenssi. LoRaWAN on rakennettu kymmenille tavuille muutaman minuutin välein; HaLow kuljettaa kilobittejä ja pystyy ylläpitämään istuntoa. Tämä tekee siitä käyttökelpoisen kameroille, laiteohjelmistojen jakelulle, puheelle tai mille tahansa laitteelle, jonka täytyy lähettää enemmän kuin yksi mittausarvo.",
+    "Se poistaa myös yhden kerroksen. LoRaWANissa tarvitaan verkkopalvelin ja hyötykuorman dekooderit; HaLowssa laite on yksinkertaisesti verkossa."
+   ]
+  },
+  {
+   "h2": "Missä LoRaWAN voittaa edelleen",
+   "p": [
+    "Akunkesto erittäin matalilla käyttöjaksoilla ja solmukohtainen kustannus suuressa mittakaavassa. Anturi, joka raportoi 15 minuutin välein viiden vuoden ajan nappiparistolla, on LoRaWAN-suunnittelu; HaLow'n virransäästö on hyvä mutta ei niin hyvä, ja sen radiot maksavat enemmän.",
+    "Tuhansille pienille akkuantureille laajalla alueella LoRaWAN on edelleen edullisempi arkkitehtuuri. HaLow on järkevä, kun pienempi määrä laitteita tarvitsee todellista kaistanleveyttä."
+   ]
+  },
+  {
+   "h2": "Taajuusalueet ja sääntely",
+   "p": [
+    "HaLow käyttää alle 1 GHz:n taajuusalueita, ja sallittu tarkka taajuus, kanavanleveys ja lähetysteho vaihtelevat maittain. Joillakin markkinoilla käytettävissä oleva kaistanleveys on kapea, mikä rajoittaa läpäisyä; toisilla se on runsas.",
+    "Tämä tekee HaLow'sta lainkäyttöaluekohtaisen päätöksen tavalla, jota 2,4 GHz:n Wi-Fi ei ole. Tarkista sallittu taajuusalue ja teho jokaisessa kohdemaassa ennen tuotelinjan sitomista."
+   ]
+  },
+  {
+   "h2": "Kolmen välillä valitseminen",
+   "p": [
+    "Jos laite lähettää muutamia kymmeniä tavuja muutaman minuutin välein ja sen on toimittava vuosia akulla: LoRaWAN. Jos se tarvitsee IP:tä, jatkuvaa läpäisyä tai videota ja voi käyttää verkkovirtaa tai suurempaa akkua: Wi-Fi HaLow. Jos se on kiinteä, virransyötetty ja lähellä: tavallinen Wi-Fi tai Ethernet.",
+    "Virhe on kohdella niitä kilpailijoina. Yhdessä rakennuksessa ne usein elävät rinnakkain: LoRaWAN sadalle pienelle anturille, HaLow tai Wi-Fi kameroille ja yhdyskäytäville."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Onko Wi-Fi HaLow sama kuin LoRa?",
+   "a": "Ei. LoRa on patentoitu chirp-modulaatio, jota LoRaWAN käyttää; HaLow on IEEE 802.11 -muutos (802.11ah), joka kuljettaa standardia Wi-Fi-kehystystä alle 1 GHz:n taajuusalueella."
+  },
+  {
+   "q": "Kuinka pitkälle Wi-Fi HaLow kantaa?",
+   "a": "Noin kymmenkertaisesti 2,4 GHz:n Wi-Fi:n kantama avoimessa tilassa ja huomattavasti paremmin seinien läpi, mutta käyttökelpoinen luku riippuu maan sallitusta lähetystehosta ja antennista. Mittaa se sen sijaan, että siteeraisit mainoslukua."
+  },
+  {
+   "q": "Voiko Wi-Fi HaLow kuljettaa videota?",
+   "a": "Kyllä, matalalla resoluutiolla ja kuvataajuudella. Se riittää ovikello-luokan tai kunnonvalvontakameran tarpeisiin, ei monimegapikseliseen valvontavirtaan."
+  },
+  {
+   "q": "Tarvitsevatko HaLow-laitteet erityisen yhdyskäytävän?",
+   "a": "Ne tarvitsevat 802.11ah-tukiaseman, jota useimmissa kannettavissa tietokoneissa ja puhelimissa ei ole. Tämä tukiasema yhdistyy sitten normaaliin verkkoosi Ethernetin kautta — laitteet itse ovat tavallisia IP-asiakkaita."
+  },
+  {
+   "q": "Onko Wi-Fi HaLow saatavilla kaikissa maissa?",
+   "a": "Ei. Alle 1 GHz:n taajuusjaot vaihtelevat, ja jotkin markkinat sallivat vain kapeat kanavat. Vahvista taajuusalue ja tehorajat jokaisessa kohdemaassa ennen määrittelyä."
+  },
+  {
+   "q": "LoRaWAN vai HaLow älyrakennukseen?",
+   "a": "Yleensä molemmat. LoRaWAN akkuantureille suuressa mittakaavassa; HaLow sinne, missä laite tarvitsee IP:tä ja todellista läpäisyä. Ne ratkaisevat saman rakennuksen eri puoliskot."
+  }
+ ],
+ "videoId": "9zHCphegkj0",
+ "videoTitle": "What is Wi-Fi Halow? | Explainer Video",
+ "videoDuration": "PT4M53S",
+ "videoUpload": "2024-03-26",
+ "updated": "2026-12-03",
+ "about": "Wi-Fi HaLow",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

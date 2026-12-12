@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "en",
+ "title": "How to Choose a Differential Pressure Transmitter",
+ "metaTitle": "How to Choose a Differential Pressure Transmitter | XINCA",
+ "description": "How to choose and install a differential pressure transmitter: range selection, mounting, wiring and drift for reliable long-term readings.",
+ "lede": "A differential pressure transmitter is only useful if its reading stays trustworthy after installation. Range, mounting, wiring and drift all affect long-term accuracy. This guide explains how to select and install a Series MS Magnesense transmitter so building-services engineers and contractors get reliable measurements for years.",
+ "sections": [
+  {
+   "h2": "What a Differential Pressure Transmitter Measures",
+   "p": [
+    "The Series MS Magnesense measures differential pressure of air and non-combustible compatible gases. It can also be set to report air velocity, which makes it useful for flow verification as well as pressure monitoring. The measurement is the difference between two pressure ports, so both the high and low sides must be connected correctly for the reading to mean anything. The process connection is 3/16 inch ID tubing. The enclosure is NEMA 4X (IP66), so the unit can be installed in areas that may be washed down or exposed to dust and moisture. Understanding what the device actually compares is the first step toward a trustworthy reading."
+   ]
+  },
+  {
+   "h2": "Selecting the Right Range",
+   "p": [
+    "Range selection determines both resolution and accuracy. The Series MS offers 0.25, 0.5, 2, 5, 10, 15 and 25 in w.c. ranges, plus 0.1 in w.c. and 1 in w.c. ranges. Accuracy is +/-1% of full scale on the 0.25, 0.5, 2, 5, 10, 15 and 25 in w.c. ranges, and +/-2% on the 0.1 in w.c. and 1 in w.c. ranges and on all bidirectional ranges. Choose a range where the normal operating pressure falls in the upper part of the span, because accuracy is stated as a percentage of full scale. A unit sized far above the actual pressure will have a larger absolute error. Maximum operating pressure is 1 psi, with a 10 psi burst rating."
+   ]
+  },
+  {
+   "h2": "Mounting for a Stable Reading",
+   "p": [
+    "Mount the transmitter on a vertical surface with the connections pointing down. This orientation keeps moisture from entering the ports or the cable entry, and it keeps the diaphragm vertical so gravity does not affect it. When duct mounting, keep the probe away from fans, corners, heating and cooling coils and other equipment that disturbs the pressure being measured. Those disturbances create turbulence and false differentials that no amount of calibration can correct. The enclosure is NEMA 4X (IP66), but that rating assumes the unit is installed correctly. A poor mounting location is one of the most common reasons a transmitter appears to drift or read incorrectly."
+   ]
+  },
+  {
+   "h2": "Wiring the Transmitter Correctly",
+   "p": [
+    "Wiring depends on the unit selected. Two-wire units take 10-35 VDC and output 4-20 mA; they must not be used on AC. Three-wire units take 17-36 VDC or isolated 21.6-33 VAC and output 0-10 V or 0-5 V. Confirm the supply matches the unit before applying power, and keep the cable entry pointing down as part of the mounting orientation. The output type also affects how the signal is interpreted by the building management system. A square-root output can be selected for pitot tubes and similar flow sensors; this is what turns a pressure reading into a velocity reading. Set the output mode before commissioning so the BAS receives the expected signal."
+   ]
+  },
+  {
+   "h2": "Keeping the Reading Accurate Over Years",
+   "p": [
+    "Stability is +/-1% of full scale per year, so some change over time is normal. Annual recalibration is suggested. Venting both ports to atmosphere and re-zeroing is the routine field check. Zero and span are set with digital push buttons, and factory calibration is restored by holding both buttons for about 4 to 5 seconds. The response time is a field-adjustable 0.5 to 15 second time constant, giving a 95% response of 1.5 to 45 seconds; a longer time constant smooths noisy readings but slows response to real changes. The unit is not field serviceable, so if a check shows a fault beyond zeroing, replacement is the practical route."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does a differential pressure transmitter measure?",
+   "a": "It measures the difference between two pressure ports. The Series MS Magnesense measures differential pressure of air and non-combustible compatible gases, and it can be set to report air velocity. Both ports must be connected correctly for the reading to be meaningful. The process connection is 3/16 inch ID tubing, and the enclosure is NEMA 4X (IP66)."
+  },
+  {
+   "q": "How do I choose the range for a differential pressure transmitter?",
+   "a": "Pick a range where normal operating pressure falls in the upper part of the span, because accuracy is a percentage of full scale. The Series MS offers 0.25, 0.5, 2, 5, 10, 15 and 25 in w.c. ranges, plus 0.1 in w.c. and 1 in w.c. ranges. Accuracy is +/-1% of full scale on most ranges and +/-2% on the 0.1 in w.c., 1 in w.c. and all bidirectional ranges."
+  },
+  {
+   "q": "How should a differential pressure transmitter be mounted?",
+   "a": "Mount it on a vertical surface with the connections pointing down so moisture cannot enter the ports or the cable entry, and so the diaphragm stays vertical and gravity does not affect it. When duct mounting, keep the probe away from fans, corners, heating and cooling coils and other equipment that disturbs the pressure being measured. Correct orientation and location prevent many apparent reading faults."
+  },
+  {
+   "q": "Can I use a two-wire transmitter on AC power?",
+   "a": "No. Two-wire units take 10-35 VDC and output 4-20 mA; they must not be used on AC. Three-wire units take 17-36 VDC or isolated 21.6-33 VAC and output 0-10 V or 0-5 V. Check the supply against the unit before applying power, and confirm the output type expected by the building management system so the signal is interpreted correctly."
+  },
+  {
+   "q": "How often should a differential pressure transmitter be recalibrated?",
+   "a": "Annual recalibration is suggested. Stability is +/-1% of full scale per year, so some change over time is normal. Venting both ports to atmosphere and re-zeroing is the routine field check. Zero and span are set with digital push buttons, and factory calibration is restored by holding both buttons for about 4 to 5 seconds. The unit is not field serviceable."
+  },
+  {
+   "q": "How do I get a velocity reading from a differential pressure transmitter?",
+   "a": "Select the square-root output. A square-root output can be selected for pitot tubes and similar flow sensors; this is what turns a pressure reading into a velocity reading. The Series MS can be set to report air velocity. Set the output mode before commissioning so the building management system receives the expected signal and displays velocity rather than pressure."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

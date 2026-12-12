@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "fi",
+ "title": "Mikä on LoRaWAN-yhdyskäytävä? Kuuluvuus, kapasiteetti ja sijoittelu",
+ "metaTitle": "Mikä on LoRaWAN-yhdyskäytävä? Kuuluvuus ja kapasiteetti | XINCA",
+ "description": "LoRaWAN-yhdyskäytävä on radio-IP-silta, ei ohjain. Mitä se tekee, kuinka monta solmua se välittää, mikä runkoyhteys kannattaa valita ja mihin se asennetaan.",
+ "lede": "LoRaWAN-yhdyskäytävä vastaanottaa antureiden LoRa-paketteja ja välittää ne verkkopalvelimelle IP:n yli. Se ei tulkitse anturiarvojasi, se ei tallenna historiaa eikä se ole ohjain — tämän työnjaon ymmärtäminen on ero toimivan verkon ja tukipyynnön välillä.",
+ "sections": [
+  {
+   "h2": "Silta, ei aivot",
+   "p": [
+    "Yhdyskäytävässä ajetaan packet forwarder -ohjelmaa. Se kuuntelee LoRa-kanavia, käärii jokaisen vastaanotetun kehyksen UDP- tai MQTT-viestiin ja lähettää sen ylävirtaan. Kaikki älykkyys — laitteiden todennus, duplikaattien poisto, mukautuva tiedonsiirtonopeus, alaslinkin ajastus — sijaitsee verkkopalvelimella.",
+    "Siksi yksi yhdyskäytävä voi palvella useiden valmistajien antureita samanaikaisesti, ja siksi yhdyskäytävän vaihtaminen ei edellytä antureiden uudelleenkäyttöönottoa. Jos valmistaja väittää, että heidän yhdyskäytävänsä vaaditaan heidän antureilleen, kysy mitä pakettiformaatille tapahtuu, kun vaihdat yhdyskäytävää."
+   ]
+  },
+  {
+   "h2": "Kuuluvuus: mitä laatikon luku tarkoittaa",
+   "p": [
+    "Datalehden kantamaluvut olettavat näköyhteyden. Rakennuksessa olennainen kysymys on, kuinka monta kerrosta ja kuinka paljon betonia on anturin ja antennin välissä. Nousukuilun kaappiin asennettu yhdyskäytävä jää suorituskyvyltään jälkeen käytävän kattoon korkealle asennetusta yhdyskäytävästä, vaikka laitteisto olisi identtinen.",
+    "Tyypillisellä liikekiinteistön kerroksella yksi sisäyhdyskäytävä kahta–neljää kerrosta kohden on realistinen lähtökohta, joka vahvistetaan testisolmulla tehtävällä kartoituksella eikä pelkällä laskennalla."
+   ]
+  },
+  {
+   "h2": "Kapasiteetti on lähetysaikaa, ei solmujen määrä",
+   "p": [
+    "Valmistajat ilmoittavat tuhansia solmuja yhdyskäytävää kohden. Luku olettaa, että jokainen solmu lähettää harvoin ja lyhyesti. Sata anturia, jotka raportoivat 30 sekunnin välein, kyllästyttävät yhdyskäytävän, joka välittäisi helposti tuhat tunnin välein raportoivaa.",
+    "Lisenssivapaiden taajuusalueiden duty cycle -säännöt rajoittavat myös sitä, kuinka usein laite saa lähettää. Kun suunnittelu tuntuu tiukalta, tarkista kokonaislähetysaika ennen toisen yhdyskäytävän hankintaa — usein todellinen syy on raportointiväli."
+   ]
+  },
+  {
+   "h2": "Runkoyhteys, virransyöttö ja kotelointi",
+   "p": [
+    "Sisäyhdyskäytävät käyttävät yleensä PoE-virransyöttöä ja Ethernet-runkoyhteyttä. Ulkoyhdyskäytävät ovat IP67-luokiteltuja ja voivat tarjota Ethernetin, 4G:n tai molemmat, millä on merkitystä katoilla, pysäköintialueilla ja kohteissa, joissa ei ole datapistettä.",
+    "Jos yhdyskäytävä tarvitsee 4G:n, käsittele sitä erillisenä tilauksena ja erillisenä vikatilana: solukkoverkkoyhteyden menettänyt yhdyskäytävä näyttää täsmälleen samalta kuin yhdyskäytävä, jonka kantamassa ei ole antureita, kunnes tarkistat ylälinkin tilan."
+   ]
+  },
+  {
+   "h2": "Yhdyskäytävä, reititin, verkkopalvelin",
+   "p": [
+    "LoRaWAN-yhdyskäytävä ei ole solukkoverkkoreititin, eikä reititin ole yhdyskäytävä. Moni kohde tarvitsee molemmat: yhdyskäytävän kuulemaan anturit ja reitittimen viemään liikenteen internetiin, kun kiinteää yhteyttä ei ole.",
+    "Yhdyskäytävä ei ole myöskään verkkopalvelin. Jos ylläpidät palvelinta itse, ajat sitä itse; jos käytät valmistajan alustaa, palvelin on heidän. Yhdyskäytävä on se vaihdettava osa siinä välissä."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kuinka monta anturia yksi LoRaWAN-yhdyskäytävä voi käsitellä?",
+   "a": "Valmistajat ilmoittavat tuhansia, mutta todellinen raja on kokonaislähetysaika. Tuhat tunnin välein raportoivaa anturia on ongelmatonta; sata 30 sekunnin välein raportoivaa ei ole. Mitoita lähetysajan, älä ilmoitetun solmumäärän mukaan."
+  },
+  {
+   "q": "Tarvitsenko saman merkkisen yhdyskäytävän kuin anturini?",
+   "a": "Et. LoRaWAN-yhdyskäytävä välittää jokaisen kuulemansa LoRaWAN-kehyksen. Yhteensopivuus vaaditaan verkkopalvelimen hyötykuorman dekooderilta, mikä on alustan eikä yhdyskäytävän asia."
+  },
+  {
+   "q": "Mihin yhdyskäytävä kannattaa asentaa sisätiloissa?",
+   "a": "Korkealle, keskeiselle paikalle ja etäälle metallista — käytävän katto tai korkea seinä on parempi kuin nousukuilun kaappi. Antennin korkeus ja esteet ovat tärkeämpiä kuin yhdyskäytävän ilmoitettu kantama."
+  },
+  {
+   "q": "Sisä- vai ulkoyhdyskäytävä?",
+   "a": "Sisäyhdyskäytävä kerroksiin ja teknisiin tiloihin; IP67-luokiteltu ulkoyhdyskäytävä, kun kuuluvuusalueeseen kuuluu kattoja, pysäköintialueita, pihoja tai etäkohteita. Ulkoyksiköt maksavat yleensä enemmän ja vaativat ylijännitesuojauksen sekä asennussarjan."
+  },
+  {
+   "q": "Voiko yhdyskäytävä toimia ilman internetiä?",
+   "a": "Se voi vastaanottaa kehyksiä edelleen, mutta mikään ei saavuta sovelluspalvelinta, joten dataa ei tallenneta eikä hälytyksiä muodosteta. Jos kohteessa ei ole kiinteää yhteyttä, valitse yhdyskäytävä, jossa on 4G-runkoyhteys, ja valvo ylälinkkiä."
+  },
+  {
+   "q": "Kuinka monta yhdyskäytävää rakennus tarvitsee?",
+   "a": "Aloita yhdestä kahta–neljää kerrosta kohden tyypillisessä liikekiinteistön toteutuksessa ja tee sen jälkeen kartoitus. Tiheä betoni, kellarikerroksen tekniset tilat ja hissikuilut kasvattavat kukin tarvittavaa määrää."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

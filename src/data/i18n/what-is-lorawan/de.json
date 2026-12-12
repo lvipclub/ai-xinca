@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "de",
+ "title": "Was ist LoRaWAN? Ein Praxisleitfaden für Gebäudetechniker",
+ "metaTitle": "Was ist LoRaWAN? Praxisleitfaden für Gebäude | XINCA",
+ "description": "Wie LoRaWAN funktioniert, was der Betrieb kostet, wo es Wi-Fi und BLE überlegen ist und was vor der Ausschreibung für ein Gewerbegebäude zu prüfen ist.",
+ "lede": "LoRaWAN ist ein energiesparendes Weitverkehrsnetz-Protokoll für batteriebetriebene Sensoren, die kleine Datenmengen über große Entfernungen senden. Dieser Leitfaden beschreibt den Aufbau des Netzes, zeigt Reichweite und Kapazität in der Praxis und nennt die Fälle, in denen LoRaWAN die falsche Wahl ist.",
+ "sections": [
+  {
+   "h2": "Die vier Bestandteile eines LoRaWAN-Netzes",
+   "p": [
+    "Endknoten sind die Sensoren und Controller. Sie senden kleine Nutzlasten nach einem duty-cycle-basierten Funkschema und verbringen den Rest ihrer Lebensdauer im Schlafmodus — deshalb hält eine Batterie mehrere Jahre.",
+    "Gateways sind die Funkempfänger. Sie wandeln LoRa-Pakete in IP-Verkehr um und leiten sie stromaufwärts weiter. Ein Gateway dekodiert keine Sensorwerte — es ist eine transparente Brücke.",
+    "Der Netzwerkserver übernimmt Authentifizierung, Duplikatunterdrückung, adaptive Datenrate und Routing. Hier wird ein Gerät als legitim erkannt und werden Downlinks geplant.",
+    "Der Anwendungsserver wandelt Nutzlasten in verwertbare Messwerte um: CO₂ in ppm, Temperatur, Leckstatus, Belegungszahlen. Hier sitzen Ihr Dashboard, die BMS-Integration oder die Analytik."
+   ]
+  },
+  {
+   "h2": "Reichweite und Kapazität in der Praxis",
+   "p": [
+    "Milesight gibt etwa 2 km in dichten städtischen Umgebungen und bis zu 15 km bei Sichtverbindung im ländlichen Raum an. Diese Werte sind Bestwerte. Beton, Metallständerwände, Aufzugsschächte und Technikräume im Untergeschoss zehren am Link-Budget, und ein Gateway im Steigeschacht deckt nicht die Geschosse ab, für die es ausgelegt wurde.",
+    "Ein einzelnes Gateway kann Tausende Knoten bedienen, doch die tatsächliche Einschränkung ist die Sendezeit. Ein Sensor mit 15-Minuten-Intervall erzeugt eine ganz andere Last als einer mit 30-Sekunden-Intervall. Wird das Design eng, hilft meist ein längeres Sendeintervall oder ein zweites Gateway — nicht eine größere Antenne."
+   ]
+  },
+  {
+   "h2": "Sicherheit ist Teil des Protokolls, kein Zusatz",
+   "p": [
+    "LoRaWAN verschlüsselt Nutzlasten mit AES-128 und gerätespezifischen Schlüsseln. Geräte treten über ein Join-Verfahren ins Netz ein, das sie authentifiziert, bevor sie Anwendungsdaten senden, und Integritätsprüfungen verhindern die Annahme manipulierter Frames. Schlüsselmaterial lässt sich über die Luft rotieren.",
+    "Für den Gebäudebetreiber ist das weniger ein kryptografisches Detail als eine Beschaffungsfrage: Wer verwahrt die Root-Keys, und was passiert mit den Sensoren, wenn der Plattformanbieter wechselt? Fragen Sie vor dem Kauf, nicht danach."
+   ]
+  },
+  {
+   "h2": "Wo LoRaWAN seine Stärken ausspielt",
+   "p": [
+    "Am stärksten ist es, wo Geräte zahlreich, verteilt und batteriebetrieben sind und winzige Nachrichten senden: IAQ- und CO₂-Messung, Unterzählung, Leck- und Überflutungserkennung, Belegungs- und Schreibtischsensierung, Kühlkettentemperatur-Logging, Füllstandsüberwachung von Tanks und Behältern.",
+    "Da es in lizenzfreien ISM-Bändern arbeitet, gibt es keinen SIM-Vertrag pro Gerät und keine laufenden Konnektivitätskosten am Sensor. Die Kosten liegen bei den Gateways und der Plattform — deshalb gewinnt LoRaWAN tendenziell bei Projekten mit Dutzenden bis Tausenden Messpunkten."
+   ]
+  },
+  {
+   "h2": "Wo es nicht passt",
+   "p": [
+    "Es ist kein Videotransport, keine Firmware-Verteilungsstrecke und kein hart echtzeitfähiger Steuerbus. Wer sekundenschnelle geschlossene Regelkreise braucht, nutzt einen verdrahteten Feldbus. Wer Kamerabilder streamen will, nutzt Wi-Fi HaLow, Ethernet oder 4G/5G.",
+    "Der ehrliche Test: Wenn der Sensor eine Minute auf seinen nächsten Uplink warten kann und die Nachricht in ein paar Dutzend Byte passt, ist LoRaWAN ein Kandidat. Ist eine der beiden Antworten nein, dann nicht."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Wofür steht LoRaWAN?",
+   "a": "Long Range Wide Area Network. Es ist eine MAC-Schicht auf Basis der LoRa-Funkmodulation, standardisiert von der LoRa Alliance und ausgelegt für energiesparende Geräte, die kleine Nutzlasten über Kilometer senden."
+  },
+  {
+   "q": "Wie weit reicht ein LoRaWAN-Sensor?",
+   "a": "Milesight gibt etwa 2 km in städtischen Umgebungen und bis zu 15 km bei Sichtverbindung im ländlichen Raum an. In Innenräumen rechnen Sie mit wenigen Geschossen pro Gateway in einem Gewerbegebäude und planen eine Vor-Ort-Messung, statt sich auf die Datenblattangabe zu verlassen."
+  },
+  {
+   "q": "Brauchen LoRaWAN-Sensoren eine SIM-Karte oder einen Datentarif?",
+   "a": "Nein. LoRaWAN arbeitet in lizenzfreien ISM-Bändern, es gibt also kein Mobilfunkabonnement pro Gerät. Sie zahlen für Gateways, Backhaul und die Plattform — nicht für die Konnektivität jedes einzelnen Sensors."
+  },
+  {
+   "q": "Wie lange halten LoRaWAN-Batterien tatsächlich?",
+   "a": "Jahre, nicht Monate — doch der Wert hängt von Sendeintervall, Spreading Factor und Nutzlastgröße ab. Ein 15-Minuten-Intervall mit kleiner Nutzlast unterscheidet sich stark von einem 30-Sekunden-Intervall; rechnen Sie immer für Ihr eigenes Intervall neu, statt die plakative Zahl zu übernehmen."
+  },
+  {
+   "q": "Ist LoRaWAN sicher genug für Gebäudedaten?",
+   "a": "Nutzlasten werden mit AES-128 und gerätespezifischen Schlüsseln verschlüsselt, Geräte authentifizieren sich beim Join, und Integritätsprüfungen weisen manipulierte Frames zurück. Das praktische Risiko liegt bei der Schlüsselverwahrung und Vendor-Lock-in, nicht in der Funkschicht."
+  },
+  {
+   "q": "Kann ein Gateway ein ganzes Gebäude abdecken?",
+   "a": "Für über Geschosse verteilte Sensoren oft ja — wenn das Gateway sinnvoll platziert ist, üblicherweise hoch, zentral und abseits des Steigeschachts. Bei dichten Installationen limitiert die Sendezeitkapazität, nicht die Abdeckung."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

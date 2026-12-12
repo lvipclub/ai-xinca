@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-wifi-halow",
+ "locale": "nl",
+ "title": "Wat is Wi-Fi HaLow? 802.11ah voor gebouwen die IP en bereik nodig hebben",
+ "metaTitle": "Wat is Wi-Fi HaLow? 802.11ah uitgelegd | XINCA",
+ "description": "Wi-Fi HaLow draait IP over sub-1 GHz-radio: groter bereik dan normaal Wi-Fi, meer bandbreedte dan LoRaWAN. Waar het past, en waar LoRaWAN nog steeds wint.",
+ "lede": "Wi-Fi HaLow is de IEEE 802.11ah-standaard: gewone IP-netwerken verplaatst naar sub-1 GHz-spectrum, zodat het verder reikt en minder stroom verbruikt dan 2,4 of 5 GHz Wi-Fi. Het zit tussen LoRaWAN en conventioneel Wi-Fi in, en juist die tussenpositie is de reden dat projecten er verward van raken.",
+ "sections": [
+  {
+   "h2": "Wat 802.11ah feitelijk verandert",
+   "p": [
+    "Drie dingen: lagere frequentie, smallere kanalen en een energiebesparingsschema ontworpen voor batterijapparaten. Sub-1 GHz dringt beter door muren dan 2,4 GHz, en smalle kanalen concentreren het linkbudget, zodat een apparaat een verbinding vasthoudt op een afstand waar normaal Wi-Fi wegvalt.",
+    "Omdat het nog steeds 802.11 is, is een HaLow-apparaat een IP-host. Geen gateway-protocolvertaling, geen payload-decoder — het krijgt een adres en spreekt TCP/IP zoals elke andere client."
+   ]
+  },
+  {
+   "h2": "Waar het LoRaWAN verslaat",
+   "p": [
+    "Bandbreedte en latentie. LoRaWAN is gebouwd voor tientallen bytes elke paar minuten; HaLow draagt kilobits en kan een sessie vasthouden. Dat maakt het geschikt voor camera's, firmwaredistributie, spraak of elk apparaat dat meer moet versturen dan een meting.",
+    "Het verwijdert ook een laag. Bij LoRaWAN heb je een netwerkserver en payload-decoders nodig; bij HaLow staat het apparaat simpelweg op het netwerk."
+   ]
+  },
+  {
+   "h2": "Waar LoRaWAN nog steeds wint",
+   "p": [
+    "Batterijlevensduur bij zeer lage duty cycles, en kosten per node op schaal. Een sensor die elke 15 minuten rapporteert en vijf jaar op een knoopcel meegaat, is een LoRaWAN-ontwerp; de energiebesparing van HaLow is goed, maar niet zo goed, en de radio's kosten meer.",
+    "Voor duizenden kleine batterijsensoren over een groot terrein blijft LoRaWAN de goedkopere architectuur. HaLow is zinvol wanneer een kleiner aantal apparaten echte bandbreedte nodig heeft."
+   ]
+  },
+  {
+   "h2": "Spectrum en regelgeving",
+   "p": [
+    "HaLow gebruikt sub-1 GHz-banden, en de exacte frequentie, kanaalbreedte en toegestane zendvermogen verschillen per land. In sommige markten is de beschikbare bandbreedte smal, wat de doorvoer beperkt; in andere is die ruim.",
+    "Dat maakt HaLow een beslissing per rechtsgebied, op een manier die bij 2,4 GHz Wi-Fi niet geldt. Controleer de toegestane band en het vermogen voor elk land waar je levert voordat je een productlijn vastlegt."
+   ]
+  },
+  {
+   "h2": "Kiezen tussen de drie",
+   "p": [
+    "Als het apparaat elke paar minuten een paar dozijn bytes verstuurt en jaren op een batterij moet meegaan: LoRaWAN. Als het IP, aanhoudende doorvoer of video nodig heeft en netvoeding of een grotere batterij accepteert: Wi-Fi HaLow. Als het vast, gevoed en dichtbij is: gewoon Wi-Fi of Ethernet.",
+    "De fout is ze als concurrenten te behandelen. In één gebouw bestaan ze vaak naast elkaar: LoRaWAN voor de honderd kleine sensoren, HaLow of Wi-Fi voor de camera's en gateways."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is Wi-Fi HaLow hetzelfde als LoRa?",
+   "a": "Nee. LoRa is een propriëtaire chirp-modulatie die door LoRaWAN wordt gebruikt; HaLow is een IEEE 802.11-amendement (802.11ah) dat standaard Wi-Fi-framing in sub-1 GHz-spectrum draait."
+  },
+  {
+   "q": "Hoe ver reikt Wi-Fi HaLow?",
+   "a": "Ruwweg tien keer het bereik van 2,4 GHz Wi-Fi in open ruimte, en merkbaar beter door muren, maar het bruikbare cijfer hangt af van het toegestane zendvermogen van het land en de antenne. Doe een survey in plaats van een headline te citeren."
+  },
+  {
+   "q": "Kan Wi-Fi HaLow video dragen?",
+   "a": "Ja, bij lage resolutie en framesnelheid. Het is genoeg voor een camera van het deurbeltype of voor conditiemonitoring, niet voor een multi-megapixel bewakingsstream."
+  },
+  {
+   "q": "Hebben HaLow-apparaten een speciale gateway nodig?",
+   "a": "Ze hebben een 802.11ah-accesspoint nodig, dat de meeste laptops en telefoons niet hebben. Dat accesspoint verbindt vervolgens via Ethernet met je normale netwerk — de apparaten zelf zijn gewone IP-clients."
+  },
+  {
+   "q": "Is Wi-Fi HaLow in elk land beschikbaar?",
+   "a": "Nee. Sub-1 GHz-toewijzingen verschillen, en sommige markten staan alleen smalle kanalen toe. Bevestig de band- en vermogenslimieten voor elk doelland voordat je het specificeert."
+  },
+  {
+   "q": "LoRaWAN of HaLow voor een slim gebouw?",
+   "a": "Meestal beide. LoRaWAN voor batterijsensoren op schaal; HaLow waar een apparaat IP en echte doorvoer nodig heeft. Ze lossen verschillende helften van hetzelfde gebouw op."
+  }
+ ],
+ "videoId": "9zHCphegkj0",
+ "videoTitle": "What is Wi-Fi Halow? | Explainer Video",
+ "videoDuration": "PT4M53S",
+ "videoUpload": "2024-03-26",
+ "updated": "2026-12-03",
+ "about": "Wi-Fi HaLow",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

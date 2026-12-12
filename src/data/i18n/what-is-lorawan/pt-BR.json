@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "pt-BR",
+ "title": "O que é LoRaWAN? Um guia prático para engenheiros de edificações",
+ "metaTitle": "O que é LoRaWAN? Guia prático para edificações | XINCA",
+ "description": "Como o LoRaWAN funciona, quanto custa operá-lo, onde ele supera o Wi-Fi e o BLE, e o que verificar antes de especificá-lo para um edifício comercial.",
+ "lede": "LoRaWAN é um protocolo de rede de área ampla e baixo consumo, projetado para sensores alimentados por bateria que enviam pequenas quantidades de dados a longas distâncias. Este guia aborda como a rede é montada, como alcance e capacidade se comportam na prática, e onde o LoRaWAN é a escolha errada.",
+ "sections": [
+  {
+   "h2": "As quatro partes de uma rede LoRaWAN",
+   "p": [
+    "Os nós finais são os sensores e controladores. Eles transmitem pequenas cargas úteis em um ciclo de rádio com duty cycle e passam o restante da vida em repouso, razão pela qual uma bateria pode durar anos.",
+    "Os gateways são os receptores de rádio. Eles convertem pacotes LoRa em tráfego IP e os encaminham para montante. Um gateway não decodifica os valores dos sensores — ele é uma ponte transparente.",
+    "O servidor de rede cuida da autenticação, da supressão de duplicatas, da taxa de dados adaptativa e do roteamento. É onde um dispositivo é reconhecido como legítimo e onde os downlinks são agendados.",
+    "O servidor de aplicação transforma as cargas úteis em leituras que o edifício pode usar: CO₂ em ppm, temperatura, status de vazamento, contagens de ocupação. É onde ficam seu dashboard, a integração com o BMS ou a análise de dados."
+   ]
+  },
+  {
+   "h2": "Alcance e capacidade na prática",
+   "p": [
+    "A Milesight informa cerca de 2 km em condições urbanas densas e até 15 km em linha de visada rural. Considere esses valores como melhores casos. Concreto, montantes metálicos, núcleos de elevador e casas de máquinas no subsolo reduzem o link budget, e um gateway instalado em um shaft não cobrirá as lajes para as quais foi especificado.",
+    "Um único gateway pode atender milhares de nós, mas o tempo de antena é a restrição real. Um sensor que reporta a cada 15 minutos representa uma carga muito diferente de um que reporta a cada 30 segundos. Quando o projeto fica apertado, a solução geralmente é um intervalo de reporte maior ou um segundo gateway, não uma antena maior."
+   ]
+  },
+  {
+   "h2": "A segurança faz parte do protocolo, não é um adicional",
+   "p": [
+    "O LoRaWAN criptografa as cargas úteis com AES-128 usando chaves exclusivas por dispositivo. Os dispositivos ingressam na rede por meio de um procedimento de join que os autentica antes que possam enviar dados de aplicação, e as verificações de integridade das mensagens impedem que quadros adulterados sejam aceitos. O material de chave pode ser rotacionado pelo ar.",
+    "Para um operador de edificação, isso importa menos como detalhe criptográfico e mais como questão de contratação: quem detém as chaves raiz e o que acontece com os sensores quando o fornecedor da plataforma muda? Pergunte antes de comprar, não depois."
+   ]
+  },
+  {
+   "h2": "Onde o LoRaWAN se justifica",
+   "p": [
+    "Ele é mais forte onde os dispositivos são numerosos, dispersos, alimentados por bateria e enviam mensagens minúsculas: sensoriamento de IAQ e CO₂, submedição, detecção de vazamentos e inundações, sensoriamento de ocupação e de estações de trabalho, registro de temperatura de cadeia fria, monitoramento de nível de tanques e contêineres.",
+    "Como opera em bandas ISM não licenciadas, não há contrato de SIM por dispositivo nem custo recorrente de conectividade no sensor. O custo está nos gateways e na plataforma, razão pela qual o LoRaWAN tende a vencer em projetos com dezenas a milhares de pontos."
+   ]
+  },
+  {
+   "h2": "Onde ele não se encaixa",
+   "p": [
+    "Ele não é transporte de vídeo, duto de distribuição de firmware nem barramento de controle em tempo real rígido. Se você precisa de controle em malha fechada abaixo de um segundo, use um fieldbus cabeado. Se precisa transmitir imagens de câmera, use Wi-Fi HaLow, Ethernet ou 4G/5G.",
+    "O teste honesto: se o sensor pode esperar um minuto pelo próximo uplink e a mensagem cabe em algumas dezenas de bytes, o LoRaWAN é candidato. Se qualquer uma das respostas for não, ele não é."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "O que significa LoRaWAN?",
+   "a": "Long Range Wide Area Network. É uma camada de controle de acesso ao meio construída sobre a modulação de rádio LoRa, padronizada pela LoRa Alliance e projetada para dispositivos de baixo consumo que enviam pequenas cargas úteis por quilômetros."
+  },
+  {
+   "q": "Qual é o alcance de um sensor LoRaWAN?",
+   "a": "A Milesight informa cerca de 2 km em ambientes urbanos e até 15 km em linha de visada rural. Em ambientes internos, espere alguns pavimentos por gateway em um edifício comercial, e planeje um levantamento de site em vez de confiar no valor do datasheet."
+  },
+  {
+   "q": "Sensores LoRaWAN precisam de chip SIM ou plano de dados?",
+   "a": "Não. O LoRaWAN opera em bandas ISM não licenciadas, portanto não há assinatura celular por dispositivo. Você paga por gateways, backhaul e pela plataforma, não pela conectividade de cada sensor."
+  },
+  {
+   "q": "Quanto tempo as baterias LoRaWAN realmente duram?",
+   "a": "Anos, não meses, mas o valor é função do intervalo de reporte, do spreading factor e do tamanho da carga útil. Um intervalo de 15 minutos com carga útil pequena é muito diferente de um intervalo de 30 segundos; sempre recalcule para o seu próprio intervalo em vez de aceitar o número de destaque."
+  },
+  {
+   "q": "O LoRaWAN é seguro o suficiente para dados de edificações?",
+   "a": "As cargas úteis são criptografadas com AES-128 usando chaves por dispositivo, os dispositivos se autenticam no join e as verificações de integridade das mensagens rejeitam quadros adulterados. O risco prático é a custódia das chaves e o vendor lock-in, não a camada de rádio."
+  },
+  {
+   "q": "Um único gateway pode cobrir um edifício inteiro?",
+   "a": "Frequentemente sim, para sensores distribuídos entre pavimentos, se o gateway for posicionado de forma sensata — geralmente alto, central e longe do shaft. A capacidade de tempo de antena, não a cobertura, é o que limita uma implantação densa."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

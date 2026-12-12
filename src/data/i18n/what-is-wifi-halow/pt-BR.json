@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-wifi-halow",
+ "locale": "pt-BR",
+ "title": "O que é Wi-Fi HaLow? 802.11ah para edifícios que precisam de IP e alcance",
+ "metaTitle": "O que é Wi-Fi HaLow? 802.11ah explicado | XINCA",
+ "description": "O Wi-Fi HaLow transporta IP em rádio sub-1 GHz: alcance maior que o Wi-Fi comum, mais largura de banda que o LoRaWAN. Onde ele se encaixa e onde o LoRaWAN ainda vence.",
+ "lede": "O Wi-Fi HaLow é o padrão IEEE 802.11ah: rede IP comum levada para o espectro sub-1 GHz, de modo que alcança mais longe e consome menos energia que o Wi-Fi de 2,4 ou 5 GHz. Ele fica entre o LoRaWAN e o Wi-Fi convencional, e é justamente essa posição intermediária que confunde os projetos.",
+ "sections": [
+  {
+   "h2": "O que o 802.11ah realmente muda",
+   "p": [
+    "Três coisas: frequência mais baixa, canais mais estreitos e um esquema de economia de energia projetado para dispositivos a bateria. Sub-1 GHz penetra paredes melhor que 2,4 GHz, e canais estreitos concentram o link budget, de modo que um dispositivo mantém a conexão a uma distância em que o Wi-Fi comum cai.",
+    "Como ainda é 802.11, um dispositivo HaLow é um host IP. Sem tradução de protocolo no gateway, sem decodificador de payload — ele recebe um endereço e fala TCP/IP como qualquer outro cliente."
+   ]
+  },
+  {
+   "h2": "Onde ele supera o LoRaWAN",
+   "p": [
+    "Largura de banda e latência. O LoRaWAN é feito para dezenas de bytes a cada poucos minutos; o HaLow transporta kilobits e consegue manter uma sessão. Isso o torna viável para câmeras, distribuição de firmware, voz ou qualquer dispositivo que precise enviar mais que uma leitura.",
+    "Ele também elimina uma camada. Com LoRaWAN você precisa de um network server e decodificadores de payload; com HaLow o dispositivo simplesmente está na rede."
+   ]
+  },
+  {
+   "h2": "Onde o LoRaWAN ainda vence",
+   "p": [
+    "Vida útil da bateria em ciclos de trabalho muito baixos e custo por nó em escala. Um sensor que reporta a cada 15 minutos por cinco anos com uma bateria tipo moeda é um projeto LoRaWAN; a economia de energia do HaLow é boa, mas não tanto, e seus rádios custam mais.",
+    "Para milhares de pequenos sensores a bateria em um grande complexo, o LoRaWAN continua sendo a arquitetura mais barata. O HaLow faz sentido quando um número menor de dispositivos precisa de largura de banda real."
+   ]
+  },
+  {
+   "h2": "Espectro e regulamentação",
+   "p": [
+    "O HaLow usa faixas sub-1 GHz, e a frequência exata, a largura de canal e a potência de transmissão permitidas variam por país. Em alguns mercados a largura de banda disponível é estreita, o que limita a vazão; em outros é generosa.",
+    "Isso faz do HaLow uma decisão jurisdição por jurisdição, de um modo que o Wi-Fi de 2,4 GHz não é. Verifique a faixa e a potência permitidas para cada país em que você comercializa antes de comprometer uma linha de produto."
+   ]
+  },
+  {
+   "h2": "Escolhendo entre os três",
+   "p": [
+    "Se o dispositivo envia algumas dezenas de bytes a cada poucos minutos e precisa funcionar por anos com bateria: LoRaWAN. Se precisa de IP, vazão sustentada ou vídeo e pode aceitar alimentação de rede elétrica ou uma bateria maior: Wi-Fi HaLow. Se é fixo, alimentado e próximo: Wi-Fi comum ou Ethernet.",
+    "O erro é tratá-los como concorrentes. Em um mesmo edifício eles frequentemente coexistem: LoRaWAN para as cem pequenas sensores, HaLow ou Wi-Fi para as câmeras e gateways."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Wi-Fi HaLow é o mesmo que LoRa?",
+   "a": "Não. LoRa é uma modulação chirp proprietária usada pelo LoRaWAN; HaLow é uma emenda IEEE 802.11 (802.11ah) que usa o enquadramento padrão do Wi-Fi no espectro sub-1 GHz."
+  },
+  {
+   "q": "Qual é o alcance do Wi-Fi HaLow?",
+   "a": "Cerca de dez vezes o alcance do Wi-Fi de 2,4 GHz em espaço aberto, e sensivelmente melhor através de paredes, mas o valor utilizável depende da potência de transmissão permitida no país e da antena. Faça um survey em vez de citar um número de destaque."
+  },
+  {
+   "q": "O Wi-Fi HaLow consegue transportar vídeo?",
+   "a": "Sim, em baixa resolução e taxa de quadros. É suficiente para uma câmera classe campainha ou de monitoramento de condições, não para um stream de vigilância de vários megapixels."
+  },
+  {
+   "q": "Dispositivos HaLow precisam de um gateway especial?",
+   "a": "Eles precisam de um access point 802.11ah, que a maioria dos notebooks e celulares não possui. Esse access point então se conecta à sua rede normal via Ethernet — os próprios dispositivos são clientes IP comuns."
+  },
+  {
+   "q": "O Wi-Fi HaLow está disponível em todos os países?",
+   "a": "Não. As alocações sub-1 GHz diferem, e alguns mercados permitem apenas canais estreitos. Confirme os limites de faixa e potência para cada país-alvo antes de especificá-lo."
+  },
+  {
+   "q": "LoRaWAN ou HaLow para um edifício inteligente?",
+   "a": "Ambos, normalmente. LoRaWAN para sensores a bateria em escala; HaLow onde um dispositivo precisa de IP e vazão real. Eles resolvem metades diferentes do mesmo edifício."
+  }
+ ],
+ "videoId": "9zHCphegkj0",
+ "videoTitle": "What is Wi-Fi Halow? | Explainer Video",
+ "videoDuration": "PT4M53S",
+ "videoUpload": "2024-03-26",
+ "updated": "2026-12-03",
+ "about": "Wi-Fi HaLow",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

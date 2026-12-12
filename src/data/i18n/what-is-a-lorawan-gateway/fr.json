@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "fr",
+ "title": "Qu'est-ce qu'une passerelle LoRaWAN ? Couverture, capacité et emplacement",
+ "metaTitle": "Qu'est-ce qu'une passerelle LoRaWAN ? Couverture et capacité | XINCA",
+ "description": "Une passerelle LoRaWAN est un pont radio-vers-IP, pas un contrôleur. Son rôle, le nombre de nœuds qu'elle supporte, le backhaul à choisir et où la monter.",
+ "lede": "Une passerelle LoRaWAN reçoit les paquets LoRa des capteurs et les transmet à un serveur de réseau via IP. Elle ne décode pas les valeurs de vos capteurs, elle ne stocke pas d'historique et ce n'est pas un contrôleur — comprendre cette répartition des rôles fait la différence entre un réseau qui fonctionne et un ticket de support.",
+ "sections": [
+  {
+   "h2": "Un pont, pas un cerveau",
+   "p": [
+    "La passerelle exécute un packet forwarder. Elle écoute sur les canaux LoRa, encapsule chaque trame reçue dans un message UDP ou MQTT et l'envoie en amont. Toute l'intelligence — authentification des équipements, élimination des doublons, débit de données adaptatif, ordonnancement des liaisons descendantes — réside dans le serveur de réseau.",
+    "C'est pourquoi une seule passerelle peut desservir des capteurs de plusieurs fabricants à la fois, et pourquoi remplacer une passerelle ne nécessite pas de re-provisionner les capteurs. Si un fabricant vous affirme que sa passerelle est indispensable pour ses capteurs, demandez ce qu'il advient du format des paquets lorsque vous changez de passerelle."
+   ]
+  },
+  {
+   "h2": "Couverture : ce que signifie le chiffre sur la boîte",
+   "p": [
+    "Les valeurs de portée des fiches techniques supposent une ligne de vue directe. Dans un bâtiment, la vraie question est de savoir combien d'étages et quelle épaisseur de béton séparent le capteur de l'antenne. Une passerelle installée dans un placard de gaine technique sera moins performante qu'une passerelle montée en hauteur dans un plafond de couloir, même avec un matériel identique.",
+    "Pour un plateau de bureaux commercial typique, une passerelle intérieure pour deux à quatre étages constitue un point de départ réaliste, à confirmer par une étude sur site avec un nœud de test plutôt que par le seul calcul."
+   ]
+  },
+  {
+   "h2": "La capacité se mesure en temps de parole, pas en nombre de nœuds",
+   "p": [
+    "Les fabricants annoncent des milliers de nœuds par passerelle. Ce chiffre suppose que chaque nœud émet peu fréquemment et brièvement. Cent capteurs émettant toutes les 30 secondes satureront une passerelle qui pourrait sans problème en supporter mille émettant toutes les heures.",
+    "Les règles de cycle de service dans les bandes non licenciées limitent également la fréquence d'émission d'un équipement. Lorsqu'une conception semble tendue, vérifiez le temps de parole agrégé avant d'acheter une seconde passerelle — souvent, l'intervalle de report est le véritable coupable."
+   ]
+  },
+  {
+   "h2": "Backhaul, alimentation et boîtier",
+   "p": [
+    "Les passerelles intérieures utilisent généralement le PoE avec un backhaul Ethernet. Les passerelles extérieures sont IP67 et peuvent proposer Ethernet, 4G ou les deux, ce qui compte sur les toits, dans les parkings et sur les sites sans prise réseau.",
+    "Si la passerelle a besoin de 4G, traitez cela comme un abonnement distinct et un mode de défaillance distinct : une passerelle qui perd son backhaul cellulaire ressemble exactement à une passerelle sans capteurs à portée tant que vous n'avez pas vérifié l'état de la liaison montante."
+   ]
+  },
+  {
+   "h2": "Passerelle, routeur, serveur de réseau",
+   "p": [
+    "Une passerelle LoRaWAN n'est pas un routeur cellulaire, et un routeur n'est pas une passerelle. De nombreux sites ont besoin des deux : une passerelle pour entendre les capteurs, et un routeur pour acheminer ce trafic vers Internet lorsqu'il n'y a pas de ligne fixe.",
+    "La passerelle n'est pas non plus le serveur de réseau. Si vous l'hébergez vous-même, c'est vous qui exploitez le serveur ; si vous utilisez une plateforme de fabricant, le serveur est le leur. La passerelle est la pièce interchangeable au milieu."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Combien de capteurs une passerelle LoRaWAN peut-elle gérer ?",
+   "a": "Les fabricants annoncent des milliers, mais la limite réelle est le temps de parole agrégé. Mille capteurs émettant toutes les heures, c'est confortable ; cent émettant toutes les 30 secondes, non. Dimensionnez sur le temps de parole, pas sur le nombre de nœuds affiché."
+  },
+  {
+   "q": "Ai-je besoin d'une passerelle de la même marque que mes capteurs ?",
+   "a": "Non. Une passerelle LoRaWAN transmet toute trame LoRaWAN qu'elle entend. Ce qui doit correspondre, c'est le décodeur de payload au niveau du serveur de réseau, ce qui relève de la plateforme et non de la passerelle."
+  },
+  {
+   "q": "Où monter une passerelle en intérieur ?",
+   "a": "En hauteur, au centre et à l'écart du métal — un plafond de couloir ou un mur élevé valent mieux qu'un placard de gaine technique. La hauteur d'antenne et les obstructions comptent plus que la portée annoncée de la passerelle."
+  },
+  {
+   "q": "Passerelle intérieure ou extérieure ?",
+   "a": "Intérieure pour les plateaux de bureaux et les locaux techniques ; extérieure IP67 lorsque la zone de couverture inclut des toits, des parkings, des cours ou des sites éloignés. Les unités extérieures coûtent généralement plus cher et nécessitent une protection contre les surtensions et un kit de montage."
+  },
+  {
+   "q": "Une passerelle peut-elle fonctionner sans Internet ?",
+   "a": "Elle peut continuer à recevoir des trames, mais rien n'atteint le serveur d'application, donc aucune donnée n'est stockée ni alarmée. Si le site n'a pas de ligne fixe, choisissez une passerelle avec backhaul 4G et surveillez la liaison montante."
+  },
+  {
+   "q": "De combien de passerelles un bâtiment a-t-il besoin ?",
+   "a": "Commencez par une pour deux à quatre étages pour un aménagement commercial typique, puis réalisez une étude sur site. Le béton dense, les locaux techniques en sous-sol et les gaines d'ascenseurs augmentent chacun ce nombre."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

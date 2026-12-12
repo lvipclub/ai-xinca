@@ -1,0 +1,46 @@
+---
+// Translated Tech Explained pages: /{locale}/a/{slug}/
+// One page per locale — a single multi-language document gets misread by
+// crawlers, so each locale is its own URL with its own canonical.
+import TechFaqPage from '../../../components/TechFaqPage.astro';
+import { SLUGS, locales, loadArticle, alternatesFor, switcherFor, urlFor, hasArticle } from '../../../lib/i18n';
+
+export function getStaticPaths() {
+  const all = locales();
+  const paths: any[] = [];
+  for (const slug of SLUGS) {
+    for (const code of Object.keys(all)) {
+      if (code === 'en') continue;
+      if (!hasArticle(slug, code)) continue;
+      paths.push({ params: { locale: code, slug } });
+    }
+  }
+  return paths;
+}
+
+const { locale, slug } = Astro.params;
+const all = locales();
+const info = all[locale!];
+const article = loadArticle(slug!, locale!);
+if (!article || !info) throw new Error(`missing ${locale}/${slug} content`);
+const canonical = urlFor(locale!, slug!);
+const alternates = alternatesFor(slug!);
+const switcher = switcherFor(slug!, locale!);
+const sources = loadArticle(slug!, 'en')?.sources ?? [];
+const siblings = SLUGS.filter((x) => x !== slug).map((x) => ({ href: urlFor(locale!, x), title: loadArticle(x, locale!)?.title ?? loadArticle(x, 'en')?.title ?? x }));
+---
+
+<TechFaqPage
+  article={article}
+  locale={locale!}
+  localeLabel={info.label}
+  lang={info.lang}
+  dir={(info.dir as 'ltr' | 'rtl') || 'ltr'}
+  canonical={canonical}
+  alternates={alternates}
+  basePath={`/${locale}/a/${slug}/`}
+  switcher={switcher}
+  ui={info.ui}
+  sources={sources}
+  siblings={siblings}
+/>

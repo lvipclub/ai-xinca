@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "ro",
+ "title": "Ce este un senzor LoRaWAN? Clase, baterii și ce măsoară de fapt",
+ "metaTitle": "Ce este un senzor LoRaWAN? Clase și baterii | XINCA",
+ "description": "Ce face un senzor să fie LoRaWAN și nu doar wireless, cum diferă clasele de dispozitive A, B și C și cum intervalul de raportare influențează durata de viață a bateriei.",
+ "lede": "Un senzor LoRaWAN este un dispozitiv terminal alimentat cu baterie care măsoară ceva din lumea fizică și trimite rezultatul ca un payload mic criptat către un gateway. Radioul este doar jumătate din poveste — clasa dispozitivului, intervalul de raportare și metoda de punere în funcțiune decid dacă funcționează în clădirea dumneavoastră.",
+ "sections": [
+  {
+   "h2": "Ce face un senzor să fie LoRaWAN",
+   "p": [
+    "Trei lucruri: un radio LoRa, un stack de protocol LoRaWAN (join, criptare, contoare de cadre, rată de date adaptivă) și o definiție a payload-ului pe care serverul de aplicații o înțelege. Un dispozitiv cu radio LoRa dar cu protocol proprietar nu este LoRaWAN, chiar dacă materialele de marketing spun LoRa.",
+    "Definiția payload-ului contează mai mult decât se așteaptă cumpărătorii. Doi senzori de la doi furnizori pot fi amândoi LoRaWAN și totuși să necesite decodoare diferite la server, motiv pentru care alegerea gateway-ului este de obicei mai puțin importantă decât alegerea platformei."
+   ]
+  },
+  {
+   "h2": "Clase de dispozitive: A, B și C",
+   "p": [
+    "Clasa A este implicită și cea mai economică din punct de vedere energetic. Dispozitivul transmite, apoi ascultă scurt în două ferestre programate. Tot restul este inițiat de dispozitiv, astfel încât downlink-urile așteaptă până la următorul uplink.",
+    "Clasa B adaugă ferestre de recepție programate prin beacon-uri de la gateway, ceea ce oferă o latență previzibilă a downlink-ului cu un anumit cost de baterie. Clasa C ține receptorul deschis aproape continuu — doar dispozitive alimentate de la rețea, și alegerea corectă când aveți nevoie de comenzi rapide.",
+    "Majoritatea senzorilor de clădire sunt Clasa A. Dacă un proiect necesită un răspuns la comandă sub un minut, acesta este un semnal de specificație: fie acceptați un interval mai lung, fie treceți la un dispozitiv alimentat de la rețea."
+   ]
+  },
+  {
+   "h2": "Ce măsoară",
+   "p": [
+    "Setul comun pentru clădiri este temperatura și umiditatea, CO₂, TVOC și PM2.5 pentru calitatea aerului interior; starea contactului pentru uși și ferestre; detectarea scurgerilor; nivel ultrasonic sau radar pentru rezervoare și containere; ocupare și numărare de persoane; curent și tensiune pentru monitorizarea energiei; umiditatea solului și vremea pentru exterior.",
+    "Rata de eșantionare și rata de raportare sunt setări separate. Un senzor poate eșantiona în fiecare minut și totuși să raporteze la fiecare 15 minute, ceea ce îi permite să surprindă un vârf fără a plăti costul de airtime al transmiterii fiecărui eșantion."
+   ]
+  },
+  {
+   "h2": "Punerea în funcțiune este locul unde proiectele se blochează",
+   "p": [
+    "Un senzor LoRaWAN trebuie să fie înrolat în rețea, să i se atribuie un interval de raportare și să fie mapat la o locație în platformă. La o instalare de 200 de senzori, diferența dintre un dispozitiv cu provisioning prin NFC sau Bluetooth și unul care necesită un cablu serial se măsoară în zile.",
+    "Verificați trei lucruri înainte de comandă: dacă dispozitivul poate fi provisioning-uit de pe un telefon, dacă furnizorul publică decodorul de payload și dacă cheile pot fi exportate astfel încât să nu rămâneți blocat dacă platforma se schimbă."
+   ]
+  },
+  {
+   "h2": "Durata de viață a bateriei este o decizie de proiectare, nu o specificație de produs",
+   "p": [
+    "Cifrele publicate pentru baterie presupun un anumit interval de raportare. Înjumătățiți intervalul și aproximativ dublați energia pe zi; creșteți spreading factor-ul pentru o rază mai bună și fiecare mesaj costă mai mult airtime. Numărul din fișa tehnică este un punct de plecare, nu o promisiune.",
+    "Pentru o clădire, abordarea practică este să fixați intervalul de care are nevoie efectiv cazul de utilizare — 15 minute este comun pentru IAQ, 60 de minute pentru monitorizarea nivelului — apoi să dimensionați bateria pornind de la acesta și să tratați orice senzor care nu rezistă cinci ani la acel interval ca pe un element de mentenanță cu un cost."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Un senzor LoRaWAN este același lucru cu un senzor LoRa?",
+   "a": "Nu. LoRa este modulația radio; LoRaWAN este protocolul de rețea de deasupra. Un dispozitiv poate folosi LoRa fără a vorbi LoRaWAN, iar atunci nu se va înrola într-un server de rețea standard."
+  },
+  {
+   "q": "Care este diferența dintre Clasa A, B și C?",
+   "a": "Clasa A ascultă doar după ce transmite — consum minim, majoritatea senzorilor. Clasa B adaugă ferestre de recepție prin beacon-uri pentru downlink-uri previzibile. Clasa C ține receptorul deschis și este pentru dispozitive alimentate de la rețea care necesită comenzi rapide."
+  },
+  {
+   "q": "Cât de des ar trebui să raporteze un senzor LoRaWAN?",
+   "a": "Potriviți intervalul cu consecința unui eveniment ratat. IAQ și ocuparea folosesc de obicei 5 până la 15 minute; nivelul, scurgerile și lanțul frigorific folosesc adesea 30 până la 60 de minute, cu alarme declanșate de prag între ele."
+  },
+  {
+   "q": "Am nevoie de un gateway pentru fiecare tip de senzor?",
+   "a": "Nu. Un singur gateway deservește toți senzorii LoRaWAN din rază indiferent de furnizor, cu condiția ca serverul de rețea să poată decoda payload-urile acestora. Gateway-urile specifice unui furnizor care acceptă doar propriii senzori anulează rostul."
+  },
+  {
+   "q": "Poate un senzor LoRaWAN să comunice cu un BMS?",
+   "a": "Da, indirect. Serverul de aplicații sau platforma expune valorile prin BACnet, Modbus, MQTT sau un API, iar BMS-ul le citește de acolo. Senzorul în sine nu vorbește niciodată BACnet."
+  },
+  {
+   "q": "Ce ar trebui să verific înainte de a cumpăra 200 de bucăți?",
+   "a": "Provisioning de pe telefon, un decodor de payload publicat, chei exportabile, o durată de viață a bateriei declarată la intervalul dumneavoastră real și dacă gradul de protecție al carcasei corespunde încăperii în care va fi instalat."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

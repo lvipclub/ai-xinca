@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "fi",
+ "title": "Mikä on LoRaWAN? Käytännön opas rakennusinsinööreille",
+ "metaTitle": "Mikä on LoRaWAN? Käytännön opas rakennuksiin | XINCA",
+ "description": "Miten LoRaWAN toimii, mitä sen käyttö maksaa, missä se päihittää Wi-Fin ja BLEn, ja mitä tulee tarkistaa ennen kuin se määritellään liikerakennukseen.",
+ "lede": "LoRaWAN on vähävirtainen laaja-alainen verkkoprotokolla, joka on rakennettu akkukäyttöisille antureille, jotka lähettävät pieniä datamääriä pitkien matkojen päähän. Tämä opas käsittelee verkon kokoamista, kantamaa ja kapasiteettia käytännössä sekä sitä, milloin LoRaWAN on väärä valinta.",
+ "sections": [
+  {
+   "h2": "LoRaWAN-verkon neljä osaa",
+   "p": [
+    "Päätepisteet ovat antureita ja ohjaimia. Ne lähettävät pieniä hyötykuormia duty-cycled-radiovuorolistalla ja viettävät muun aikansa lepotilassa, minkä vuoksi akku voi kestää vuosia.",
+    "Yhdyskäytävät ovat radiovastaanottimia. Ne muuntavat LoRa-paketit IP-liikenteeksi ja välittävät ne eteenpäin. Yhdyskäytävä ei pura anturiarvoja — se on läpinäkyvä silta.",
+    "Verkkopalvelin hoitaa todennuksen, duplikaattien poiston, mukautuvan datanopeuden ja reitityksen. Siellä laite tunnistetaan legitimiksi ja sinne alaslinkit ajastetaan.",
+    "Sovelluspalvelin muuntaa hyötykuormat lukemiksi, joita rakennus voi käyttää: CO₂ ppm:nä, lämpötila, vuototila, käyttöasteet. Täällä sijaitsevat kojelautasi, BMS-integraatio tai analytiikka."
+   ]
+  },
+  {
+   "h2": "Kantama ja kapasiteetti käytännössä",
+   "p": [
+    "Milesight ilmoittaa noin 2 km tiheissä kaupunkiolosuhteissa ja jopa 15 km maaseudulla näköyhteydellä. Pidä näitä parhaina tapauksina. Betoni, metallirangat, hissikuilut ja kellarikerroksen konehuoneet leikkaavat linkkibudjettia, eikä nousuputkeen sijoitettu yhdyskäytävä kata kerrostasoja, joille se määriteltiin.",
+    "Yksi yhdyskäytävä voi palvella tuhansia solmuja, mutta lähetysaika on todellinen rajoite. Anturi, joka raportoi 15 minuutin välein, on hyvin erilainen kuorma kuin sellainen, joka raportoi 30 sekunnin välein. Kun suunnittelu käy tiukaksi, korjaus on yleensä pidempi raportointiväli tai toinen yhdyskäytävä, ei isompi antenni."
+   ]
+  },
+  {
+   "h2": "Tietoturva on osa protokollaa, ei lisäosa",
+   "p": [
+    "LoRaWAN salaa hyötykuormat AES-128:lla käyttäen laitekohtaisia avaimia. Laitteet liittyvät verkkoon liittymismenettelyllä, joka todentaa ne ennen kuin ne voivat lähettää sovellusdataa, ja viestin eheystarkistukset estävät peukaloitujen kehysten hyväksymisen. Avainmateriaalia voidaan vaihtaa langattomasti.",
+    "Rakennuksen operaattorille tämä on vähemmän salakirjoitustekninen yksityiskohta ja enemmän hankintakysymys: kuka hallitsee juuriavaimia, ja mitä antureille tapahtuu, kun alustatoimittaja vaihtuu? Kysy ennen ostoa, älä jälkeen."
+   ]
+  },
+  {
+   "h2": "Missä LoRaWAN ansaitsee paikkansa",
+   "p": [
+    "Se on vahvimmillaan, kun laitteita on paljon, ne ovat hajallaan, akkukäyttöisiä ja lähettävät pieniä viestejä: sisäilman laadun ja CO₂:n mittaus, alamittaus, vuoto- ja tulvahavainnointi, käyttöasteen ja työpisteiden tunnistus, kylmäketjun lämpötilalokitus, säiliöiden ja jäteastioiden täyttöasteen seuranta.",
+    "Koska se toimii lisensoimattomilla ISM-kaistoilla, laitekohtaista SIM-sopimusta ei tarvita eikä anturille tule toistuvia liitettävyysmaksuja. Kustannus on yhdyskäytävissä ja alustassa, minkä vuoksi LoRaWAN yleensä voittaa projekteissa, joissa on kymmeniä tai tuhansia pisteitä."
+   ]
+  },
+  {
+   "h2": "Mihin se ei sovi",
+   "p": [
+    "Se ei ole videonsiirtoa, laiteohjelmiston jakelukanava tai kova reaaliaikainen ohjausväylä. Jos tarvitset alle sekunnin suljetun silmukan ohjauksen, käytä langallista kenttäväylää. Jos tarvitset kamerakuvan suoratoistoa, käytä Wi-Fi HaLow'ta, Ethernetiä tai 4G/5G:tä.",
+    "Rehellinen testi: jos anturi voi odottaa minuutin seuraavaa ylöslinkkiä ja viesti mahtuu muutamaan kymmeneen tavuun, LoRaWAN on ehdokas. Jos jompikumpi vastaus on ei, se ei ole."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Mitä LoRaWAN tarkoittaa?",
+   "a": "Long Range Wide Area Network. Se on LoRa-radiomodulaation päälle rakennettu media access control -kerros, jonka LoRa Alliance on standardoinut ja joka on suunniteltu vähävirtaisille laitteille, jotka lähettävät pieniä hyötykuormia kilometrien päähän."
+  },
+  {
+   "q": "Kuinka kauas LoRaWAN-anturi yltää?",
+   "a": "Milesight ilmoittaa noin 2 km kaupunkiympäristössä ja jopa 15 km maaseudulla näköyhteydellä. Sisätiloissa odota muutamaa kerrosta yhdyskäytävää kohden liikerakennuksessa, ja suunnittele kenttätutkimus sen sijaan, että luottaisit datalehden lukuun."
+  },
+  {
+   "q": "Tarvitsevatko LoRaWAN-anturit SIM-kortin tai dataliittymän?",
+   "a": "Eivät. LoRaWAN toimii lisensoimattomilla ISM-kaistoilla, joten laitekohtaista matkapuhelinliittymää ei tarvita. Maksat yhdyskäytävistä, runkoyhteydestä ja alustasta, et jokaisen anturin liitettävyydestä."
+  },
+  {
+   "q": "Kuinka kauan LoRaWAN-akut todella kestävät?",
+   "a": "Vuosia, ei kuukausia, mutta luku riippuu raportointivälistä, spreading factor -arvosta ja hyötykuorman koosta. 15 minuutin väli pienellä hyötykuormalla on hyvin erilainen kuin 30 sekunnin väli; laske aina uudelleen omalle välillesi sen sijaan, että hyväksyisit otsikkoluvun."
+  },
+  {
+   "q": "Onko LoRaWAN riittävän turvallinen rakennusdatalle?",
+   "a": "Hyötykuormat salataan AES-128:lla laitekohtaisilla avaimilla, laitteet todentuvat liittyessään ja viestin eheystarkistukset hylkäävät peukaloidut kehykset. Käytännön riski on avainten hallussapito ja toimittajalukkiutuminen, ei radioliityntäkerros."
+  },
+  {
+   "q": "Voiko yksi yhdyskäytävä kattaa koko rakennuksen?",
+   "a": "Usein kyllä kerroksille levittyville antureille, jos yhdyskäytävä sijoitetaan järkevästi — yleensä korkealle, keskeisesti ja etäälle nousuputkesta. Lähetysaikakapasiteetti, ei kattavuus, on se, mikä rajoittaa tiheää käyttöönottoa."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "en",
+ "title": "Motorised Zone Valves: How They Work and When to Use One",
+ "metaTitle": "Motorised Zone Valve Guide: Two-Position vs Modulating | XINCA",
+ "description": "How motorised zone valves work, how they are controlled in a heating circuit, common faults, and how to choose between two-position and modulating valves.",
+ "lede": "A zone valve that sticks open, buzzes, or fails to start the pump can turn a simple heating circuit into a call-back. Understanding what a motorised zone valve does, how it is switched, and whether a two-position or modulating unit suits the load prevents most of these problems before installation.",
+ "sections": [
+  {
+   "h2": "What a motorised zone valve does",
+   "p": [
+    "A motorised zone valve controls water flow through a section of a heating or cooling circuit. The Honeywell V4043, for example, provides two-position, straight-through control of water and consists of an actuator motor and a valve body. In a two-position valve, the actuator drives the valve fully open or fully closed in response to a switched contact from a thermostat or controller. It does not sit at intermediate positions. Some models, such as certain V8043 5000 series units rated for supply water at up to 300 psi operating pressure, include an integral auxiliary end switch. That switch permits sequencing of auxiliary equipment, for example starting a pump or burner only once the valve is open."
+   ]
+  },
+  {
+   "h2": "Where the zone valve sits in the circuit",
+   "p": [
+    "The valve is installed in the pipework serving one zone, so it isolates or admits flow to that load rather than the whole system. A two-way valve varies flow through the load; a three-way valve diverts flow between two paths. The actuator is wired to the thermostat or controller that calls for heat, and the valve body sits in the supply or return pipe as the design requires. Where an auxiliary end switch is fitted, it is wired into the control circuit of the pump or burner so that equipment runs only after the valve has reached its open position. This sequencing protects the boiler and pump from dead-heading against a closed valve."
+   ]
+  },
+  {
+   "h2": "How the valve is controlled",
+   "p": [
+    "Two-position valves are driven by a switched contact from a thermostat or controller, not by a proportional signal. The contact makes, the actuator motor runs the valve open, and the end switch confirms the position if one is fitted. When the contact opens, the actuator returns the valve to closed. A modulating valve is different: it takes a 0-10 V or similar signal and sits at intermediate positions to control flow or temperature. Actuator behaviour on power loss also matters. Spring-return actuators drive the valve to a defined position when power is lost; non-spring-return actuators stay where they are. The V4043 has a manual opener, so the valve can be operated during a power failure and returns to its automatic position when power is restored."
+   ]
+  },
+  {
+   "h2": "What goes wrong on site",
+   "p": [
+    "Most faults trace back to wiring assumptions or actuator behaviour. Terminal markings and wire colours differ between models, so the wiring diagram on the actuator is the authority, not a rule of thumb. A valve that never opens may be a control contact problem rather than a failed motor; a valve that never starts the pump may have an end switch wired to the wrong circuit. A valve that stays put after a power failure may be a non-spring-return unit behaving as designed. The manual opener on the V4043 allows operation during a power failure, but the valve returns to its automatic position when power is restored, so it is not a permanent override. Check the diagram before condemning the actuator."
+   ]
+  },
+  {
+   "h2": "Choosing between two-position and modulating",
+   "p": [
+    "Choose a two-position valve when the zone needs on/off control: the thermostat calls, the valve opens, the pump or burner sequences via the end switch, and the zone runs at design flow. This suits most domestic and small commercial zoning. Choose a modulating valve when the load needs intermediate flow or temperature control, because it takes a 0-10 V or similar signal and sits at intermediate positions rather than fully open or closed. Then decide two-way versus three-way: a two-way valve varies flow through the load, a three-way valve diverts flow between two paths. Finally, specify spring-return or non-spring-return actuation according to what the system must do on power loss."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between a two-position and a modulating zone valve?",
+   "a": "A two-position valve is either fully open or fully closed and is driven by a switched contact from a thermostat or controller. A modulating valve takes a 0-10 V or similar signal and sits at intermediate positions to control flow or temperature. Two-position suits on/off zoning; modulating suits loads that need proportional control."
+  },
+  {
+   "q": "How is a motorised zone valve controlled?",
+   "a": "A two-position valve is driven by a switched contact from a thermostat or controller, not a proportional signal. The contact makes and the actuator runs the valve open; when it opens, an end switch if fitted can start a pump or burner. When the contact opens, the valve returns to closed."
+  },
+  {
+   "q": "What does an auxiliary end switch do on a zone valve?",
+   "a": "An integral auxiliary end switch permits sequencing of auxiliary equipment, for example starting a pump or burner only once the valve is open. Certain models of the V8043 5000 series have this feature. It prevents the pump or burner from running against a closed valve."
+  },
+  {
+   "q": "Can I open a zone valve manually during a power failure?",
+   "a": "The Honeywell V4043 has a manual opener, so the valve can be operated during a power failure. The valve returns to its automatic position when power is restored, so the manual opener is for temporary operation, not a permanent override. Check the actuator diagram for the correct procedure."
+  },
+  {
+   "q": "Should I use a two-way or three-way zone valve?",
+   "a": "A two-way valve varies flow through the load, so it suits a zone that is simply switched on or off. A three-way valve diverts flow between two paths, which suits changeover or diverting arrangements. The choice depends on the pipework and what the zone must do, not on the actuator."
+  },
+  {
+   "q": "Why does my zone valve wiring not match the diagram?",
+   "a": "Terminal markings and wire colours differ between models, so the wiring diagram on the actuator is the authority, not a rule of thumb. Always wire to the diagram supplied with that actuator. If the valve fails to open or start the pump, check the control contact and end-switch circuit before replacing the actuator."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

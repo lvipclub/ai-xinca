@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "fi",
+ "title": "Mikä on LoRaWAN-anturi? Luokat, paristot ja mitä se todella mittaa",
+ "metaTitle": "Mikä on LoRaWAN-anturi? Luokat ja paristot | XINCA",
+ "description": "Mikä tekee anturista LoRaWAN-anturin eikä vain langattoman, miten laiteluokat A, B ja C eroavat toisistaan ja miten lähetysväli vaikuttaa pariston kestoon.",
+ "lede": "LoRaWAN-anturi on paristokäyttöinen päätelaite, joka mittaa jotain fyysisessä maailmassa ja lähettää tuloksen pienenä salattuna hyötykuormana yhdyskäytävälle. Radio on vain puolet tarinaa — laiteluokka, lähetysväli ja käyttöönottomenetelmä ratkaisevat, toimiiko se rakennuksessasi.",
+ "sections": [
+  {
+   "h2": "Mikä tekee anturista LoRaWAN-anturin",
+   "p": [
+    "Kolme asiaa: LoRa-radio, LoRaWAN-protokollapino (liittyminen, salaus, kehyslaskurit, mukautuva tiedonsiirtonopeus) ja hyötykuorman määrittely, jonka sovelluspalvelin ymmärtää. Laite, jossa on LoRa-radio mutta oma protokolla, ei ole LoRaWAN, vaikka markkinoinnissa lukisi LoRa.",
+    "Hyötykuorman määrittely on tärkeämpää kuin ostajat odottavat. Kahden eri toimittajan anturit voivat molemmat olla LoRaWAN-antureita ja silti vaatia eri dekooderit palvelimella, minkä vuoksi yhdyskäytävän valinta on yleensä vähemmän merkityksellinen kuin alustan valinta."
+   ]
+  },
+  {
+   "h2": "Laiteluokat: A, B ja C",
+   "p": [
+    "Luokka A on oletusarvo ja energiatehokkain. Laite lähettää ja kuuntelee sitten lyhyesti kahdessa ajoitetussa ikkunassa. Kaikki muu on laitteen aloittamaa, joten alaslinkit odottavat seuraavaa ylöslinkkiä.",
+    "Luokka B lisää yhdyskäytävän majakkien tahdistamat ajoitetut vastaanottoikkunat, mikä antaa ennustettavan alaslinkin viiveen jonkin verran pariston kustannuksella. Luokka C pitää vastaanottimen lähes jatkuvasti auki — vain verkkovirralla toimiville laitteille, ja oikea valinta, kun tarvitaan nopeita komentoja.",
+    "Useimmat rakennusanturit ovat luokkaa A. Jos suunnittelu vaatii alle minuutin komennovasteen, se on spesifikaatiosignaali: joko hyväksy pidempi väli tai siirry verkkovirralla toimivaan laitteeseen."
+   ]
+  },
+  {
+   "h2": "Mitä ne mittaavat",
+   "p": [
+    "Yleinen rakennusvalikoima on lämpötila ja kosteus, CO₂, TVOC ja PM2.5 sisäilman laadulle; kosketintila oville ja ikkunoille; vuodonilmaisu; ultraääni- tai tutkataso säiliöille ja jäteastioille; läsnäolo ja henkilölaskenta; virta ja jännite energian seurantaan; maankosteus ja sää ulkotiloihin.",
+    "Näytteenottotaajuus ja lähetystaajuus ovat erillisiä asetuksia. Anturi voi ottaa näytteen joka minuutti ja silti lähettää 15 minuutin välein, mikä on sen tapa havaita piikki maksamatta jokaisen näytteen lähetysaikaa."
+   ]
+  },
+  {
+   "h2": "Käyttöönotto on se, mihin projektit pysähtyvät",
+   "p": [
+    "LoRaWAN-anturi on liitettävä verkkoon, sille on annettava lähetysväli ja se on kartoitettava sijaintiin alustalla. 200 anturin asennuksessa ero NFC- tai Bluetooth-käyttöönoton ja sarjakaapelia vaativan laitteen välillä mitataan päivissä.",
+    "Tarkista kolme asiaa ennen tilaamista: voidaanko laite ottaa käyttöön puhelimesta, julkaiseeko toimittaja hyötykuorman dekooderin ja voidaanko avaimet viedä ulos, jotta et jää jumiin, jos alusta vaihtuu."
+   ]
+  },
+  {
+   "h2": "Pariston kesto on suunnittelupäätös, ei tuotespesifikaatio",
+   "p": [
+    "Julkaistut paristoluvut olettavat tietyn lähetysvälin. Puolita väli, niin energiankulutus päivässä suunnilleen kaksinkertaistuu; kasvata spreading factor -arvoa paremman kantaman vuoksi, niin jokainen viesti vie enemmän lähetysaikaa. Datalehden luku on lähtökohta, ei lupaus.",
+    "Rakennuksessa käytännöllinen lähestymistapa on kiinnittää väli siihen, mitä käyttötapaus todella tarvitsee — 15 minuuttia on yleinen IAQ:lle, 60 minuuttia tasomittaukselle — mitoittaa paristo sen perusteella ja kohdella jokaista anturia, joka ei kestä viittä vuotta kyseisellä välillä, huoltokohteena, jolla on kustannus."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Onko LoRaWAN-anturi sama kuin LoRa-anturi?",
+   "a": "Ei. LoRa on radion modulaatio; LoRaWAN on sen päällä toimiva verkkoprotokolla. Laite voi käyttää LoRaa puhumatta LoRaWANia, eikä se silloin liity standardiin verkkopalvelimeen."
+  },
+  {
+   "q": "Mitä eroa on luokilla A, B ja C?",
+   "a": "Luokka A kuuntelee vain lähettämisen jälkeen — vähiten virtaa, useimmat anturit. Luokka B lisää majakkien tahdistamat vastaanottoikkunat ennustettavia alaslinkkejä varten. Luokka C pitää vastaanottimen auki ja on tarkoitettu verkkovirralla toimiville laitteille, jotka tarvitsevat nopeita komentoja."
+  },
+  {
+   "q": "Kuinka usein LoRaWAN-anturin pitäisi lähettää?",
+   "a": "Sovita väli siihen, mitä seuraa menetetystä tapahtumasta. IAQ ja läsnäolo käyttävät yleisesti 5–15 minuuttia; taso, vuoto ja kylmäketju usein 30–60 minuuttia kynnysarvolaukaistujen hälytysten ollessa välissä."
+  },
+  {
+   "q": "Tarvitsenko yhdyskäytävän jokaista anturityyppiä kohden?",
+   "a": "Et. Yksi yhdyskäytävä palvelee kaikkia kantaman sisällä olevia LoRaWAN-antureita toimittajasta riippumatta, edellyttäen että verkkopalvelin osaa dekoodata niiden hyötykuormat. Toimittajakohtaiset yhdyskäytävät, jotka hyväksyvät vain omat anturinsa, vievät koko idean pohjan."
+  },
+  {
+   "q": "Voiko LoRaWAN-anturi kommunikoida BMS:n kanssa?",
+   "a": "Kyllä, välillisesti. Sovelluspalvelin tai alusta tarjoaa arvot BACnet-, Modbus-, MQTT- tai API-rajapinnan kautta, ja BMS lukee ne sieltä. Anturi itse ei koskaan puhu BACnetia."
+  },
+  {
+   "q": "Mitä minun pitäisi tarkistaa ennen kuin ostan niitä 200?",
+   "a": "Puhelinpohjainen käyttöönotto, julkaistu hyötykuorman dekooderi, vietävissä olevat avaimet, ilmoitettu pariston kesto todellisella lähetysvälilläsi ja se, vastaako kotelon luokitus huonetta, johon se asennetaan."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

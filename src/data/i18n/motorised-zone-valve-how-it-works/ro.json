@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "ro",
+ "title": "Vane de zonă motorizate: Cum funcționează și când să utilizați una",
+ "metaTitle": "Ghid vane de zonă motorizate: două poziții vs modulant | XINCA",
+ "description": "Cum funcționează vanele de zonă motorizate, cum sunt controlate într-un circuit de încălzire, defecțiuni frecvente și cum să alegeți între vane cu două poziții și modulante.",
+ "lede": "O vană de zonă care rămâne blocată pe deschis, bâzâie sau nu pornește pompa poate transforma un circuit simplu de încălzire într-un apel de service. Înțelegerea modului în care funcționează o vană de zonă motorizată, cum este comandată și dacă o unitate cu două poziții sau una modulantă se potrivește sarcinii previne majoritatea acestor probleme înainte de instalare.",
+ "sections": [
+  {
+   "h2": "Ce face o vană de zonă motorizată",
+   "p": [
+    "O vană de zonă motorizată controlează debitul de apă printr-o secțiune a unui circuit de încălzire sau răcire. Honeywell V4043, de exemplu, asigură control în două poziții, cu trecere directă, a apei și constă dintr-un motor de acționare și un corp de vană. Într-o vană cu două poziții, actuatorul acționează vana complet deschisă sau complet închisă ca răspuns la un contact comutat de la un termostat sau controller. Aceasta nu staționează în poziții intermediare. Unele modele, cum ar fi anumite unități din seria V8043 5000 nominalizate pentru apă de alimentare la o presiune de operare de până la 300 psi, includ un întrerupător auxiliar de capăt de cursă integrat. Acel întrerupător permite secvențierea echipamentelor auxiliare, de exemplu pornirea unei pompe sau a unui arzător numai după ce vana este deschisă."
+   ]
+  },
+  {
+   "h2": "Unde se află vana de zonă în circuit",
+   "p": [
+    "Vana este instalată în conductele care deservesc o zonă, astfel încât izolează sau admite debitul către acea sarcină, nu către întregul sistem. O vană cu două căi variază debitul prin sarcină; o vană cu trei căi deviază debitul între două trasee. Actuatorul este cablat la termostatul sau controllerul care solicită căldură, iar corpul vanei se află pe conducta de tur sau retur, conform cerințelor proiectului. Acolo unde este montat un întrerupător auxiliar de capăt de cursă, acesta este cablat în circuitul de comandă al pompei sau arzătorului, astfel încât echipamentul să funcționeze numai după ce vana a ajuns în poziția deschis. Această secvențiere protejează cazanul și pompa împotriva funcționării împotriva unei vane închise."
+   ]
+  },
+  {
+   "h2": "Cum este controlată vana",
+   "p": [
+    "Vanele cu două poziții sunt acționate de un contact comutat de la un termostat sau controller, nu de un semnal proporțional. Contactul se închide, motorul actuatorului deschide vana, iar întrerupătorul de capăt de cursă confirmă poziția, dacă este montat. Când contactul se deschide, actuatorul readuce vana în poziția închis. O vană modulantă este diferită: primește un semnal de 0-10 V sau similar și staționează în poziții intermediare pentru a controla debitul sau temperatura. Comportamentul actuatorului la pierderea alimentării contează de asemenea. Actuatoarele cu revenire pe arc aduc vana într-o poziție definită la pierderea alimentării; actuatoarele fără revenire pe arc rămân în poziția în care se află. V4043 are un dispozitiv de deschidere manuală, astfel încât vana poate fi operată în timpul unei pene de curent și revine în poziția automată când alimentarea este restabilită."
+   ]
+  },
+  {
+   "h2": "Ce merge prost pe șantier",
+   "p": [
+    "Majoritatea defecțiunilor provin din presupuneri privind cablarea sau din comportamentul actuatorului. Marcajele bornelor și culorile firelor diferă între modele, așa că schema de cablare de pe actuator este autoritatea, nu o regulă empirică. O vană care nu se deschide niciodată poate fi o problemă a contactului de comandă, nu un motor defect; o vană care nu pornește niciodată pompa poate avea un întrerupător de capăt de cursă cablat în circuitul greșit. O vană care rămâne pe loc după o pană de curent poate fi o unitate fără revenire pe arc care se comportă conform proiectării. Dispozitivul de deschidere manuală de pe V4043 permite operarea în timpul unei pene de curent, dar vana revine în poziția automată când alimentarea este restabilită, deci nu este o suprascriere permanentă. Verificați schema înainte de a condamna actuatorul."
+   ]
+  },
+  {
+   "h2": "Alegerea între două poziții și modulant",
+   "p": [
+    "Alegeți o vană cu două poziții când zona necesită control on/off: termostatul solicită, vana se deschide, pompa sau arzătorul se secvențiază prin întrerupătorul de capăt de cursă, iar zona funcționează la debitul de proiectare. Acest lucru se potrivește majorității zonărilor domestice și comerciale mici. Alegeți o vană modulantă când sarcina necesită debit intermediar sau control al temperaturii, deoarece primește un semnal de 0-10 V sau similar și staționează în poziții intermediare, nu complet deschisă sau închisă. Apoi decideți între două căi și trei căi: o vană cu două căi variază debitul prin sarcină, o vană cu trei căi deviază debitul între două trasee. În final, specificați acționare cu revenire pe arc sau fără revenire pe arc în funcție de ceea ce trebuie să facă sistemul la pierderea alimentării."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Care este diferența între o vană de zonă cu două poziții și una modulantă?",
+   "a": "O vană cu două poziții este fie complet deschisă, fie complet închisă și este acționată de un contact comutat de la un termostat sau controller. O vană modulantă primește un semnal de 0-10 V sau similar și staționează în poziții intermediare pentru a controla debitul sau temperatura. Două poziții se potrivește zonării on/off; modulantă se potrivește sarcinilor care necesită control proporțional."
+  },
+  {
+   "q": "Cum este controlată o vană de zonă motorizată?",
+   "a": "O vană cu două poziții este acționată de un contact comutat de la un termostat sau controller, nu de un semnal proporțional. Contactul se închide și actuatorul deschide vana; când se deschide, un întrerupător de capăt de cursă, dacă este montat, poate porni o pompă sau un arzător. Când contactul se deschide, vana revine în poziția închis."
+  },
+  {
+   "q": "Ce face un întrerupător auxiliar de capăt de cursă pe o vană de zonă?",
+   "a": "Un întrerupător auxiliar de capăt de cursă integrat permite secvențierea echipamentelor auxiliare, de exemplu pornirea unei pompe sau a unui arzător numai după ce vana este deschisă. Anumite modele din seria V8043 5000 au această caracteristică. Previne funcționarea pompei sau arzătorului împotriva unei vane închise."
+  },
+  {
+   "q": "Pot deschide manual o vană de zonă în timpul unei pene de curent?",
+   "a": "Honeywell V4043 are un dispozitiv de deschidere manuală, astfel încât vana poate fi operată în timpul unei pene de curent. Vana revine în poziția automată când alimentarea este restabilită, deci dispozitivul de deschidere manuală este pentru operare temporară, nu o suprascriere permanentă. Verificați schema actuatorului pentru procedura corectă."
+  },
+  {
+   "q": "Ar trebui să folosesc o vană de zonă cu două căi sau cu trei căi?",
+   "a": "O vană cu două căi variază debitul prin sarcină, deci se potrivește unei zone care este pur și simplu pornită sau oprită. O vană cu trei căi deviază debitul între două trasee, ceea ce se potrivește aranjamentelor de comutare sau deviere. Alegerea depinde de conducte și de ceea ce trebuie să facă zona, nu de actuator."
+  },
+  {
+   "q": "De ce cablarea vanei mele de zonă nu corespunde schemei?",
+   "a": "Marcajele bornelor și culorile firelor diferă între modele, așa că schema de cablare de pe actuator este autoritatea, nu o regulă empirică. Cablați întotdeauna conform schemei furnizate cu acel actuator. Dacă vana nu se deschide sau nu pornește pompa, verificați contactul de comandă și circuitul întrerupătorului de capăt de cursă înainte de a înlocui actuatorul."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

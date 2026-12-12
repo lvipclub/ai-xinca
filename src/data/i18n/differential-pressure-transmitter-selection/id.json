@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "id",
+ "title": "Cara Memilih Transmitter Tekanan Diferensial",
+ "metaTitle": "Cara Memilih Transmitter Tekanan Diferensial | XINCA",
+ "description": "Cara memilih dan memasang transmitter tekanan diferensial: pemilihan rentang, pemasangan, pengkabelan, dan drift untuk pembacaan andal jangka panjang.",
+ "lede": "Transmitter tekanan diferensial hanya berguna jika pembacaannya tetap dapat dipercaya setelah pemasangan. Rentang, pemasangan, pengkabelan, dan drift semuanya memengaruhi akurasi jangka panjang. Panduan ini menjelaskan cara memilih dan memasang transmitter Series MS Magnesense agar insinyur building services dan kontraktor mendapatkan pengukuran yang andal selama bertahun-tahun.",
+ "sections": [
+  {
+   "h2": "Apa yang Diukur oleh Transmitter Tekanan Diferensial",
+   "p": [
+    "Series MS Magnesense mengukur tekanan diferensial udara dan gas kompatibel yang tidak mudah terbakar. Perangkat ini juga dapat diatur untuk melaporkan kecepatan udara, sehingga berguna untuk verifikasi aliran sekaligus pemantauan tekanan. Pengukuran adalah selisih antara dua port tekanan, sehingga sisi high dan low harus terhubung dengan benar agar pembacaan bermakna. Koneksi proses menggunakan tubing dengan ID 3/16 inch. Enclosure-nya NEMA 4X (IP66), sehingga unit dapat dipasang di area yang mungkin terkena pencucian atau terpapar debu dan kelembapan. Memahami apa yang sebenarnya dibandingkan oleh perangkat adalah langkah pertama menuju pembacaan yang dapat dipercaya."
+   ]
+  },
+  {
+   "h2": "Memilih Rentang yang Tepat",
+   "p": [
+    "Pemilihan rentang menentukan resolusi dan akurasi. Series MS menawarkan rentang 0.25, 0.5, 2, 5, 10, 15, dan 25 in w.c., plus rentang 0.1 in w.c. dan 1 in w.c. Akurasi adalah +/-1% dari skala penuh pada rentang 0.25, 0.5, 2, 5, 10, 15, dan 25 in w.c., serta +/-2% pada rentang 0.1 in w.c. dan 1 in w.c. dan pada semua rentang bidirectional. Pilih rentang di mana tekanan operasi normal berada di bagian atas span, karena akurasi dinyatakan sebagai persentase dari skala penuh. Unit yang dipilih jauh di atas tekanan aktual akan memiliki error absolut yang lebih besar. Tekanan operasi maksimum adalah 1 psi, dengan rating burst 10 psi."
+   ]
+  },
+  {
+   "h2": "Pemasangan untuk Pembacaan yang Stabil",
+   "p": [
+    "Pasang transmitter pada permukaan vertikal dengan koneksi menghadap ke bawah. Orientasi ini mencegah kelembapan masuk ke port atau cable entry, dan menjaga diafragma tetap vertikal sehingga gravitasi tidak memengaruhinya. Saat pemasangan di duct, jauhkan probe dari fan, sudut, koil pemanas dan pendingin, serta peralatan lain yang mengganggu tekanan yang diukur. Gangguan tersebut menciptakan turbulensi dan diferensial palsu yang tidak dapat dikoreksi oleh kalibrasi apa pun. Enclosure-nya NEMA 4X (IP66), tetapi rating tersebut mengasumsikan unit dipasang dengan benar. Lokasi pemasangan yang buruk adalah salah satu alasan paling umum transmitter tampak mengalami drift atau membaca tidak benar."
+   ]
+  },
+  {
+   "h2": "Mengabel Transmitter dengan Benar",
+   "p": [
+    "Pengkabelan bergantung pada unit yang dipilih. Unit two-wire menggunakan 10-35 VDC dan mengeluarkan 4-20 mA; unit ini tidak boleh digunakan pada AC. Unit three-wire menggunakan 17-36 VDC atau 21.6-33 VAC terisolasi dan mengeluarkan 0-10 V atau 0-5 V. Pastikan suplai sesuai dengan unit sebelum memberi daya, dan jaga cable entry menghadap ke bawah sebagai bagian dari orientasi pemasangan. Jenis output juga memengaruhi cara sinyal diinterpretasikan oleh building management system. Output square-root dapat dipilih untuk pitot tube dan sensor aliran sejenis; inilah yang mengubah pembacaan tekanan menjadi pembacaan kecepatan. Atur mode output sebelum commissioning agar BAS menerima sinyal yang diharapkan."
+   ]
+  },
+  {
+   "h2": "Menjaga Akurasi Pembacaan Selama Bertahun-tahun",
+   "p": [
+    "Stabilitas adalah +/-1% dari skala penuh per tahun, sehingga perubahan seiring waktu adalah normal. Rekalibrasi tahunan disarankan. Membuka kedua port ke atmosfer dan melakukan re-zero adalah pemeriksaan lapangan rutin. Zero dan span diatur dengan tombol push digital, dan kalibrasi pabrik dipulihkan dengan menahan kedua tombol selama sekitar 4 hingga 5 detik. Waktu respons adalah time constant 0.5 hingga 15 detik yang dapat disesuaikan di lapangan, memberikan respons 95% sebesar 1.5 hingga 45 detik; time constant yang lebih panjang menghaluskan pembacaan yang bising tetapi memperlambat respons terhadap perubahan nyata. Unit ini tidak dapat diservis di lapangan, jadi jika pemeriksaan menunjukkan fault di luar zeroing, penggantian adalah jalur praktis."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Apa yang diukur oleh transmitter tekanan diferensial?",
+   "a": "Perangkat ini mengukur selisih antara dua port tekanan. Series MS Magnesense mengukur tekanan diferensial udara dan gas kompatibel yang tidak mudah terbakar, dan dapat diatur untuk melaporkan kecepatan udara. Kedua port harus terhubung dengan benar agar pembacaan bermakna. Koneksi proses menggunakan tubing dengan ID 3/16 inch, dan enclosure-nya NEMA 4X (IP66)."
+  },
+  {
+   "q": "Bagaimana cara memilih rentang untuk transmitter tekanan diferensial?",
+   "a": "Pilih rentang di mana tekanan operasi normal berada di bagian atas span, karena akurasi adalah persentase dari skala penuh. Series MS menawarkan rentang 0.25, 0.5, 2, 5, 10, 15, dan 25 in w.c., plus rentang 0.1 in w.c. dan 1 in w.c. Akurasi adalah +/-1% dari skala penuh pada sebagian besar rentang dan +/-2% pada rentang 0.1 in w.c., 1 in w.c., dan semua rentang bidirectional."
+  },
+  {
+   "q": "Bagaimana seharusnya transmitter tekanan diferensial dipasang?",
+   "a": "Pasang pada permukaan vertikal dengan koneksi menghadap ke bawah agar kelembapan tidak dapat masuk ke port atau cable entry, dan agar diafragma tetap vertikal sehingga gravitasi tidak memengaruhinya. Saat pemasangan di duct, jauhkan probe dari fan, sudut, koil pemanas dan pendingin, serta peralatan lain yang mengganggu tekanan yang diukur. Orientasi dan lokasi yang benar mencegah banyak fault pembacaan yang tampak."
+  },
+  {
+   "q": "Bisakah saya menggunakan transmitter two-wire pada daya AC?",
+   "a": "Tidak. Unit two-wire menggunakan 10-35 VDC dan mengeluarkan 4-20 mA; unit ini tidak boleh digunakan pada AC. Unit three-wire menggunakan 17-36 VDC atau 21.6-33 VAC terisolasi dan mengeluarkan 0-10 V atau 0-5 V. Periksa suplai terhadap unit sebelum memberi daya, dan pastikan jenis output yang diharapkan oleh building management system agar sinyal diinterpretasikan dengan benar."
+  },
+  {
+   "q": "Seberapa sering transmitter tekanan diferensial harus direkalibrasi?",
+   "a": "Rekalibrasi tahunan disarankan. Stabilitas adalah +/-1% dari skala penuh per tahun, sehingga perubahan seiring waktu adalah normal. Membuka kedua port ke atmosfer dan melakukan re-zero adalah pemeriksaan lapangan rutin. Zero dan span diatur dengan tombol push digital, dan kalibrasi pabrik dipulihkan dengan menahan kedua tombol selama sekitar 4 hingga 5 detik. Unit ini tidak dapat diservis di lapangan."
+  },
+  {
+   "q": "Bagaimana cara mendapatkan pembacaan kecepatan dari transmitter tekanan diferensial?",
+   "a": "Pilih output square-root. Output square-root dapat dipilih untuk pitot tube dan sensor aliran sejenis; inilah yang mengubah pembacaan tekanan menjadi pembacaan kecepatan. Series MS dapat diatur untuk melaporkan kecepatan udara. Atur mode output sebelum commissioning agar building management system menerima sinyal yang diharapkan dan menampilkan kecepatan, bukan tekanan."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

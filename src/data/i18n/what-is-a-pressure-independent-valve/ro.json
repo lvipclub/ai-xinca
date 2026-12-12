@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "ro",
+ "title": "Ce este o supapă independentă de presiune? EPIV explicat",
+ "metaTitle": "Ce este o supapă independentă de presiune? EPIV | XINCA",
+ "description": "Supapele de reglare independente de presiune combină măsurarea, reglarea, echilibrarea și închiderea într-o singură unitate. Ce trebuie să specifice și să instaleze corect inginerii de instalații",
+ "lede": "Supapele de echilibrare adaugă o etapă de punere în funcțiune, un punct de defectare și o pierdere de presiune permanentă la fiecare terminal. Supapele de reglare independente de presiune promit să elimine această muncă. Dar ce înseamnă de fapt independența de presiune din punct de vedere hidraulic și ce trebuie să stabilească corect un proiectant înainte ca supapa să fie montată pe conducta de retur?",
+ "sections": [
+  {
+   "h2": "Ce este o supapă independentă de presiune?",
+   "p": [
+    "Un EPIV este o supapă de reglare caracterizată, electronică, independentă de presiune. Nu este o singură componentă, ci trei care funcționează împreună: o supapă de reglare caracterizată, o conductă de măsurare cu senzor ultrasonic de debit și un servomotor. Deoarece senzorul de debit măsoară debitul real, supapa menține debitul setat indiferent de fluctuațiile de presiune din restul circuitului. EPIV de la Belimo combină patru funcții într-o singură unitate: măsurare, reglare, echilibrare hidronică și închidere. Închiderea este etanșă la bule de aer până la clasa de scurgere A conform EN 12266-1, iar broșura indică 0% scurgere. Dimensiunile variază de la 1/2 la 2 inch NPT, cu domenii GPM de la 1,65 la 100, iar corpurile cu flanșe de la 2,5 la 6 inch acoperă de la 33 la 793 GPM."
+   ]
+  },
+  {
+   "h2": "De ce contează independența de presiune",
+   "p": [
+    "Într-un circuit convențional, o supapă de echilibrare este reglată la punerea în funcțiune pentru a asigura debitul de proiectare în condițiile de proiectare. Când presiunea se modifică — pe măsură ce alte terminale modulează — acest echilibru se deplasează, iar debitul la baterie derivă odată cu el. O supapă independentă de presiune elimină această problemă la sursă. Deoarece supapa este independentă de presiune, nu există o supapă de echilibrare separată și nici punere în funcțiune a unei supape de echilibrare. Astfel se elimină o componentă, o reglare care poate fi perturbată și o pierdere de presiune permanentă din circuit. De asemenea, înseamnă că debitul specificat este menținut pe măsură ce sistemul evoluează, nu doar în momentul în care echilibratorul a dat acceptul."
+   ]
+  },
+  {
+   "h2": "Cum menține EPIV debitul",
+   "p": [
+    "Senzorul ultrasonic de debit al conductei de măsurare citește debitul real, iar servomotorul ajustează supapa de reglare caracterizată pentru a menține punctul de reglare. Debitul maxim poate fi setat pe teren până la 25% din valoarea nominală, astfel încât o singură dimensiune de corp acoperă o gamă de sarcini și stocul este simplificat. Caracteristica de debit este procentuală egală, comutabilă la liniară acolo unde schimbătorul de căldură are un comportament de transfer liniar. Compensarea brevetată de temperatură și glicol menține măsurarea corectă cu amestecuri de glicol. Opțiunile de comunicare sunt BACnet MS/TP, Modbus RTU și Belimo MP-Bus; magistrala poate fi folosită și pentru monitorizare în timp ce supapa este comandată printr-un semnal analogic. Configurarea și diagnosticele prin NFC și aplicația Belimo Assistant 2 acoperă identificarea, modificarea parametrilor și datele operaționale."
+   ]
+  },
+  {
+   "h2": "Ce trebuie făcut corect pe șantier",
+   "p": [
+    "Independența de presiune nu elimină disciplina de instalare. Montați pe partea de retur unde este posibil — Belimo recomandă acest lucru pentru a reduce sarcina termică asupra elementelor de etanșare — și respectați fără excepție direcția de curgere marcată. Calitatea apei trebuie să respecte VDI 2035, se recomandă filtre centrale, iar supapa este destinată exclusiv sistemelor de apă închise. Dacă aceste cerințe nu sunt respectate, senzorul de debit sau elementele de etanșare pot să nu funcționeze conform specificațiilor. Garanția de 5 ani este o liniște, nu un substitut pentru instalarea corectă. Antreprenorii ar trebui să confirme și cablarea magistralei și configurația semnalului analogic în etapa de proiectare, astfel încât responsabilitățile de monitorizare și control să fie clare înainte ca supapa să ajungă pe șantier."
+   ]
+  },
+  {
+   "h2": "Când să nu utilizați o supapă independentă de presiune",
+   "p": [
+    "Un EPIV nu este universal. Este destinat sistemelor de apă închise, astfel încât circuitele deschise sau cu trecere unică sunt în afara domeniului său de aplicare. Calitatea apei trebuie să respecte VDI 2035; acolo unde apa sistemului nu poate fi menținută la acest standard, senzorul de debit și elementele de etanșare sunt în pericol. Dacă un proiect nu are nevoie de măsurarea debitului, de comunicare prin magistrală sau de debit maxim setat pe teren, o supapă de reglare mai simplă cu o supapă de echilibrare separată poate fi alegerea mai economică. Iar acolo unde proiectul se bazează pe o supapă care nu este montată pe retur sau unde direcția de curgere nu poate fi garantată, condițiile de instalare trebuie rezolvate înainte de a specifica EPIV."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Ce înseamnă independent de presiune la o supapă de reglare?",
+   "a": "Înseamnă că supapa își menține debitul setat chiar și atunci când presiunea diferențială din circuit se modifică. Debitul unei supape de reglare convenționale variază cu presiunea, astfel încât o supapă de echilibrare este reglată la punerea în funcțiune pentru a compensa. Un EPIV măsoară debitul real cu un senzor ultrasonic și ajustează supapa pentru a menține punctul de reglare, astfel încât debitul rămâne la valoarea de proiectare pe măsură ce alte terminale modulează."
+  },
+  {
+   "q": "O supapă independentă de presiune înlocuiește o supapă de echilibrare?",
+   "a": "Da. Deoarece EPIV este independent de presiune, nu există o supapă de echilibrare separată și nici punere în funcțiune a unei supape de echilibrare. Funcția de echilibrare este integrată în unitate alături de măsurare, reglare și închidere. Astfel se elimină o componentă din circuit, o reglare care poate fi perturbată și o pierdere de presiune permanentă, în timp ce debitul specificat este menținut pe măsură ce presiunea sistemului se modifică."
+  },
+  {
+   "q": "Un EPIV trebuie montat pe tur sau pe retur?",
+   "a": "Belimo recomandă partea de retur pentru a reduce sarcina termică asupra elementelor de etanșare. Direcția de curgere marcată trebuie respectată indiferent de partea utilizată. Montarea pe retur este o recomandare, nu o regulă absolută, dar acolo unde proiectul se abate de la ea, implicațiile termice asupra elementelor de etanșare trebuie luate în considerare înainte de instalare."
+  },
+  {
+   "q": "Ce calitate a apei necesită o supapă independentă de presiune?",
+   "a": "Calitatea apei trebuie să respecte VDI 2035, se recomandă filtre centrale, iar supapa este destinată exclusiv sistemelor de apă închise. Aceste cerințe protejează senzorul ultrasonic de debit al conductei de măsurare și elementele de etanșare. Tratarea corectă a apei și filtrele fac parte din specificație, nu sunt un plus opțional, iar garanția de 5 ani nu le înlocuiește."
+  },
+  {
+   "q": "Pot reduce debitul maxim al unui EPIV pe teren?",
+   "a": "Da. Debitul maxim poate fi setat pe teren până la 25% din valoarea nominală, astfel încât o singură dimensiune de corp acoperă o gamă de sarcini. Acest lucru simplifică stocul și permite unui singur corp de supapă să deservească sarcini diferite la terminale. Setarea se face ca parte a configurării, iar caracteristica de debit este procentuală egală, comutabilă la liniară acolo unde schimbătorul de căldură are un comportament de transfer liniar."
+  },
+  {
+   "q": "Ce opțiuni de comunicare suportă Belimo EPIV?",
+   "a": "Sunt suportate BACnet MS/TP, Modbus RTU și Belimo MP-Bus. Magistrala poate fi folosită și pentru monitorizare în timp ce supapa este comandată printr-un semnal analogic, astfel încât un proiect poate combina controlul analogic cu supravegherea prin magistrală. Configurarea și diagnosticele prin NFC și aplicația Belimo Assistant 2 acoperă identificarea, modificarea parametrilor și datele operaționale."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

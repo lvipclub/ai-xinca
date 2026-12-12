@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "pt-BR",
+ "title": "Como Escolher um Transmissor de Pressão Diferencial",
+ "metaTitle": "Como Escolher um Transmissor de Pressão Diferencial | XINCA",
+ "description": "Como escolher e instalar um transmissor de pressão diferencial: seleção de faixa, montagem, fiação e deriva para leituras confiáveis a longo prazo.",
+ "lede": "Um transmissor de pressão diferencial só é útil se sua leitura permanecer confiável após a instalação. Faixa, montagem, fiação e deriva afetam a precisão a longo prazo. Este guia explica como selecionar e instalar um transmissor Series MS Magnesense para que engenheiros de serviços prediais e contratantes obtenham medições confiáveis por anos.",
+ "sections": [
+  {
+   "h2": "O que um Transmissor de Pressão Diferencial Mede",
+   "p": [
+    "O Series MS Magnesense mede pressão diferencial de ar e gases compatíveis não combustíveis. Ele também pode ser configurado para reportar velocidade do ar, o que o torna útil para verificação de vazão, bem como para monitoramento de pressão. A medição é a diferença entre duas portas de pressão, portanto, tanto o lado de alta quanto o de baixa devem ser conectados corretamente para que a leitura tenha significado. A conexão de processo é tubulação com DI de 3/16 polegada. O invólucro é NEMA 4X (IP66), então a unidade pode ser instalada em áreas que podem ser lavadas ou expostas a poeira e umidade. Entender o que o dispositivo realmente compara é o primeiro passo para uma leitura confiável."
+   ]
+  },
+  {
+   "h2": "Selecionando a Faixa Correta",
+   "p": [
+    "A seleção de faixa determina tanto a resolução quanto a precisão. O Series MS oferece faixas de 0,25, 0,5, 2, 5, 10, 15 e 25 in w.c., além das faixas de 0,1 in w.c. e 1 in w.c. A precisão é de +/-1% do fundo de escala nas faixas de 0,25, 0,5, 2, 5, 10, 15 e 25 in w.c., e +/-2% nas faixas de 0,1 in w.c. e 1 in w.c. e em todas as faixas bidirecionais. Escolha uma faixa em que a pressão operacional normal fique na parte superior do span, porque a precisão é declarada como porcentagem do fundo de escala. Uma unidade dimensionada muito acima da pressão real terá um erro absoluto maior. A pressão operacional máxima é de 1 psi, com classificação de ruptura de 10 psi."
+   ]
+  },
+  {
+   "h2": "Montagem para uma Leitura Estável",
+   "p": [
+    "Monte o transmissor em uma superfície vertical com as conexões apontando para baixo. Essa orientação impede que a umidade entre nas portas ou na entrada de cabo, e mantém o diafragma na vertical para que a gravidade não o afete. Ao montar em duto, mantenha a sonda longe de ventiladores, cantos, serpentinas de aquecimento e resfriamento e outros equipamentos que perturbam a pressão sendo medida. Essas perturbações criam turbulência e diferenciais falsos que nenhuma calibração pode corrigir. O invólucro é NEMA 4X (IP66), mas essa classificação pressupõe que a unidade esteja instalada corretamente. Um local de montagem inadequado é uma das razões mais comuns para um transmissor parecer derivar ou ler incorretamente."
+   ]
+  },
+  {
+   "h2": "Fiando o Transmissor Corretamente",
+   "p": [
+    "A fiação depende da unidade selecionada. Unidades de dois fios aceitam 10-35 VDC e fornecem saída de 4-20 mA; elas não devem ser usadas em CA. Unidades de três fios aceitam 17-36 VDC ou 21,6-33 VAC isolados e fornecem saída de 0-10 V ou 0-5 V. Confirme se a alimentação corresponde à unidade antes de aplicar energia, e mantenha a entrada de cabo apontando para baixo como parte da orientação de montagem. O tipo de saída também afeta como o sinal é interpretado pelo sistema de gerenciamento predial. Uma saída de raiz quadrada pode ser selecionada para tubos de Pitot e sensores de vazão similares; é isso que transforma uma leitura de pressão em uma leitura de velocidade. Defina o modo de saída antes da comissionamento para que o BAS receba o sinal esperado."
+   ]
+  },
+  {
+   "h2": "Mantendo a Leitura Precisa ao Longo dos Anos",
+   "p": [
+    "A estabilidade é de +/-1% do fundo de escala por ano, então alguma variação ao longo do tempo é normal. Sugere-se recalibração anual. Ventilar ambas as portas para a atmosfera e rezerar é a verificação de campo de rotina. Zero e span são ajustados com botões de pressão digitais, e a calibração de fábrica é restaurada mantendo ambos os botões pressionados por cerca de 4 a 5 segundos. O tempo de resposta é uma constante de tempo ajustável em campo de 0,5 a 15 segundos, proporcionando uma resposta de 95% de 1,5 a 45 segundos; uma constante de tempo mais longa suaviza leituras ruidosas, mas retarda a resposta a mudanças reais. A unidade não é reparável em campo, então se uma verificação mostrar uma falha além do zeramento, a substituição é o caminho prático."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "O que um transmissor de pressão diferencial mede?",
+   "a": "Ele mede a diferença entre duas portas de pressão. O Series MS Magnesense mede pressão diferencial de ar e gases compatíveis não combustíveis, e pode ser configurado para reportar velocidade do ar. Ambas as portas devem ser conectadas corretamente para que a leitura seja significativa. A conexão de processo é tubulação com DI de 3/16 polegada, e o invólucro é NEMA 4X (IP66)."
+  },
+  {
+   "q": "Como escolho a faixa para um transmissor de pressão diferencial?",
+   "a": "Escolha uma faixa em que a pressão operacional normal fique na parte superior do span, porque a precisão é uma porcentagem do fundo de escala. O Series MS oferece faixas de 0,25, 0,5, 2, 5, 10, 15 e 25 in w.c., além das faixas de 0,1 in w.c. e 1 in w.c. A precisão é de +/-1% do fundo de escala na maioria das faixas e +/-2% nas faixas de 0,1 in w.c., 1 in w.c. e em todas as faixas bidirecionais."
+  },
+  {
+   "q": "Como um transmissor de pressão diferencial deve ser montado?",
+   "a": "Monte-o em uma superfície vertical com as conexões apontando para baixo para que a umidade não possa entrar nas portas ou na entrada de cabo, e para que o diafragma permaneça vertical e a gravidade não o afete. Ao montar em duto, mantenha a sonda longe de ventiladores, cantos, serpentinas de aquecimento e resfriamento e outros equipamentos que perturbam a pressão sendo medida. Orientação e localização corretas previnem muitas falhas aparentes de leitura."
+  },
+  {
+   "q": "Posso usar um transmissor de dois fios em alimentação CA?",
+   "a": "Não. Unidades de dois fios aceitam 10-35 VDC e fornecem saída de 4-20 mA; elas não devem ser usadas em CA. Unidades de três fios aceitam 17-36 VDC ou 21,6-33 VAC isolados e fornecem saída de 0-10 V ou 0-5 V. Verifique a alimentação em relação à unidade antes de aplicar energia, e confirme o tipo de saída esperado pelo sistema de gerenciamento predial para que o sinal seja interpretado corretamente."
+  },
+  {
+   "q": "Com que frequência um transmissor de pressão diferencial deve ser recalibrado?",
+   "a": "Sugere-se recalibração anual. A estabilidade é de +/-1% do fundo de escala por ano, então alguma variação ao longo do tempo é normal. Ventilar ambas as portas para a atmosfera e rezerar é a verificação de campo de rotina. Zero e span são ajustados com botões de pressão digitais, e a calibração de fábrica é restaurada mantendo ambos os botões pressionados por cerca de 4 a 5 segundos. A unidade não é reparável em campo."
+  },
+  {
+   "q": "Como obtenho uma leitura de velocidade de um transmissor de pressão diferencial?",
+   "a": "Selecione a saída de raiz quadrada. Uma saída de raiz quadrada pode ser selecionada para tubos de Pitot e sensores de vazão similares; é isso que transforma uma leitura de pressão em uma leitura de velocidade. O Series MS pode ser configurado para reportar velocidade do ar. Defina o modo de saída antes do comissionamento para que o sistema de gerenciamento predial receba o sinal esperado e exiba velocidade em vez de pressão."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "it",
+ "title": "Che cos'è una valvola a pressione indipendente? EPIV spiegata",
+ "metaTitle": "Che cos'è una valvola a pressione indipendente? EPIV | XINCA",
+ "description": "Le valvole di controllo a pressione indipendente combinano misura, controllo, bilanciamento e intercettazione in un'unica unità. Cosa devono specificare e installare correttamente i progettisti",
+ "lede": "Le valvole di bilanciamento aggiungono una fase di messa in servizio, un punto di guasto e una perdita di carico permanente a ogni terminale. Le valvole di controllo a pressione indipendente promettono di eliminare questo lavoro. Ma cosa significa realmente l'indipendenza dalla pressione dal punto di vista idronico, e cosa deve ancora fare correttamente uno specificatore prima che la valvola venga installata sul tubo di ritorno?",
+ "sections": [
+  {
+   "h2": "Che cos'è una valvola a pressione indipendente?",
+   "p": [
+    "Un EPIV è una valvola di controllo caratterizzata elettronica a pressione indipendente. Non è un singolo componente ma tre elementi che lavorano insieme: una valvola di controllo caratterizzata, un tubo di misura con sensore di portata a ultrasuoni e un attuatore. Poiché il sensore di portata misura la portata effettiva, la valvola mantiene la portata impostata indipendentemente dalle fluttuazioni di pressione altrove nel circuito. L'EPIV di Belimo combina quattro funzioni in un'unica unità: misura, controllo, bilanciamento idronico e intercettazione. L'intercettazione è a tenuta di bolle d'aria secondo la classe di tenuta A per EN 12266-1, e la brochure dichiara una perdita dello 0%. Le dimensioni vanno da 1/2 a 2 pollici NPT con range di portata da 1,65 a 100 GPM, con corpi flangiati da 2,5 a 6 pollici da 33 a 793 GPM."
+   ]
+  },
+  {
+   "h2": "Perché l'indipendenza dalla pressione è importante",
+   "p": [
+    "In un circuito convenzionale, una valvola di bilanciamento viene impostata in fase di messa in servizio per garantire la portata di progetto alle condizioni di progetto. Quando la pressione cambia — poiché altri terminali modulano — tale bilanciamento si sposta e la portata alla batteria si discosta di conseguenza. Una valvola a pressione indipendente elimina questo problema alla fonte. Poiché la valvola è a pressione indipendente, non serve una valvola di bilanciamento separata né la sua messa in servizio. Questo elimina un componente, un'impostazione che può essere alterata e una perdita di carico permanente dal circuito. Significa inoltre che la portata specificata viene mantenuta mentre il sistema si evolve, e non solo nel momento in cui il bilanciatore ha firmato il collaudo."
+   ]
+  },
+  {
+   "h2": "Come l'EPIV mantiene la portata",
+   "p": [
+    "Il sensore di portata a ultrasuoni del tubo di misura legge la portata effettiva e l'attuatore regola la valvola di controllo caratterizzata per mantenere il setpoint. La portata massima può essere impostata in campo fino al 25% del valore nominale, così una sola dimensione del corpo copre una gamma di prestazioni e lo stock è semplificato. La caratteristica di portata è a percentuale uguale, commutabile in lineare dove lo scambiatore di calore ha un comportamento di trasferimento lineare. La compensazione brevettata di temperatura e glicole mantiene corretta la misura con miscele di glicole. Le opzioni di comunicazione sono BACnet MS/TP, Modbus RTU e Belimo MP-Bus; il bus può essere utilizzato anche per il monitoraggio mentre la valvola è pilotata da un segnale analogico. Configurazione e diagnostica tramite NFC e l'app Belimo Assistant 2 coprono identificazione, modifica dei parametri e dati operativi."
+   ]
+  },
+  {
+   "h2": "Cosa fare correttamente in cantiere",
+   "p": [
+    "L'indipendenza dalla pressione non elimina la disciplina di installazione. Montare preferibilmente sul lato di ritorno — Belimo lo raccomanda per ridurre il carico termico sugli elementi di tenuta — e rispettare senza eccezioni la direzione di flusso indicata. La qualità dell'acqua deve essere conforme a VDI 2035, si raccomandano filtri centralizzati e la valvola è destinata esclusivamente a sistemi idraulici chiusi. In caso contrario, il sensore di portata o gli elementi di tenuta potrebbero non funzionare come specificato. La garanzia di 5 anni è una sicurezza, non un sostituto di un'installazione corretta. Gli installatori dovrebbero inoltre confermare il cablaggio del bus e la configurazione del segnale analogico in fase di progettazione, affinché le responsabilità di monitoraggio e controllo siano chiare prima che la valvola arrivi in cantiere."
+   ]
+  },
+  {
+   "h2": "Quando non utilizzare una valvola a pressione indipendente",
+   "p": [
+    "Un EPIV non è universale. È destinato a sistemi idraulici chiusi, quindi circuiti aperti o a passaggio singolo sono al di fuori del suo ambito. La qualità dell'acqua deve essere conforme a VDI 2035; dove l'acqua di sistema non può essere mantenuta a tale standard, il sensore di portata e gli elementi di tenuta sono a rischio. Se un progetto non necessita di misurazione di portata, comunicazione bus o portata massima impostabile in campo, una valvola di controllo più semplice con una valvola di bilanciamento separata può essere la scelta più economica. E dove il progetto si basa su una valvola non montata sul ritorno, o dove la direzione di flusso non può essere garantita, le condizioni di installazione dovrebbero essere risolte prima di specificare l'EPIV."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Cosa significa a pressione indipendente su una valvola di controllo?",
+   "a": "Significa che la valvola mantiene la portata impostata anche quando la pressione differenziale nel circuito cambia. La portata di una valvola di controllo convenzionale varia con la pressione, quindi in fase di messa in servizio si imposta una valvola di bilanciamento per compensare. Un EPIV misura la portata effettiva con un sensore a ultrasuoni e regola la valvola per mantenere il setpoint, così la portata rimane al valore di progetto mentre gli altri terminali modulano."
+  },
+  {
+   "q": "Una valvola a pressione indipendente sostituisce una valvola di bilanciamento?",
+   "a": "Sì. Poiché l'EPIV è a pressione indipendente, non serve una valvola di bilanciamento separata né la sua messa in servizio. La funzione di bilanciamento è integrata nell'unità insieme a misura, controllo e intercettazione. Questo elimina un componente dal circuito, un'impostazione che può essere alterata e una perdita di carico permanente, mentre la portata specificata viene mantenuta al variare della pressione di sistema."
+  },
+  {
+   "q": "Un EPIV va montato sulla mandata o sul ritorno?",
+   "a": "Belimo raccomanda il lato di ritorno per ridurre il carico termico sugli elementi di tenuta. La direzione di flusso indicata deve essere rispettata indipendentemente dal lato utilizzato. Il montaggio sul ritorno è una raccomandazione più che una regola assoluta, ma dove il progetto se ne discosta, le implicazioni termiche per gli elementi di tenuta dovrebbero essere considerate prima dell'installazione."
+  },
+  {
+   "q": "Quale qualità dell'acqua richiede una valvola a pressione indipendente?",
+   "a": "La qualità dell'acqua deve essere conforme a VDI 2035, si raccomandano filtri centralizzati e la valvola è destinata esclusivamente a sistemi idraulici chiusi. Questi requisiti proteggono il sensore di portata a ultrasuoni del tubo di misura e gli elementi di tenuta. Un corretto trattamento dell'acqua e i filtri fanno parte della specifica, non sono un extra opzionale, e la garanzia di 5 anni non li sostituisce."
+  },
+  {
+   "q": "Posso ridurre la portata massima di un EPIV in campo?",
+   "a": "Sì. La portata massima può essere impostata in campo fino al 25% del valore nominale, così una sola dimensione del corpo copre una gamma di prestazioni. Questo semplifica lo stock e consente a un singolo corpo valvola di servire diverse prestazioni terminali. L'impostazione fa parte della configurazione e la caratteristica di portata è a percentuale uguale, commutabile in lineare dove lo scambiatore di calore ha un comportamento di trasferimento lineare."
+  },
+  {
+   "q": "Quali opzioni di comunicazione supporta il Belimo EPIV?",
+   "a": "Sono supportati BACnet MS/TP, Modbus RTU e Belimo MP-Bus. Il bus può essere utilizzato anche per il monitoraggio mentre la valvola è pilotata da un segnale analogico, così un progetto può combinare controllo analogico e supervisione basata su bus. Configurazione e diagnostica tramite NFC e l'app Belimo Assistant 2 coprono identificazione, modifica dei parametri e dati operativi."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

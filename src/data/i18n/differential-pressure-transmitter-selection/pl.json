@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "pl",
+ "title": "Jak wybrać przetwornik różnicy ciśnień",
+ "metaTitle": "Jak wybrać przetwornik różnicy ciśnień | XINCA",
+ "description": "Jak wybrać i zainstalować przetwornik różnicy ciśnień: dobór zakresu, montaż, okablowanie i dryf dla niezawodnych odczytów długoterminowych.",
+ "lede": "Przetwornik różnicy ciśnień jest użyteczny tylko wtedy, gdy jego odczyt pozostaje wiarygodny po instalacji. Zakres, montaż, okablowanie i dryf wpływają na dokładność długoterminową. Ten przewodnik wyjaśnia, jak wybrać i zainstalować przetwornik Series MS Magnesense, aby inżynierowie instalacji budynkowych i wykonawcy uzyskiwali niezawodne pomiary przez lata.",
+ "sections": [
+  {
+   "h2": "Co mierzy przetwornik różnicy ciśnień",
+   "p": [
+    "Series MS Magnesense mierzy różnicę ciśnień powietrza i niepalnych gazów kompatybilnych. Można go również ustawić tak, aby raportował prędkość powietrza, co czyni go użytecznym zarówno do weryfikacji przepływu, jak i do monitorowania ciśnienia. Pomiar to różnica między dwoma portami ciśnieniowymi, więc zarówno strona wysokiego, jak i niskiego ciśnienia muszą być prawidłowo podłączone, aby odczyt miał jakiekolwiek znaczenie. Przyłącze procesowe to wąż o średnicy wewnętrznej 3/16 cala. Obudowa ma stopień ochrony NEMA 4X (IP66), więc urządzenie można instalować w obszarach, które mogą być myte lub narażone na pył i wilgoć. Zrozumienie, co urządzenie faktycznie porównuje, to pierwszy krok do wiarygodnego odczytu."
+   ]
+  },
+  {
+   "h2": "Dobór właściwego zakresu",
+   "p": [
+    "Wybór zakresu określa zarówno rozdzielczość, jak i dokładność. Series MS oferuje zakresy 0.25, 0.5, 2, 5, 10, 15 i 25 in w.c., a także zakresy 0.1 in w.c. i 1 in w.c. Dokładność wynosi +/-1% pełnego zakresu dla zakresów 0.25, 0.5, 2, 5, 10, 15 i 25 in w.c. oraz +/-2% dla zakresów 0.1 in w.c. i 1 in w.c. oraz wszystkich zakresów dwukierunkowych. Należy wybrać zakres, w którym normalne ciśnienie robocze mieści się w górnej części zakresu pomiarowego, ponieważ dokładność jest podawana jako procent pełnego zakresu. Urządzenie o zakresie znacznie większym niż rzeczywiste ciśnienie będzie miało większy błąd bezwzględny. Maksymalne ciśnienie robocze wynosi 1 psi, a odporność na chwilowe przeciążenie 10 psi."
+   ]
+  },
+  {
+   "h2": "Montaż zapewniający stabilny odczyt",
+   "p": [
+    "Przetwornik należy montować na pionowej powierzchni, z przyłączami skierowanymi w dół. Taka orientacja zapobiega przedostawaniu się wilgoci do portów lub przepustu kablowego oraz utrzymuje membranę w pozycji pionowej, dzięki czemu grawitacja na nią nie wpływa. Przy montażu w kanale należy trzymać sondę z dala od wentylatorów, narożników, wężownic grzewczych i chłodzących oraz innego sprzętu zakłócającego mierzone ciśnienie. Te zakłócenia powodują turbulencje i fałszywe różnice ciśnień, których nie skoryguje żadna kalibracja. Obudowa ma stopień ochrony NEMA 4X (IP66), ale ten stopień zakłada prawidłowy montaż urządzenia. Złe miejsce montażu jest jedną z najczęstszych przyczyn pozornego dryfu lub nieprawidłowego odczytu przetwornika."
+   ]
+  },
+  {
+   "h2": "Prawidłowe okablowanie przetwornika",
+   "p": [
+    "Okablowanie zależy od wybranego urządzenia. Urządzenia dwuprzewodowe zasilane są napięciem 10-35 VDC i dają wyjście 4-20 mA; nie wolno ich stosować przy zasilaniu AC. Urządzenia trójprzewodowe zasilane są napięciem 17-36 VDC lub izolowanym 21.6-33 VAC i dają wyjście 0-10 V lub 0-5 V. Przed podaniem zasilania należy potwierdzić, że napięcie zasilania odpowiada urządzeniu, a przepust kablowy powinien być skierowany w dół w ramach orientacji montażowej. Typ wyjścia wpływa również na sposób interpretacji sygnału przez system zarządzania budynkiem. Dla rurek Pitota i podobnych czujników przepływu można wybrać wyjście z pierwiastkiem kwadratowym; to właśnie zamienia odczyt ciśnienia na odczyt prędkości. Tryb wyjścia należy ustawić przed uruchomieniem, aby BAS otrzymywał oczekiwany sygnał."
+   ]
+  },
+  {
+   "h2": "Utrzymanie dokładności odczytu przez lata",
+   "p": [
+    "Stabilność wynosi +/-1% pełnego zakresu na rok, więc pewne zmiany w czasie są normalne. Zaleca się coroczną rekaliibrację. Odpowietrzenie obu portów do atmosfery i ponowne wyzerowanie to rutynowa kontrola w terenie. Zero i zakres ustawia się cyfrowymi przyciskami, a kalibrację fabryczną przywraca się przez przytrzymanie obu przycisków przez około 4 do 5 sekund. Czas odpowiedzi to regulowana w terenie stała czasowa od 0.5 do 15 sekund, co daje odpowiedź 95% w czasie od 1.5 do 45 sekund; dłuższa stała czasowa wygładza zaszumione odczyty, ale spowalnia reakcję na rzeczywiste zmiany. Urządzenie nie jest przeznaczone do serwisowania w terenie, więc jeśli kontrola wykaże usterkę wykraczającą poza zerowanie, praktycznym rozwiązaniem jest wymiana."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Co mierzy przetwornik różnicy ciśnień?",
+   "a": "Mierzy różnicę między dwoma portami ciśnieniowymi. Series MS Magnesense mierzy różnicę ciśnień powietrza i niepalnych gazów kompatybilnych, a można go ustawić tak, aby raportował prędkość powietrza. Oba porty muszą być prawidłowo podłączone, aby odczyt miał sens. Przyłącze procesowe to wąż o średnicy wewnętrznej 3/16 cala, a obudowa ma stopień ochrony NEMA 4X (IP66)."
+  },
+  {
+   "q": "Jak wybrać zakres przetwornika różnicy ciśnień?",
+   "a": "Należy wybrać zakres, w którym normalne ciśnienie robocze mieści się w górnej części zakresu pomiarowego, ponieważ dokładność jest procentem pełnego zakresu. Series MS oferuje zakresy 0.25, 0.5, 2, 5, 10, 15 i 25 in w.c., a także zakresy 0.1 in w.c. i 1 in w.c. Dokładność wynosi +/-1% pełnego zakresu dla większości zakresów oraz +/-2% dla zakresów 0.1 in w.c., 1 in w.c. i wszystkich zakresów dwukierunkowych."
+  },
+  {
+   "q": "Jak należy montować przetwornik różnicy ciśnień?",
+   "a": "Należy montować go na pionowej powierzchni z przyłączami skierowanymi w dół, aby wilgoć nie mogła przedostać się do portów ani przepustu kablowego, a membrana pozostawała pionowa i grawitacja na nią nie wpływała. Przy montażu w kanale należy trzymać sondę z dala od wentylatorów, narożników, wężownic grzewczych i chłodzących oraz innego sprzętu zakłócającego mierzone ciśnienie. Prawidłowa orientacja i lokalizacja zapobiegają wielu pozornym błędom odczytu."
+  },
+  {
+   "q": "Czy mogę stosować przetwornik dwuprzewodowy z zasilaniem AC?",
+   "a": "Nie. Urządzenia dwuprzewodowe zasilane są napięciem 10-35 VDC i dają wyjście 4-20 mA; nie wolno ich stosować przy zasilaniu AC. Urządzenia trójprzewodowe zasilane są napięciem 17-36 VDC lub izolowanym 21.6-33 VAC i dają wyjście 0-10 V lub 0-5 V. Przed podaniem zasilania należy sprawdzić napięcie zasilania względem urządzenia i potwierdzić typ wyjścia oczekiwany przez system zarządzania budynkiem, aby sygnał był interpretowany prawidłowo."
+  },
+  {
+   "q": "Jak często należy rekaliibrować przetwornik różnicy ciśnień?",
+   "a": "Zaleca się coroczną rekaliibrację. Stabilność wynosi +/-1% pełnego zakresu na rok, więc pewne zmiany w czasie są normalne. Odpowietrzenie obu portów do atmosfery i ponowne wyzerowanie to rutynowa kontrola w terenie. Zero i zakres ustawia się cyfrowymi przyciskami, a kalibrację fabryczną przywraca się przez przytrzymanie obu przycisków przez około 4 do 5 sekund. Urządzenie nie jest przeznaczone do serwisowania w terenie."
+  },
+  {
+   "q": "Jak uzyskać odczyt prędkości z przetwornika różnicy ciśnień?",
+   "a": "Należy wybrać wyjście z pierwiastkiem kwadratowym. Wyjście z pierwiastkiem kwadratowym można wybrać dla rurek Pitota i podobnych czujników przepływu; to właśnie zamienia odczyt ciśnienia na odczyt prędkości. Series MS można ustawić tak, aby raportował prędkość powietrza. Tryb wyjścia należy ustawić przed uruchomieniem, aby system zarządzania budynkiem otrzymywał oczekiwany sygnał i wyświetlał prędkość, a nie ciśnienie."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

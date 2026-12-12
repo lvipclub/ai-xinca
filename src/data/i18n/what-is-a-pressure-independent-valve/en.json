@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "en",
+ "title": "What Is a Pressure Independent Valve? EPIV Explained",
+ "metaTitle": "What Is a Pressure Independent Valve? EPIV Explained | XINCA",
+ "description": "Pressure-independent control valves combine measuring, control, balancing and shut-off in one unit. What building engineers must specify and install correc",
+ "lede": "Balancing valves add a commissioning step, a failure point and a permanent pressure drop to every terminal. Pressure-independent control valves promise to remove that work. But what does pressure independence actually mean hydronically, and what must a specifier still get right before the valve goes on the return pipe?",
+ "sections": [
+  {
+   "h2": "What is a pressure-independent valve?",
+   "p": [
+    "An EPIV is an electronic pressure-independent characterised control valve. It is not a single component but three working together: a characterised control valve, a measuring pipe with an ultrasonic flow sensor, and an actuator. Because the flow sensor measures actual flow, the valve holds the set flow regardless of pressure fluctuations elsewhere in the circuit. Belimo's EPIV combines four functions in one unit: measuring, controlling, hydronic balancing and shut-off. Shut-off is air-bubble tight to leakage rate A per EN 12266-1, and the brochure states 0% leakage. Sizes run from 1/2 to 2 inch NPT with GPM ranges from 1.65 to 100, with flanged 2.5 to 6 inch bodies from 33 to 793 GPM."
+   ]
+  },
+  {
+   "h2": "Why pressure independence matters",
+   "p": [
+    "In a conventional circuit, a balancing valve is set at commissioning to give design flow at design conditions. When pressure changes — as other terminals modulate — that balance shifts, and flow at the coil drifts with it. A pressure-independent valve removes that problem at source. Because the valve is pressure independent, there is no separate balancing valve and no commissioning of a balancing valve. That deletes a component, a setting that can be disturbed, and a permanent pressure drop from the circuit. It also means the specified flow is held as the system moves, rather than only at the moment the balancer signed off."
+   ]
+  },
+  {
+   "h2": "How the EPIV holds flow",
+   "p": [
+    "The measuring pipe's ultrasonic flow sensor reads actual flow, and the actuator adjusts the characterised control valve to hold the setpoint. Maximum flow can be field-set down to 25% of nominal, so one body size covers a range of duties and stock is simplified. The flow characteristic is equal percentage, switchable to linear where the heat exchanger has linear transfer behaviour. Patented temperature and glycol compensation keeps measurement correct with glycol mixtures. Communication options are BACnet MS/TP, Modbus RTU and Belimo MP-Bus; the bus can also be used for monitoring while the valve is driven by an analogue signal. Configuration and diagnostics via NFC and the Belimo Assistant 2 app cover identification, parameter changes and operational data."
+   ]
+  },
+  {
+   "h2": "What to get right on site",
+   "p": [
+    "Pressure independence does not remove installation discipline. Mount on the return side where possible — Belimo recommends it to reduce thermal load on sealing elements — and observe the marked flow direction without exception. Water quality must meet VDI 2035, central strainers are recommended, and the valve is for closed water systems only. Get these wrong and the flow sensor or sealing elements may not perform as specified. The 5-year warranty is a comfort, not a substitute for correct installation. Contractors should also confirm the bus wiring and analogue signal arrangement at the design stage, so monitoring and control responsibilities are clear before the valve arrives on site."
+   ]
+  },
+  {
+   "h2": "When not to use a pressure-independent valve",
+   "p": [
+    "An EPIV is not universal. It is intended for closed water systems, so open or once-through circuits are outside its scope. Water quality must meet VDI 2035; where system water cannot be kept to that standard, the flow sensor and sealing elements are at risk. If a project has no need for flow measurement, bus communication or field-set maximum flow, a simpler control valve with a separate balancing valve may be the more economical choice. And where the design relies on a valve that is not mounted on the return, or where flow direction cannot be guaranteed, the installation conditions should be resolved before the EPIV is specified."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does pressure independent mean on a control valve?",
+   "a": "It means the valve holds its set flow even as differential pressure across the circuit changes. A conventional control valve's flow varies with pressure, so a balancing valve is set at commissioning to compensate. An EPIV measures actual flow with an ultrasonic sensor and adjusts the valve to maintain the setpoint, so the flow stays at design value as other terminals modulate."
+  },
+  {
+   "q": "Does a pressure-independent valve replace a balancing valve?",
+   "a": "Yes. Because the EPIV is pressure independent, there is no separate balancing valve and no commissioning of a balancing valve. The balancing function is built into the unit alongside measuring, controlling and shut-off. That removes a component from the circuit, a setting that can be disturbed, and a permanent pressure drop, while the specified flow is held as system pressure moves."
+  },
+  {
+   "q": "Should an EPIV be mounted on the supply or return?",
+   "a": "Belimo recommends the return side to reduce thermal load on the sealing elements. The marked flow direction must be observed regardless of which side is used. Return-side mounting is a recommendation rather than an absolute rule, but where the design departs from it, the thermal implications for the sealing elements should be considered before installation."
+  },
+  {
+   "q": "What water quality does a pressure-independent valve need?",
+   "a": "Water quality must meet VDI 2035, central strainers are recommended, and the valve is intended for closed water systems only. These requirements protect the measuring pipe's ultrasonic flow sensor and the sealing elements. Correct water treatment and strainers are part of the specification, not an optional extra, and the 5-year warranty does not replace them."
+  },
+  {
+   "q": "Can I reduce the maximum flow of an EPIV in the field?",
+   "a": "Yes. Maximum flow can be field-set down to 25% of nominal, so one body size covers a range of duties. This simplifies stock and lets a single valve body serve different terminal duties. The setting is made as part of configuration, and the flow characteristic is equal percentage, switchable to linear where the heat exchanger has linear transfer behaviour."
+  },
+  {
+   "q": "What communication options does the Belimo EPIV support?",
+   "a": "BACnet MS/TP, Modbus RTU and Belimo MP-Bus are supported. The bus can also be used for monitoring while the valve is driven by an analogue signal, so a project can combine analogue control with bus-based oversight. Configuration and diagnostics via NFC and the Belimo Assistant 2 app cover identification, parameter changes and operational data."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-wifi-halow",
+ "locale": "vi",
+ "title": "Wi-Fi HaLow là gì? 802.11ah cho các tòa nhà cần IP và tầm phủ",
+ "metaTitle": "Wi-Fi HaLow là gì? Giải thích 802.11ah | XINCA",
+ "description": "Wi-Fi HaLow chạy IP trên sóng vô tuyến dưới 1 GHz: tầm xa hơn Wi-Fi thông thường, băng thông lớn hơn LoRaWAN. Phù hợp ở đâu và nơi nào LoRaWAN vẫn chiếm ưu thế.",
+ "lede": "Wi-Fi HaLow là tiêu chuẩn IEEE 802.11ah: mạng IP thông thường được chuyển sang phổ dưới 1 GHz để vươn xa hơn và tiêu thụ ít điện năng hơn Wi-Fi 2,4 hoặc 5 GHz. Nó nằm giữa LoRaWAN và Wi-Fi thông thường, và chính vị trí trung gian đó là lý do khiến các dự án dễ nhầm lẫn.",
+ "sections": [
+  {
+   "h2": "802.11ah thực sự thay đổi điều gì",
+   "p": [
+    "Ba điểm: tần số thấp hơn, kênh hẹp hơn và cơ chế tiết kiệm điện được thiết kế cho thiết bị chạy pin. Sóng dưới 1 GHz xuyên tường tốt hơn 2,4 GHz, và kênh hẹp tập trung ngân sách liên kết, nên thiết bị vẫn duy trì kết nối ở khoảng cách mà Wi-Fi thông thường bị mất.",
+    "Vì vẫn là 802.11, thiết bị HaLow là một host IP. Không cần chuyển đổi giao thức qua gateway, không cần bộ giải mã payload — thiết bị nhận địa chỉ và nói TCP/IP như mọi client khác."
+   ]
+  },
+  {
+   "h2": "Nơi HaLow vượt trội LoRaWAN",
+   "p": [
+    "Băng thông và độ trễ. LoRaWAN được xây dựng cho vài chục byte mỗi vài phút; HaLow truyền được kilobit và có thể duy trì một phiên. Điều đó khiến nó khả thi cho camera, phân phối firmware, thoại hoặc bất kỳ thiết bị nào cần gửi nhiều hơn một giá trị đo.",
+    "Nó cũng loại bỏ một lớp. Với LoRaWAN bạn cần network server và bộ giải mã payload; với HaLow thiết bị đơn giản là nằm trên mạng."
+   ]
+  },
+  {
+   "h2": "Nơi LoRaWAN vẫn chiếm ưu thế",
+   "p": [
+    "Tuổi thọ pin ở chu kỳ hoạt động rất thấp, và chi phí trên mỗi node ở quy mô lớn. Một cảm biến báo cáo mỗi 15 phút trong năm năm bằng pin đồng xu là thiết kế LoRaWAN; khả năng tiết kiệm điện của HaLow tốt nhưng không tốt đến mức đó, và radio của nó đắt hơn.",
+    "Với hàng nghìn cảm biến pin nhỏ trên một khuôn viên rộng, LoRaWAN vẫn là kiến trúc rẻ hơn. HaLow hợp lý khi số lượng thiết bị ít hơn nhưng cần băng thông thực sự."
+   ]
+  },
+  {
+   "h2": "Phổ tần và quy định",
+   "p": [
+    "HaLow sử dụng các băng tần dưới 1 GHz, và tần số chính xác, độ rộng kênh và công suất phát được phép khác nhau theo từng quốc gia. Ở một số thị trường băng thông khả dụng hẹp, hạn chế thông lượng; ở những nơi khác lại rộng rãi hơn.",
+    "Điều đó khiến HaLow phải được quyết định theo từng khu vực pháp lý, khác với Wi-Fi 2,4 GHz. Hãy kiểm tra băng tần và công suất được phép cho từng quốc gia bạn xuất hàng đến trước khi cam kết một dòng sản phẩm."
+   ]
+  },
+  {
+   "h2": "Lựa chọn giữa ba công nghệ",
+   "p": [
+    "Nếu thiết bị gửi vài chục byte mỗi vài phút và phải chạy nhiều năm bằng pin: LoRaWAN. Nếu cần IP, thông lượng duy trì hoặc video và có thể dùng nguồn điện lưới hoặc pin lớn hơn: Wi-Fi HaLow. Nếu cố định, có nguồn và ở gần: Wi-Fi thông thường hoặc Ethernet.",
+    "Sai lầm là coi chúng như đối thủ. Trong một tòa nhà chúng thường cùng tồn tại: LoRaWAN cho hàng trăm cảm biến nhỏ, HaLow hoặc Wi-Fi cho camera và gateway."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Wi-Fi HaLow có giống LoRa không?",
+   "a": "Không. LoRa là điều chế chirp độc quyền được LoRaWAN sử dụng; HaLow là một bản sửa đổi của IEEE 802.11 (802.11ah) chạy khung Wi-Fi tiêu chuẩn trong phổ dưới 1 GHz."
+  },
+  {
+   "q": "Wi-Fi HaLow phủ xa bao nhiêu?",
+   "a": "Khoảng gấp mười lần tầm của Wi-Fi 2,4 GHz trong không gian mở, và tốt hơn rõ rệt khi xuyên tường, nhưng con số thực tế phụ thuộc vào công suất phát được phép của quốc gia và anten. Hãy khảo sát thực tế thay vì trích dẫn con số quảng cáo."
+  },
+  {
+   "q": "Wi-Fi HaLow có truyền được video không?",
+   "a": "Có, ở độ phân giải và tốc độ khung hình thấp. Đủ cho camera chuông cửa hoặc giám sát tình trạng, không đủ cho luồng giám sát nhiều megapixel."
+  },
+  {
+   "q": "Thiết bị HaLow có cần gateway đặc biệt không?",
+   "a": "Chúng cần một access point 802.11ah, mà hầu hết laptop và điện thoại không có. Access point đó kết nối với mạng thông thường của bạn qua Ethernet — bản thân các thiết bị là client IP thông thường."
+  },
+  {
+   "q": "Wi-Fi HaLow có sẵn ở mọi quốc gia không?",
+   "a": "Không. Việc phân bổ băng tần dưới 1 GHz khác nhau, và một số thị trường chỉ cho phép kênh hẹp. Hãy xác nhận giới hạn băng tần và công suất cho từng quốc gia mục tiêu trước khi chỉ định."
+  },
+  {
+   "q": "LoRaWAN hay HaLow cho tòa nhà thông minh?",
+   "a": "Thường là cả hai. LoRaWAN cho cảm biến pin ở quy mô lớn; HaLow ở nơi thiết bị cần IP và thông lượng thực sự. Chúng giải quyết hai nửa khác nhau của cùng một tòa nhà."
+  }
+ ],
+ "videoId": "9zHCphegkj0",
+ "videoTitle": "What is Wi-Fi Halow? | Explainer Video",
+ "videoDuration": "PT4M53S",
+ "videoUpload": "2024-03-26",
+ "updated": "2026-12-03",
+ "about": "Wi-Fi HaLow",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

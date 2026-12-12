@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "it",
+ "title": "Che cos'è un sensore LoRaWAN? Classi, batterie e cosa misura davvero",
+ "metaTitle": "Che cos'è un sensore LoRaWAN? Classi e batterie | XINCA",
+ "description": "Cosa rende un sensore LoRaWAN e non semplicemente wireless, in cosa differiscono le classi di dispositivo A, B e C e come l'intervallo di trasmissione influisce sulla durata della batteria.",
+ "lede": "Un sensore LoRaWAN è un dispositivo terminale alimentato a batteria che misura qualcosa nel mondo fisico e lo invia come piccolo payload cifrato a un gateway. La radio è solo metà della storia: la classe del dispositivo, l'intervallo di trasmissione e il metodo di messa in servizio determinano se funzionerà nel tuo edificio.",
+ "sections": [
+  {
+   "h2": "Cosa rende un sensore LoRaWAN",
+   "p": [
+    "Tre elementi: una radio LoRa, uno stack protocollare LoRaWAN (join, cifratura, contatori di frame, data rate adattivo) e una definizione del payload che l'application server comprende. Un dispositivo con radio LoRa ma protocollo proprietario non è LoRaWAN, anche se il marketing parla di LoRa.",
+    "La definizione del payload conta più di quanto gli acquirenti si aspettino. Due sensori di due fornitori possono essere entrambi LoRaWAN e richiedere comunque decoder diversi sul server: per questo la scelta del gateway è di solito meno determinante della scelta della piattaforma."
+   ]
+  },
+  {
+   "h2": "Classi di dispositivo: A, B e C",
+   "p": [
+    "La Classe A è quella predefinita e la più efficiente dal punto di vista energetico. Il dispositivo trasmette, poi ascolta brevemente in due finestre programmate. Tutto il resto è avviato dal dispositivo, quindi i downlink attendono l'uplink successivo.",
+    "La Classe B aggiunge finestre di ricezione programmate sincronizzate tramite beacon dal gateway, offrendo una latenza dei downlink prevedibile a un certo costo in termini di batteria. La Classe C mantiene il ricevitore aperto quasi continuamente: solo dispositivi alimentati da rete, ed è la scelta giusta quando servono comandi rapidi.",
+    "La maggior parte dei sensori per edifici è in Classe A. Se un progetto richiede una risposta ai comandi in meno di un minuto, è un segnale a livello di specifica: o si accetta un intervallo più lungo o si passa a un dispositivo alimentato."
+   ]
+  },
+  {
+   "h2": "Cosa misurano",
+   "p": [
+    "L'insieme tipico per l'edificio comprende temperatura e umidità, CO₂, TVOC e PM2.5 per la qualità dell'aria interna; stato dei contatti per porte e finestre; rilevamento perdite; livello a ultrasuoni o radar per serbatoi e contenitori; occupazione e conteggio persone; corrente e tensione per il monitoraggio energetico; umidità del suolo e condizioni meteo per gli esterni.",
+    "Frequenza di campionamento e frequenza di trasmissione sono impostazioni distinte. Un sensore può campionare ogni minuto e trasmettere comunque ogni 15: così rileva un picco senza sostenere il costo in aria di trasmettere ogni campione."
+   ]
+  },
+  {
+   "h2": "La messa in servizio è il punto in cui i progetti si bloccano",
+   "p": [
+    "Un sensore LoRaWAN deve essere associato alla rete, configurato con un intervallo di trasmissione e mappato a una posizione nella piattaforma. In un'installazione da 200 sensori, la differenza tra un dispositivo con provisioning NFC o Bluetooth e uno che richiede un cavo seriale si misura in giorni.",
+    "Verifica tre cose prima di ordinare: se il dispositivo può essere provisionato da uno smartphone, se il fornitore pubblica il decoder del payload e se le chiavi possono essere esportate, così da non restare bloccati se la piattaforma cambia."
+   ]
+  },
+  {
+   "h2": "La durata della batteria è una scelta progettuale, non una specifica di prodotto",
+   "p": [
+    "I valori di durata della batteria pubblicati presuppongono un intervallo di trasmissione. Dimezza l'intervallo e raddoppi all'incirca l'energia giornaliera; aumenta lo spreading factor per una portata migliore e ogni messaggio costa più aria. Il numero sul datasheet è un punto di partenza, non una promessa.",
+    "Per un edificio, l'approccio pratico è fissare l'intervallo di cui il caso d'uso ha effettivamente bisogno — 15 minuti è comune per l'IAQ, 60 minuti per il monitoraggio dei livelli — poi dimensionare la batteria su questa base e trattare qualsiasi sensore che non raggiunga cinque anni a quell'intervallo come una voce di manutenzione con un costo."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Un sensore LoRaWAN è la stessa cosa di un sensore LoRa?",
+   "a": "No. LoRa è la modulazione radio; LoRaWAN è il protocollo di rete che vi si sovrappone. Un dispositivo può usare LoRa senza parlare LoRaWAN, e in tal caso non si assocerà a un network server standard."
+  },
+  {
+   "q": "Qual è la differenza tra Classe A, B e C?",
+   "a": "La Classe A ascolta solo dopo aver trasmesso: consumo più basso, la maggior parte dei sensori. La Classe B aggiunge finestre di ricezione sincronizzate tramite beacon per downlink prevedibili. La Classe C mantiene il ricevitore aperto ed è per dispositivi alimentati da rete che richiedono comandi rapidi."
+  },
+  {
+   "q": "Con quale frequenza dovrebbe trasmettere un sensore LoRaWAN?",
+   "a": "Allinea l'intervallo alla conseguenza di un evento mancato. IAQ e occupazione usano comunemente da 5 a 15 minuti; livello, perdite e catena del freddo spesso usano da 30 a 60 minuti con allarmi attivati da soglia nel frattempo."
+  },
+  {
+   "q": "Serve un gateway per ogni tipo di sensore?",
+   "a": "No. Un gateway serve tutti i sensori LoRaWAN nel raggio d'azione indipendentemente dal fornitore, purché il network server sia in grado di decodificarne i payload. I gateway specifici di fornitore che accettano solo i propri sensori vanificano il senso dell'approccio."
+  },
+  {
+   "q": "Un sensore LoRaWAN può comunicare con un BMS?",
+   "a": "Sì, indirettamente. L'application server o la piattaforma espone i valori tramite BACnet, Modbus, MQTT o un'API, e il BMS li legge lì. Il sensore stesso non parla mai BACnet."
+  },
+  {
+   "q": "Cosa devo verificare prima di acquistarne 200?",
+   "a": "Provisioning da smartphone, un decoder del payload pubblicato, chiavi esportabili, una durata della batteria dichiarata al tuo intervallo effettivo e se il grado di protezione dell'involucro è adeguato all'ambiente in cui verrà installato."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

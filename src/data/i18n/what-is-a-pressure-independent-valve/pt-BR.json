@@ -1,0 +1,86 @@
+{
+ "slug": "what-is-a-pressure-independent-valve",
+ "locale": "pt-BR",
+ "title": "O que é uma válvula independente de pressão? EPIV explicada",
+ "metaTitle": "O que é uma válvula independente de pressão? EPIV | XINCA",
+ "description": "As válvulas de controle independentes de pressão combinam medição, controle, balanceamento e bloqueio em uma única unidade. O que os engenheiros prediais devem especificar e instalar corretamente",
+ "lede": "As válvulas de balanceamento adicionam uma etapa de comissionamento, um ponto de falha e uma perda de carga permanente a cada terminal. As válvulas de controle independentes de pressão prometem eliminar esse trabalho. Mas o que a independência de pressão significa hidronicamente e o que o especificador ainda precisa acertar antes de a válvula ser instalada na tubulação de retorno?",
+ "sections": [
+  {
+   "h2": "O que é uma válvula independente de pressão?",
+   "p": [
+    "Uma EPIV é uma válvula de controle caracterizada eletrônica independente de pressão. Não é um componente único, mas três trabalhando em conjunto: uma válvula de controle caracterizada, um tubo de medição com sensor de vazão ultrassônico e um atuador. Como o sensor de vazão mede a vazão real, a válvula mantém a vazão ajustada independentemente das flutuações de pressão em outras partes do circuito. A EPIV da Belimo combina quatro funções em uma única unidade: medição, controle, balanceamento hidrônico e bloqueio. O bloqueio é estanque a bolhas de ar até a taxa de vazamento A conforme EN 12266-1, e o folheto informa 0% de vazamento. Os tamanhos vão de 1/2 a 2 polegadas NPT com faixas de GPM de 1,65 a 100, com corpos flangeados de 2,5 a 6 polegadas de 33 a 793 GPM."
+   ]
+  },
+  {
+   "h2": "Por que a independência de pressão importa",
+   "p": [
+    "Em um circuito convencional, uma válvula de balanceamento é ajustada no comissionamento para fornecer a vazão de projeto nas condições de projeto. Quando a pressão muda — à medida que outros terminais modulam — esse balanceamento se altera, e a vazão na serpentina varia junto. Uma válvula independente de pressão elimina esse problema na origem. Como a válvula é independente de pressão, não há válvula de balanceamento separada nem comissionamento de válvula de balanceamento. Isso elimina um componente, um ajuste que pode ser perturbado e uma perda de carga permanente do circuito. Também significa que a vazão especificada é mantida à medida que o sistema se move, e não apenas no momento em que o balanceador deu o aceite."
+   ]
+  },
+  {
+   "h2": "Como a EPIV mantém a vazão",
+   "p": [
+    "O sensor de vazão ultrassônico do tubo de medição lê a vazão real, e o atuador ajusta a válvula de controle caracterizada para manter o setpoint. A vazão máxima pode ser ajustada em campo até 25% do nominal, de modo que um tamanho de corpo cobre uma faixa de aplicações e o estoque é simplificado. A característica de vazão é de porcentagem igual, comutável para linear onde o trocador de calor tem comportamento de transferência linear. A compensação patenteada de temperatura e glicol mantém a medição correta com misturas de glicol. As opções de comunicação são BACnet MS/TP, Modbus RTU e Belimo MP-Bus; o barramento também pode ser usado para monitoramento enquanto a válvula é acionada por sinal analógico. A configuração e o diagnóstico via NFC e o aplicativo Belimo Assistant 2 abrangem identificação, alterações de parâmetros e dados operacionais."
+   ]
+  },
+  {
+   "h2": "O que acertar em campo",
+   "p": [
+    "A independência de pressão não dispensa a disciplina de instalação. Monte no lado de retorno quando possível — a Belimo recomenda isso para reduzir a carga térmica sobre os elementos de vedação — e observe a direção de vazão marcada sem exceção. A qualidade da água deve atender à VDI 2035, filtros centrais são recomendados, e a válvula é apenas para sistemas de água fechados. Erros nesses pontos podem fazer com que o sensor de vazão ou os elementos de vedação não tenham o desempenho especificado. A garantia de 5 anos é um conforto, não um substituto para a instalação correta. Os instaladores também devem confirmar a fiação do barramento e o arranjo do sinal analógico na fase de projeto, para que as responsabilidades de monitoramento e controle estejam claras antes de a válvula chegar ao canteiro."
+   ]
+  },
+  {
+   "h2": "Quando não usar uma válvula independente de pressão",
+   "p": [
+    "Uma EPIV não é universal. Ela é destinada a sistemas de água fechados, portanto circuitos abertos ou de passagem única estão fora do seu escopo. A qualidade da água deve atender à VDI 2035; onde a água do sistema não puder ser mantida nesse padrão, o sensor de vazão e os elementos de vedação ficam em risco. Se um projeto não precisa de medição de vazão, comunicação por barramento ou vazão máxima ajustável em campo, uma válvula de controle mais simples com uma válvula de balanceamento separada pode ser a escolha mais econômica. E onde o projeto depende de uma válvula que não é montada no retorno, ou onde a direção de vazão não pode ser garantida, as condições de instalação devem ser resolvidas antes de a EPIV ser especificada."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "O que significa independente de pressão em uma válvula de controle?",
+   "a": "Significa que a válvula mantém a vazão ajustada mesmo quando a pressão diferencial no circuito muda. A vazão de uma válvula de controle convencional varia com a pressão, então uma válvula de balanceamento é ajustada no comissionamento para compensar. Uma EPIV mede a vazão real com um sensor ultrassônico e ajusta a válvula para manter o setpoint, de modo que a vazão permanece no valor de projeto à medida que outros terminais modulam."
+  },
+  {
+   "q": "Uma válvula independente de pressão substitui uma válvula de balanceamento?",
+   "a": "Sim. Como a EPIV é independente de pressão, não há válvula de balanceamento separada nem comissionamento de válvula de balanceamento. A função de balanceamento é integrada à unidade junto com medição, controle e bloqueio. Isso remove um componente do circuito, um ajuste que pode ser perturbado e uma perda de carga permanente, enquanto a vazão especificada é mantida à medida que a pressão do sistema varia."
+  },
+  {
+   "q": "Uma EPIV deve ser montada na alimentação ou no retorno?",
+   "a": "A Belimo recomenda o lado de retorno para reduzir a carga térmica sobre os elementos de vedação. A direção de vazão marcada deve ser observada independentemente do lado utilizado. A montagem no retorno é uma recomendação e não uma regra absoluta, mas onde o projeto se afastar dela, as implicações térmicas para os elementos de vedação devem ser consideradas antes da instalação."
+  },
+  {
+   "q": "Que qualidade de água uma válvula independente de pressão exige?",
+   "a": "A qualidade da água deve atender à VDI 2035, filtros centrais são recomendados, e a válvula é destinada apenas a sistemas de água fechados. Esses requisitos protegem o sensor de vazão ultrassônico do tubo de medição e os elementos de vedação. O tratamento correto da água e os filtros fazem parte da especificação, não são um extra opcional, e a garantia de 5 anos não os substitui."
+  },
+  {
+   "q": "Posso reduzir a vazão máxima de uma EPIV em campo?",
+   "a": "Sim. A vazão máxima pode ser ajustada em campo até 25% do nominal, de modo que um tamanho de corpo cobre uma faixa de aplicações. Isso simplifica o estoque e permite que um único corpo de válvula atenda a diferentes aplicações de terminal. O ajuste é feito como parte da configuração, e a característica de vazão é de porcentagem igual, comutável para linear onde o trocador de calor tem comportamento de transferência linear."
+  },
+  {
+   "q": "Quais opções de comunicação a Belimo EPIV suporta?",
+   "a": "BACnet MS/TP, Modbus RTU e Belimo MP-Bus são suportados. O barramento também pode ser usado para monitoramento enquanto a válvula é acionada por sinal analógico, de modo que um projeto pode combinar controle analógico com supervisão baseada em barramento. A configuração e o diagnóstico via NFC e o aplicativo Belimo Assistant 2 abrangem identificação, alterações de parâmetros e dados operacionais."
+  }
+ ],
+ "videoId": "aLIzh___upg",
+ "videoTitle": "Webinar: Next Generation of Pressure Independent Valves | Belimo",
+ "videoDuration": "PT30M29S",
+ "videoUpload": "2023-04-26",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo EPIV4 brochure (PDF)",
+   "url": "https://www.belimo.com/mam/americas/marketing_communication/brochures/control_valves/belimo_EPIV4_brochure_en-us.pdf",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "EPIV notes for project planning, edition 2026-01 (PDF)",
+   "url": "https://www.belimo.com/mam/europe/technical-documentation/project_planning_notes/belimo_notes-for-project-planning_EPIV4_en-gb.pdf",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Pressure independent control valves",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "id",
+ "title": "Apa Itu Gateway LoRaWAN? Cakupan, Kapasitas, dan Penempatan",
+ "metaTitle": "Apa Itu Gateway LoRaWAN? Cakupan dan Kapasitas | XINCA",
+ "description": "Gateway LoRaWAN adalah jembatan radio-ke-IP, bukan pengendali. Fungsinya, jumlah node yang dapat ditangani, pilihan backhaul, dan lokasi pemasangannya.",
+ "lede": "Gateway LoRaWAN menerima paket LoRa dari sensor dan meneruskannya ke network server melalui IP. Gateway tidak mendekode nilai sensor Anda, tidak menyimpan riwayat, dan bukan pengendali — memahami pembagian peran ini adalah pembeda antara jaringan yang berfungsi dan tiket dukungan.",
+ "sections": [
+  {
+   "h2": "Jembatan, bukan otak",
+   "p": [
+    "Gateway menjalankan packet forwarder. Gateway mendengarkan pada kanal LoRa, membungkus setiap frame yang diterima dalam pesan UDP atau MQTT, lalu mengirimkannya ke hulu. Seluruh kecerdasan — autentikasi perangkat, penghapusan duplikat, adaptive data rate, penjadwalan downlink — berada di network server.",
+    "Itulah sebabnya satu gateway dapat melayani sensor dari beberapa vendor sekaligus, dan mengapa mengganti gateway tidak memerlukan provisioning ulang sensor. Jika vendor mengatakan gateway mereka wajib digunakan untuk sensor mereka, tanyakan apa yang terjadi pada format paket saat Anda mengganti gateway."
+   ]
+  },
+  {
+   "h2": "Cakupan: arti angka pada spesifikasi",
+   "p": [
+    "Angka jangkauan pada datasheet mengasumsikan line of sight. Di dalam gedung, pertanyaan yang berguna adalah berapa lantai dan berapa banyak beton yang berada di antara sensor dan antena. Gateway di lemari riser akan berkinerja lebih rendah daripada gateway yang dipasang tinggi di plafon koridor, meskipun perangkat kerasnya identik.",
+    "Untuk denah lantai komersial pada umumnya, satu gateway indoor per dua hingga empat lantai adalah titik awal yang realistis, yang dikonfirmasi melalui survei lokasi dengan node uji, bukan hanya melalui perhitungan."
+   ]
+  },
+  {
+   "h2": "Kapasitas adalah airtime, bukan jumlah node",
+   "p": [
+    "Vendor menyebutkan angka ribuan node per gateway. Angka tersebut mengasumsikan setiap node mengirim secara jarang dan singkat. Seratus sensor yang melapor setiap 30 detik akan menjenuhkan gateway yang sebenarnya mampu menangani seribu sensor yang melapor setiap jam.",
+    "Aturan duty cycle pada pita tanpa lisensi juga membatasi seberapa sering suatu perangkat boleh mengirim. Jika desain terasa ketat, periksa total airtime sebelum membeli gateway kedua — sering kali interval pelaporan adalah penyebab sebenarnya."
+   ]
+  },
+  {
+   "h2": "Backhaul, daya, dan enclosure",
+   "p": [
+    "Gateway indoor biasanya menggunakan PoE dengan backhaul Ethernet. Gateway outdoor berperingkat IP67 dan dapat menyediakan Ethernet, 4G, atau keduanya, yang penting di atap, area parkir, dan lokasi tanpa titik data.",
+    "Jika gateway memerlukan 4G, perlakukan itu sebagai langganan terpisah dan mode kegagalan tersendiri: gateway yang kehilangan backhaul seluler terlihat persis seperti gateway tanpa sensor dalam jangkauan sampai Anda memeriksa status uplink."
+   ]
+  },
+  {
+   "h2": "Gateway, router, network server",
+   "p": [
+    "Gateway LoRaWAN bukan router seluler, dan router bukan gateway. Banyak lokasi memerlukan keduanya: gateway untuk mendengar sensor, dan router untuk mengirim lalu lintas tersebut ke internet ketika tidak ada jalur tetap.",
+    "Gateway juga bukan network server. Jika Anda melakukan self-host, Anda menjalankan server sendiri; jika Anda menggunakan platform vendor, server tersebut milik mereka. Gateway adalah bagian yang dapat dipertukarkan di tengah."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Berapa banyak sensor yang dapat ditangani satu gateway LoRaWAN?",
+   "a": "Vendor menyebutkan angka ribuan, tetapi batas sebenarnya adalah total airtime. Seribu sensor yang melapor setiap jam masih nyaman; seratus sensor yang melapor setiap 30 detik tidak. Ukur berdasarkan airtime, bukan berdasarkan angka node pada judul spesifikasi."
+  },
+  {
+   "q": "Apakah saya perlu gateway dari merek yang sama dengan sensor saya?",
+   "a": "Tidak. Gateway LoRaWAN meneruskan setiap frame LoRaWAN yang didengarnya. Yang harus cocok adalah dekoder payload di network server, yang merupakan urusan platform, bukan gateway."
+  },
+  {
+   "q": "Di mana gateway sebaiknya dipasang di dalam ruangan?",
+   "a": "Tinggi, di tengah, dan jauh dari logam — plafon koridor atau dinding tinggi lebih baik daripada lemari riser. Ketinggian antena dan penghalang lebih penting daripada jangkauan yang tercantum pada gateway."
+  },
+  {
+   "q": "Gateway indoor atau outdoor?",
+   "a": "Indoor untuk denah lantai dan ruang mesin; outdoor IP67 ketika area cakupan mencakup atap, area parkir, halaman, atau lokasi terpencil. Unit outdoor biasanya lebih mahal dan memerlukan proteksi surja serta kit pemasangan."
+  },
+  {
+   "q": "Apakah gateway dapat berfungsi tanpa internet?",
+   "a": "Gateway tetap dapat menerima frame, tetapi tidak ada yang mencapai application server, sehingga tidak ada data yang disimpan atau dialarmkan. Jika lokasi tidak memiliki jalur tetap, pilih gateway dengan backhaul 4G dan pantau uplink-nya."
+  },
+  {
+   "q": "Berapa banyak gateway yang dibutuhkan sebuah gedung?",
+   "a": "Mulai dengan satu per dua hingga empat lantai untuk fit-out komersial pada umumnya, lalu lakukan survei. Beton padat, ruang mesin di basement, dan inti lift masing-masing meningkatkan jumlahnya."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

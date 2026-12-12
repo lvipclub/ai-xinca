@@ -14,6 +14,17 @@ export default defineConfig({
   integrations: [
     tailwind(),
     sitemap({
+      // Locale-aware sitemap: emits xhtml:link alternates for the unprefixed
+      // EN default. `locales` is a Record<code, hreflang>, not an array.
+      i18n: {
+        defaultLocale: 'en',
+        locales: {
+          ar: 'ar', de: 'de', en: 'en', es: 'es', fi: 'fi', fr: 'fr', he: 'he',
+          hi: 'hi', id: 'id', it: 'it', ja: 'ja', ko: 'ko', ms: 'ms', nl: 'nl',
+          pl: 'pl', 'pt-BR': 'pt-BR', ro: 'ro', sv: 'sv', th: 'th', vi: 'vi',
+          'zh-TW': 'zh-TW',
+        },
+      },
       // /admin is a pipeline dashboard; /qa and /faq are redirect stubs; the
       // five /kb/ slugs below are shadowed by other canonical pages — keep all
       // of them out of the public sitemap

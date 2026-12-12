@@ -1,0 +1,86 @@
+{
+ "slug": "belimo-sensor-commissioning-nfc",
+ "locale": "en",
+ "title": "Belimo Smart Sensors: NFC Commissioning Explained",
+ "metaTitle": "Belimo Smart Sensor NFC Commissioning: What to Know | XINCA",
+ "description": "How Belimo room sensors use NFC and the Assistant 2 app for commissioning, what the status LED means, and which settings to decide before power-up.",
+ "lede": "Commissioning room sensors on site eats time you rarely have. DIP switches, power-up sequences and repeat visits all add up. Belimo's current room sensors move that work to NFC and the Assistant 2 app, so settings can be written before the device is powered — and verified before you leave the floor.",
+ "sections": [
+  {
+   "h2": "What NFC commissioning is on Belimo smart sensors",
+   "p": [
+    "Belimo room sensors are commissioned over NFC using the Belimo Assistant 2 app rather than DIP switches. The practical difference is that settings can be written to the sensor before the device is powered. You hold a phone near the sensor, the app reads or writes the configuration, and the device keeps that configuration until it is energised on site. Because there are no physical switches to set, there is no switch-position ambiguity to check and no cover to remove just to change a parameter. The same app is also where manual zero-point calibration is guided on models that support it, so configuration and calibration live in one tool rather than being split between hardware and software."
+   ]
+  },
+  {
+   "h2": "Why it matters: less time on site and fewer return visits",
+   "p": [
+    "Commissioning time on a floor is usually lost to sequences, not to the sensors themselves. With DIP switches, the device generally has to be powered and accessible before you can set it, and any change means going back to the device. NFC commissioning changes the order of work: settings can be written before the sensor is powered, so configuration can happen before or during installation rather than after energisation. That reduces the number of trips to a ceiling or a riser and lets you confirm a sensor's configuration with the app instead of interpreting switch positions. For contractors handing over floors in stages, the ability to pre-configure devices off the ceiling is the main time saving."
+   ]
+  },
+  {
+   "h2": "How it works: app, NFC and the status LED",
+   "p": [
+    "You configure the sensor with the Belimo Assistant 2 app over NFC. The app writes the settings, and the status LED on the device tells you what state it is in: green means operational, flashing means a notice, and off means either a wiring or power problem or that the LED has been disabled. That last point matters during troubleshooting — an unlit LED is not automatically a fault. On models that self-calibrate the zero point every 12 hours, the routine takes about 15 seconds, so a brief change in behaviour during that window is expected rather than a defect. Manual zero-point calibration is guided in the app when you need to do it deliberately."
+   ]
+  },
+  {
+   "h2": "What to get right on site before the sensor is powered",
+   "p": [
+    "Decide your settings before the device is powered, because that is the advantage NFC gives you. Confirm the range and output configuration you need, and on the current differential pressure air sensor platform note that ranges are freely scalable, volumetric flow is calculated, and analogue outputs are configurable in 1 V and 1 mA steps. Confirm the bus protocol — the new platform sensors support BACnet MS/TP, Modbus RTU and Belimo MP-Bus — so the device matches the network it will join. Decide whether NFC must be permanently disabled for a security-sensitive building; the app confirms repeatedly because disabling is irreversible. Finally, plan for the self-calibration window on models that zero every 12 hours."
+   ]
+  },
+  {
+   "h2": "When not to use NFC commissioning",
+   "p": [
+    "There are cases where NFC commissioning is not the right choice. If the building is security-sensitive, NFC can be permanently disabled — and because that action is irreversible and the app confirms repeatedly, it is a decision to take deliberately at configuration stage, not something to reverse later. If NFC is disabled, plan how the device will be configured and serviced without it. Also treat the status LED with care: because off can mean the LED has been disabled rather than a fault, do not rely on an unlit LED alone as a diagnosis. And where a model self-calibrates its zero point every 12 hours for about 15 seconds, schedule checks so that routine does not get misread as instability."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can Belimo room sensors be configured before they are powered?",
+   "a": "Yes. Belimo room sensors are commissioned over NFC with the Belimo Assistant 2 app instead of DIP switches, and settings can be written before the device is powered. That lets you configure sensors before or during installation rather than waiting until they are energised, which reduces trips to ceiling or riser locations and lets you confirm configuration in the app."
+  },
+  {
+   "q": "What does the status LED on a Belimo sensor mean?",
+   "a": "The status LED shows the device state: green means operational, flashing means a notice, and off means either a wiring or power problem or that the LED has been disabled. Because off can mean the LED was deliberately disabled, an unlit LED is not by itself proof of a fault — check power and wiring before assuming the sensor has failed."
+  },
+  {
+   "q": "Can NFC be turned off on Belimo sensors?",
+   "a": "Yes. NFC can be permanently disabled for security-sensitive buildings. The Belimo Assistant 2 app confirms repeatedly before doing it because disabling is irreversible. Treat it as a configuration-stage decision: once NFC is off, you need another plan for configuring and servicing that device, so confirm the requirement before you disable it."
+  },
+  {
+   "q": "How often do Belimo sensors self-calibrate the zero point?",
+   "a": "Some models self-calibrate the zero point every 12 hours, and the routine takes about 15 seconds. A brief change in behaviour during that window is expected. Manual zero-point calibration is also available and is guided in the Belimo Assistant 2 app, so you can perform it deliberately when needed rather than waiting for the automatic routine."
+  },
+  {
+   "q": "Which protocols do the new Belimo platform sensors support?",
+   "a": "New platform sensors support BACnet MS/TP, Modbus RTU and Belimo MP-Bus. Confirm the protocol you need before the sensor is powered so the device matches the network it will join. On the current differential pressure air sensor platform, ranges are freely scalable, volumetric flow is calculated, and analogue outputs are configurable in 1 V and 1 mA steps."
+  },
+  {
+   "q": "What should I decide before powering a Belimo sensor?",
+   "a": "Decide the range and output configuration, the bus protocol (BACnet MS/TP, Modbus RTU or Belimo MP-Bus), and whether NFC must be permanently disabled for a security-sensitive building — remembering that disabling is irreversible and the app confirms repeatedly. Also plan around the self-calibration window on models that zero every 12 hours for about 15 seconds."
+  }
+ ],
+ "videoId": "KMI-Wb-B6Cc",
+ "videoTitle": "Webinar: How Belimo's Smart Sensors Revolutionize Installation and Building Control",
+ "videoDuration": "PT54M08S",
+ "videoUpload": "2025-12-12",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo sensors product documentation",
+   "url": "https://www.belimo.com/us/en_US/products/sensors",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "Belimo Assistant 2 app documentation",
+   "url": "https://www.belimo.com/us/en_US/products/software",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Belimo sensors and NFC commissioning",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

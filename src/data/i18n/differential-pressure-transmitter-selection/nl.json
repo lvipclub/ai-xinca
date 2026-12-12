@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "nl",
+ "title": "Hoe kies je een differentiaaldruktransmitter",
+ "metaTitle": "Hoe kies je een differentiaaldruktransmitter | XINCA",
+ "description": "Hoe je een differentiaaldruktransmitter kiest en installeert: bereikkeuze, montage, bedrading en drift voor betrouwbare metingen op lange termijn.",
+ "lede": "Een differentiaaldruktransmitter is alleen nuttig als de meting na installatie betrouwbaar blijft. Bereik, montage, bedrading en drift beïnvloeden allemaal de nauwkeurigheid op lange termijn. Deze gids legt uit hoe je een Series MS Magnesense transmitter selecteert en installeert, zodat gebouwtechnici en aannemers jarenlang betrouwbare metingen krijgen.",
+ "sections": [
+  {
+   "h2": "Wat een differentiaaldruktransmitter meet",
+   "p": [
+    "De Series MS Magnesense meet het differentiaaldruk van lucht en niet-brandbare compatibele gassen. De unit kan ook worden ingesteld om luchtsnelheid te rapporteren, wat hem nuttig maakt voor debietverificatie én drukbewaking. De meting is het verschil tussen twee drukpoorten, dus zowel de hoge als de lage zijde moeten correct zijn aangesloten wil de meting iets betekenen. De procesaansluiting is 3/16 inch ID tubing. De behuizing is NEMA 4X (IP66), zodat de unit kan worden geïnstalleerd in ruimtes die kunnen worden afgespoten of blootgesteld aan stof en vocht. Begrijpen wat het apparaat feitelijk vergelijkt, is de eerste stap naar een betrouwbare meting."
+   ]
+  },
+  {
+   "h2": "Het juiste bereik selecteren",
+   "p": [
+    "De bereikkeuze bepaalt zowel de resolutie als de nauwkeurigheid. De Series MS biedt bereiken van 0.25, 0.5, 2, 5, 10, 15 en 25 in w.c., plus bereiken van 0.1 in w.c. en 1 in w.c. De nauwkeurigheid is +/-1% van de volledige schaal op de bereiken 0.25, 0.5, 2, 5, 10, 15 en 25 in w.c., en +/-2% op de bereiken 0.1 in w.c. en 1 in w.c. en op alle bidirectionele bereiken. Kies een bereik waarbij de normale bedrijfsdruk in het bovenste deel van de span valt, omdat de nauwkeurigheid wordt opgegeven als percentage van de volledige schaal. Een unit die ver boven de werkelijke druk is gedimensioneerd, heeft een grotere absolute fout. De maximale bedrijfsdruk is 1 psi, met een burst-rating van 10 psi."
+   ]
+  },
+  {
+   "h2": "Montage voor een stabiele meting",
+   "p": [
+    "Monteer de transmitter op een verticaal oppervlak met de aansluitingen naar beneden. Deze oriëntatie houdt vocht buiten de poorten en de kabelinvoer, en houdt het diafragma verticaal zodat zwaartekracht er geen invloed op heeft. Bij kanaalmontage houd je de sonde weg van ventilatoren, hoeken, verwarmings- en koelregisters en andere apparatuur die de gemeten druk verstoort. Die verstoringen veroorzaken turbulentie en valse differentiëlen die geen enkele kalibratie kan corrigeren. De behuizing is NEMA 4X (IP66), maar die rating veronderstelt een correcte installatie. Een slechte montagelocatie is een van de meest voorkomende redenen waarom een transmitter lijkt te driften of onjuist afleest."
+   ]
+  },
+  {
+   "h2": "De transmitter correct bedraden",
+   "p": [
+    "De bedrading hangt af van de gekozen unit. Twee draads units nemen 10-35 VDC en geven 4-20 mA; ze mogen niet op AC worden gebruikt. Drie draads units nemen 17-36 VDC of geïsoleerd 21.6-33 VAC en geven 0-10 V of 0-5 V. Controleer of de voeding overeenkomt met de unit voordat je spanning aanlegt, en houd de kabelinvoer naar beneden als onderdeel van de montageoriëntatie. Het uitgangstype beïnvloedt ook hoe het signaal door het gebouwbeheersysteem wordt geïnterpreteerd. Een vierkantsworteluitgang kan worden geselecteerd voor pitotbuizen en vergelijkbare debietsensoren; dat is wat een drukmeting omzet in een snelheidsmeting. Stel de uitgangsmodus in vóór inbedrijfstelling, zodat de BAS het verwachte signaal ontvangt."
+   ]
+  },
+  {
+   "h2": "De meting jarenlang nauwkeurig houden",
+   "p": [
+    "De stabiliteit is +/-1% van de volledige schaal per jaar, dus enige verandering in de loop van de tijd is normaal. Jaarlijkse herkalibratie wordt aanbevolen. Beide poorten naar de atmosfeer ontluchten en opnieuw op nul zetten is de routinematige veldcontrole. Nul en span worden ingesteld met digitale drukknoppen, en de fabriekskalibratie wordt hersteld door beide knoppen ongeveer 4 tot 5 seconden ingedrukt te houden. De responstijd is een in het veld instelbare tijdconstante van 0.5 tot 15 seconden, wat een 95%-respons van 1.5 tot 45 seconden geeft; een langere tijdconstante vlakt ruisige metingen af maar vertraagt de respons op werkelijke veranderingen. De unit is niet in het veld te onderhouden, dus als een controle een fout laat zien die verder gaat dan nullen, is vervanging de praktische route."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Wat meet een differentiaaldruktransmitter?",
+   "a": "Hij meet het verschil tussen twee drukpoorten. De Series MS Magnesense meet het differentiaaldruk van lucht en niet-brandbare compatibele gassen, en kan worden ingesteld om luchtsnelheid te rapporteren. Beide poorten moeten correct zijn aangesloten wil de meting zinvol zijn. De procesaansluiting is 3/16 inch ID tubing en de behuizing is NEMA 4X (IP66)."
+  },
+  {
+   "q": "Hoe kies ik het bereik voor een differentiaaldruktransmitter?",
+   "a": "Kies een bereik waarbij de normale bedrijfsdruk in het bovenste deel van de span valt, omdat de nauwkeurigheid een percentage van de volledige schaal is. De Series MS biedt bereiken van 0.25, 0.5, 2, 5, 10, 15 en 25 in w.c., plus bereiken van 0.1 in w.c. en 1 in w.c. De nauwkeurigheid is +/-1% van de volledige schaal op de meeste bereiken en +/-2% op de bereiken 0.1 in w.c., 1 in w.c. en alle bidirectionele bereiken."
+  },
+  {
+   "q": "Hoe moet een differentiaaldruktransmitter worden gemonteerd?",
+   "a": "Monteer hem op een verticaal oppervlak met de aansluitingen naar beneden, zodat vocht niet in de poorten of de kabelinvoer kan komen en het diafragma verticaal blijft zodat zwaartekracht er geen invloed op heeft. Bij kanaalmontage houd je de sonde weg van ventilatoren, hoeken, verwarmings- en koelregisters en andere apparatuur die de gemeten druk verstoort. Een correcte oriëntatie en locatie voorkomen veel schijnbare meetfouten."
+  },
+  {
+   "q": "Kan ik een twee draads transmitter op AC-voeding gebruiken?",
+   "a": "Nee. Twee draads units nemen 10-35 VDC en geven 4-20 mA; ze mogen niet op AC worden gebruikt. Drie draads units nemen 17-36 VDC of geïsoleerd 21.6-33 VAC en geven 0-10 V of 0-5 V. Controleer de voeding tegen de unit voordat je spanning aanlegt, en bevestig het uitgangstype dat het gebouwbeheersysteem verwacht zodat het signaal correct wordt geïnterpreteerd."
+  },
+  {
+   "q": "Hoe vaak moet een differentiaaldruktransmitter worden herkalibreerd?",
+   "a": "Jaarlijkse herkalibratie wordt aanbevolen. De stabiliteit is +/-1% van de volledige schaal per jaar, dus enige verandering in de loop van de tijd is normaal. Beide poorten naar de atmosfeer ontluchten en opnieuw op nul zetten is de routinematige veldcontrole. Nul en span worden ingesteld met digitale drukknoppen, en de fabriekskalibratie wordt hersteld door beide knoppen ongeveer 4 tot 5 seconden ingedrukt te houden. De unit is niet in het veld te onderhouden."
+  },
+  {
+   "q": "Hoe krijg ik een snelheidsmeting van een differentiaaldruktransmitter?",
+   "a": "Selecteer de vierkantsworteluitgang. Een vierkantsworteluitgang kan worden geselecteerd voor pitotbuizen en vergelijkbare debietsensoren; dat is wat een drukmeting omzet in een snelheidsmeting. De Series MS kan worden ingesteld om luchtsnelheid te rapporteren. Stel de uitgangsmodus in vóór inbedrijfstelling, zodat het gebouwbeheersysteem het verwachte signaal ontvangt en snelheid in plaats van druk weergeeft."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "vi",
+ "title": "Cảm biến LoRaWAN là gì? Các lớp, pin và những gì nó thực sự đo",
+ "metaTitle": "Cảm biến LoRaWAN là gì? Các lớp và pin | XINCA",
+ "description": "Điều gì khiến một cảm biến là LoRaWAN chứ không chỉ là không dây, các lớp thiết bị A, B và C khác nhau thế nào, và chu kỳ báo cáo ảnh hưởng đến tuổi thọ pin ra sao.",
+ "lede": "Cảm biến LoRaWAN là một thiết bị đầu cuối dùng pin, đo một đại lượng trong thế giới vật lý và gửi nó dưới dạng một gói dữ liệu nhỏ được mã hóa đến gateway. Phần vô tuyến chỉ là một nửa câu chuyện — lớp thiết bị, chu kỳ báo cáo và phương thức đưa vào vận hành quyết định liệu nó có hoạt động trong tòa nhà của bạn hay không.",
+ "sections": [
+  {
+   "h2": "Điều gì khiến một cảm biến là LoRaWAN",
+   "p": [
+    "Ba yếu tố: một bộ vô tuyến LoRa, một ngăn xếp giao thức LoRaWAN (join, mã hóa, bộ đếm khung, tốc độ dữ liệu thích ứng), và một định nghĩa payload mà application server hiểu được. Một thiết bị có bộ vô tuyến LoRa nhưng dùng giao thức độc quyền thì không phải là LoRaWAN, kể cả khi tài liệu tiếp thị ghi là LoRa.",
+    "Định nghĩa payload quan trọng hơn người mua thường nghĩ. Hai cảm biến từ hai nhà cung cấp đều có thể là LoRaWAN nhưng vẫn yêu cầu các bộ giải mã khác nhau tại server, đó là lý do việc chọn gateway thường ít hệ quả hơn việc chọn nền tảng."
+   ]
+  },
+  {
+   "h2": "Các lớp thiết bị: A, B và C",
+   "p": [
+    "Lớp A là mặc định và tiết kiệm năng lượng nhất. Thiết bị phát, sau đó lắng nghe trong thời gian ngắn tại hai cửa sổ đã lên lịch. Mọi thứ khác đều do thiết bị khởi tạo, nên các downlink phải chờ đến uplink tiếp theo.",
+    "Lớp B bổ sung các cửa sổ thu đã lên lịch được gateway phát beacon, mang lại độ trễ downlink có thể dự đoán được với một chi phí pin nhất định. Lớp C giữ bộ thu mở gần như liên tục — chỉ dành cho thiết bị dùng nguồn điện lưới, và là lựa chọn đúng khi bạn cần lệnh nhanh.",
+    "Hầu hết cảm biến trong tòa nhà là Lớp A. Nếu một thiết kế cần phản hồi lệnh dưới một phút, đó là một tín hiệu về thông số kỹ thuật: hoặc chấp nhận chu kỳ dài hơn, hoặc chuyển sang thiết bị dùng nguồn điện."
+   ]
+  },
+  {
+   "h2": "Những gì chúng đo",
+   "p": [
+    "Bộ cảm biến phổ biến trong tòa nhà gồm nhiệt độ và độ ẩm, CO₂, TVOC và PM2.5 cho chất lượng không khí trong nhà; trạng thái tiếp điểm cho cửa và cửa sổ; phát hiện rò rỉ; mức siêu âm hoặc radar cho bồn chứa và thùng rác; hiện diện và đếm người; dòng điện và điện áp cho giám sát năng lượng; độ ẩm đất và thời tiết cho khu vực ngoài trời.",
+    "Tốc độ lấy mẫu và tốc độ báo cáo là hai cài đặt riêng biệt. Một cảm biến có thể lấy mẫu mỗi phút mà vẫn báo cáo mỗi 15 phút, đó là cách nó bắt được một đỉnh tăng đột biến mà không phải trả chi phí thời gian không gian truyền cho mỗi mẫu."
+   ]
+  },
+  {
+   "h2": "Đưa vào vận hành là nơi dự án bị đình trệ",
+   "p": [
+    "Một cảm biến LoRaWAN phải được join, được gán chu kỳ báo cáo, và được ánh xạ tới một vị trí trong nền tảng. Trong một công trình lắp đặt 200 cảm biến, sự khác biệt giữa một thiết bị có cấu hình qua NFC hoặc Bluetooth và một thiết bị cần cáp serial được đo bằng ngày.",
+    "Kiểm tra ba điều trước khi đặt hàng: thiết bị có thể được cấu hình từ điện thoại không, nhà cung cấp có công bố bộ giải mã payload không, và các khóa có thể xuất được không để bạn không bị mắc kẹt nếu nền tảng thay đổi."
+   ]
+  },
+  {
+   "h2": "Tuổi thọ pin là một quyết định thiết kế, không phải một thông số sản phẩm",
+   "p": [
+    "Các con số tuổi thọ pin được công bố giả định một chu kỳ báo cáo. Giảm một nửa chu kỳ thì bạn gần như tăng gấp đôi năng lượng mỗi ngày; tăng spreading factor để có tầm xa tốt hơn thì mỗi bản tin tốn nhiều thời gian không gian truyền hơn. Con số trên datasheet là điểm khởi đầu, không phải lời hứa.",
+    "Đối với một tòa nhà, cách tiếp cận thực tế là cố định chu kỳ mà trường hợp sử dụng thực sự cần — 15 phút là phổ biến cho IAQ, 60 phút cho giám sát mức — sau đó tính toán pin từ đó, và coi bất kỳ cảm biến nào không đạt được năm năm ở chu kỳ đó như một hạng mục bảo trì có chi phí."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Cảm biến LoRaWAN có giống cảm biến LoRa không?",
+   "a": "Không. LoRa là điều chế vô tuyến; LoRaWAN là giao thức mạng nằm trên nó. Một thiết bị có thể dùng LoRa mà không nói LoRaWAN, và khi đó nó sẽ không join được vào một network server tiêu chuẩn."
+  },
+  {
+   "q": "Sự khác biệt giữa Lớp A, B và C là gì?",
+   "a": "Lớp A chỉ lắng nghe sau khi phát — công suất thấp nhất, nhiều cảm biến nhất. Lớp B bổ sung các cửa sổ thu có beacon để downlink có thể dự đoán được. Lớp C giữ bộ thu mở và dành cho thiết bị dùng nguồn điện lưới cần lệnh nhanh."
+  },
+  {
+   "q": "Cảm biến LoRaWAN nên báo cáo bao lâu một lần?",
+   "a": "Khớp chu kỳ với hệ quả của một sự kiện bị bỏ lỡ. IAQ và hiện diện thường dùng 5 đến 15 phút; mức, rò rỉ và chuỗi lạnh thường dùng 30 đến 60 phút với các cảnh báo kích hoạt theo ngưỡng ở giữa."
+  },
+  {
+   "q": "Tôi có cần một gateway cho mỗi loại cảm biến không?",
+   "a": "Không. Một gateway phục vụ tất cả cảm biến LoRaWAN trong tầm phủ bất kể nhà cung cấp, miễn là network server có thể giải mã payload của chúng. Các gateway riêng của nhà cung cấp chỉ chấp nhận cảm biến của chính họ làm mất đi ý nghĩa."
+  },
+  {
+   "q": "Cảm biến LoRaWAN có thể giao tiếp với BMS không?",
+   "a": "Có, một cách gián tiếp. Application server hoặc nền tảng xuất các giá trị qua BACnet, Modbus, MQTT hoặc một API, và BMS đọc chúng ở đó. Bản thân cảm biến không bao giờ nói BACnet."
+  },
+  {
+   "q": "Tôi nên kiểm tra gì trước khi mua 200 chiếc?",
+   "a": "Cấu hình qua điện thoại, bộ giải mã payload được công bố, khóa có thể xuất, tuổi thọ pin được nêu ở chu kỳ thực tế của bạn, và liệu cấp bảo vệ của vỏ có phù hợp với căn phòng nơi nó sẽ được lắp đặt hay không."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

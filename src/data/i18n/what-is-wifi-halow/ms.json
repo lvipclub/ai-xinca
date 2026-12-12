@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-wifi-halow",
+ "locale": "ms",
+ "title": "Apakah Itu Wi-Fi HaLow? 802.11ah untuk Bangunan yang Memerlukan IP dan Jarak",
+ "metaTitle": "Apakah Itu Wi-Fi HaLow? 802.11ah Dijelaskan | XINCA",
+ "description": "Wi-Fi HaLow menjalankan IP melalui radio sub-1 GHz: jarak lebih jauh daripada Wi-Fi biasa, lebih banyak lebar jalur daripada LoRaWAN. Di mana ia sesuai, dan di mana LoRaWAN masih unggul.",
+ "lede": "Wi-Fi HaLow ialah standard IEEE 802.11ah: rangkaian IP biasa dipindahkan ke spektrum sub-1 GHz supaya ia mencapai lebih jauh dan menggunakan kurang kuasa berbanding Wi-Fi 2.4 atau 5 GHz. Ia terletak di antara LoRaWAN dan Wi-Fi konvensional, dan kedudukan pertengahan itulah yang menyebabkan ia mengelirukan projek.",
+ "sections": [
+  {
+   "h2": "Apa yang sebenarnya diubah oleh 802.11ah",
+   "p": [
+    "Tiga perkara: frekuensi lebih rendah, saluran lebih sempit, dan skema penjimatan kuasa yang direka untuk peranti berkuasa bateri. Sub-1 GHz menembusi dinding lebih baik daripada 2.4 GHz, dan saluran sempit menumpukan belanjawan pautan, jadi peranti dapat mengekalkan sambungan pada jarak di mana Wi-Fi biasa terputus.",
+    "Kerana ia masih 802.11, peranti HaLow ialah hos IP. Tiada terjemahan protokol gateway, tiada penyahkod muatan — ia mendapat alamat dan bertutur TCP/IP seperti mana-mana klien lain."
+   ]
+  },
+  {
+   "h2": "Di mana ia mengatasi LoRaWAN",
+   "p": [
+    "Lebar jalur dan kependaman. LoRaWAN dibina untuk puluhan bait setiap beberapa minit; HaLow membawa kilobit dan boleh mengekalkan sesi. Ini menjadikannya berdaya maju untuk kamera, pengedaran firmware, suara atau mana-mana peranti yang perlu menghantar lebih daripada satu bacaan.",
+    "Ia juga menghapuskan satu lapisan. Dengan LoRaWAN anda memerlukan pelayan rangkaian dan penyahkod muatan; dengan HaLow peranti itu hanya berada di atas rangkaian."
+   ]
+  },
+  {
+   "h2": "Di mana LoRaWAN masih unggul",
+   "p": [
+    "Hayat bateri pada kitar tugas yang sangat rendah, dan kos setiap nod pada skala besar. Sensor yang melaporkan setiap 15 minit selama lima tahun dengan sel syiling ialah reka bentuk LoRaWAN; penjimatan kuasa HaLow memang baik tetapi tidak sebaik itu, dan radionya lebih mahal.",
+    "Untuk beribu-ribu sensor bateri kecil merentasi estet yang luas, LoRaWAN kekal sebagai seni bina yang lebih murah. HaLow masuk akal apabila bilangan peranti yang lebih kecil memerlukan lebar jalur sebenar."
+   ]
+  },
+  {
+   "h2": "Spektrum dan peraturan",
+   "p": [
+    "HaLow menggunakan jalur sub-1 GHz, dan frekuensi tepat, lebar saluran serta kuasa pemancaran yang dibenarkan berbeza mengikut negara. Di sesetengah pasaran lebar jalur yang tersedia adalah sempit, yang mengehadkan daya pemprosesan; di pasaran lain ia lebih longgar.",
+    "Ini menjadikan HaLow keputusan mengikut bidang kuasa, berbeza daripada Wi-Fi 2.4 GHz. Semak jalur dan kuasa yang dibenarkan bagi setiap negara yang anda masuki sebelum komited dengan sesuatu barisan produk."
+   ]
+  },
+  {
+   "h2": "Memilih antara ketiga-tiganya",
+   "p": [
+    "Jika peranti menghantar beberapa dozen bait setiap beberapa minit dan mesti beroperasi bertahun-tahun dengan bateri: LoRaWAN. Jika ia memerlukan IP, daya pemprosesan berterusan atau video dan boleh menerima kuasa sesalur atau bateri lebih besar: Wi-Fi HaLow. Jika ia tetap, berkuasa dan berdekatan: Wi-Fi biasa atau Ethernet.",
+    "Kesilapan ialah menganggapnya sebagai pesaing. Dalam satu bangunan ia sering wujud bersama: LoRaWAN untuk ratusan sensor kecil, HaLow atau Wi-Fi untuk kamera dan gateway."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Adakah Wi-Fi HaLow sama dengan LoRa?",
+   "a": "Tidak. LoRa ialah modulasi chirp proprietari yang digunakan oleh LoRaWAN; HaLow ialah pindaan IEEE 802.11 (802.11ah) yang menjalankan pembingkaian Wi-Fi standard dalam spektrum sub-1 GHz."
+  },
+  {
+   "q": "Sejauh mana jangkauan Wi-Fi HaLow?",
+   "a": "Kira-kira sepuluh kali jarak Wi-Fi 2.4 GHz di ruang terbuka, dan jauh lebih baik menembusi dinding, tetapi angka yang boleh digunakan bergantung pada kuasa pemancaran yang dibenarkan negara dan antena. Jalankan tinjauan tapak daripada memetik angka utama."
+  },
+  {
+   "q": "Bolehkah Wi-Fi HaLow membawa video?",
+   "a": "Boleh, pada resolusi dan kadar bingkai rendah. Ia mencukupi untuk kamera kelas loceng pintu atau pemantauan keadaan, bukan untuk strim pengawasan berbilang megapiksel."
+  },
+  {
+   "q": "Adakah peranti HaLow memerlukan gateway khas?",
+   "a": "Ia memerlukan titik akses 802.11ah, yang kebanyakan komputer riba dan telefon tidak ada. Titik akses itu kemudian bersambung ke rangkaian biasa anda melalui Ethernet — peranti itu sendiri ialah klien IP biasa."
+  },
+  {
+   "q": "Adakah Wi-Fi HaLow tersedia di setiap negara?",
+   "a": "Tidak. Peruntukan sub-1 GHz berbeza, dan sesetengah pasaran hanya membenarkan saluran sempit. Sahkan had jalur dan kuasa bagi setiap negara sasaran sebelum menetapkannya."
+  },
+  {
+   "q": "LoRaWAN atau HaLow untuk bangunan pintar?",
+   "a": "Kedua-duanya, biasanya. LoRaWAN untuk sensor bateri pada skala besar; HaLow di mana peranti memerlukan IP dan daya pemprosesan sebenar. Kedua-duanya menyelesaikan separuh bahagian berbeza bagi bangunan yang sama."
+  }
+ ],
+ "videoId": "9zHCphegkj0",
+ "videoTitle": "What is Wi-Fi Halow? | Explainer Video",
+ "videoDuration": "PT4M53S",
+ "videoUpload": "2024-03-26",
+ "updated": "2026-12-03",
+ "about": "Wi-Fi HaLow",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

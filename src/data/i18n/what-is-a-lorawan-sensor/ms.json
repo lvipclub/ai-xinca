@@ -1,0 +1,80 @@
+{
+ "slug": "what-is-a-lorawan-sensor",
+ "locale": "ms",
+ "title": "Apakah Itu Sensor LoRaWAN? Kelas, Bateri dan Apa Yang Sebenarnya Diukur",
+ "metaTitle": "Apakah Itu Sensor LoRaWAN? Kelas dan Bateri | XINCA",
+ "description": "Apa yang menjadikan sensor itu LoRaWAN dan bukan sekadar wayarles, bagaimana kelas peranti A, B dan C berbeza, dan bagaimana selang pelaporan mempengaruhi hayat bateri.",
+ "lede": "Sensor LoRaWAN ialah peranti hujung berkuasa bateri yang mengukur sesuatu dalam dunia fizikal dan menghantarnya sebagai muatan kecil yang disulitkan ke gateway. Radio hanyalah separuh daripada cerita — kelas peranti, selang pelaporan dan kaedah pentauliahan menentukan sama ada ia berfungsi dalam bangunan anda.",
+ "sections": [
+  {
+   "h2": "Apa yang menjadikan sensor itu LoRaWAN",
+   "p": [
+    "Tiga perkara: radio LoRa, tindanan protokol LoRaWAN (join, penyulitan, pembilang bingkai, kadar data adaptif), dan definisi muatan yang difahami oleh pelayan aplikasi. Peranti dengan radio LoRa tetapi protokol proprietari bukan LoRaWAN, walaupun pemasaran menyebut LoRa.",
+    "Definisi muatan lebih penting daripada jangkaan pembeli. Dua sensor daripada dua vendor boleh kedua-duanya LoRaWAN tetapi masih memerlukan penyahkod berbeza di pelayan, sebab itulah pilihan gateway biasanya kurang penting berbanding pilihan platform."
+   ]
+  },
+  {
+   "h2": "Kelas peranti: A, B dan C",
+   "p": [
+    "Kelas A ialah lalai dan paling cekap tenaga. Peranti menghantar, kemudian mendengar secara ringkas pada dua tetingkap berjadual. Segala-galanya dimulakan oleh peranti, jadi pautan bawah menunggu sehingga pautan atas seterusnya.",
+    "Kelas B menambah tetingkap terima berjadual yang dibeacon oleh gateway, yang memberikan kependaman pautan bawah yang boleh dijangka pada sedikit kos bateri. Kelas C membiarkan penerima terbuka hampir berterusan — peranti berkuasa sesalur sahaja, dan pilihan tepat apabila anda memerlukan arahan pantas.",
+    "Kebanyakan sensor bangunan ialah Kelas A. Jika reka bentuk memerlukan respons arahan dalam masa kurang seminit, itu adalah isyarat spesifikasi: sama ada terima selang yang lebih panjang atau beralih kepada peranti berkuasa."
+   ]
+  },
+  {
+   "h2": "Apa yang diukur",
+   "p": [
+    "Set bangunan biasa ialah suhu dan kelembapan, CO₂, TVOC dan PM2.5 untuk kualiti udara dalaman; keadaan sentuhan untuk pintu dan tingkap; pengesanan kebocoran; paras ultrasonik atau radar untuk tangki dan tong; penghunian dan pengiraan orang; arus dan voltan untuk pemantauan tenaga; kelembapan tanah dan cuaca untuk luaran.",
+    "Kadar pensampelan dan kadar pelaporan ialah tetapan berasingan. Sensor boleh menyampel setiap minit dan masih melapor setiap 15, iaitu cara ia menangkap lonjakan tanpa membayar kos masa udara untuk menghantar setiap sampel."
+   ]
+  },
+  {
+   "h2": "Pentauliahan ialah tempat projek tersekat",
+   "p": [
+    "Sensor LoRaWAN perlu di-join, diberi selang pelaporan, dan dipetakan ke lokasi dalam platform. Pada pemasangan 200 sensor, perbezaan antara peranti dengan penyediaan NFC atau Bluetooth dan peranti yang memerlukan kabel bersiri diukur dalam hari.",
+    "Semak tiga perkara sebelum membuat pesanan: bolehkah peranti disediakan dari telefon, adakah vendor menerbitkan penyahkod muatan, dan bolehkah kunci dieksport supaya anda tidak terkandas jika platform berubah."
+   ]
+  },
+  {
+   "h2": "Hayat bateri ialah keputusan reka bentuk, bukan spesifikasi produk",
+   "p": [
+    "Angka bateri yang diterbitkan menganggap selang pelaporan tertentu. Gandakan selang dan anda lebih kurang menggandakan tenaga sehari; naikkan faktor penyebaran untuk julat lebih baik dan setiap mesej menelan lebih banyak masa udara. Nombor dalam lembaran data ialah titik permulaan, bukan janji.",
+    "Untuk bangunan, pendekatan praktikal ialah menetapkan selang yang benar-benar diperlukan oleh kes penggunaan — 15 minit biasa untuk IAQ, 60 minit untuk pemantauan paras — kemudian saizkan bateri berdasarkan itu, dan anggap mana-mana sensor yang tidak dapat bertahan lima tahun pada selang itu sebagai item penyelenggaraan dengan kos."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Adakah sensor LoRaWAN sama dengan sensor LoRa?",
+   "a": "Tidak. LoRa ialah modulasi radio; LoRaWAN ialah protokol rangkaian di atasnya. Peranti boleh menggunakan LoRa tanpa bertutur LoRaWAN, dan kemudian ia tidak akan menyertai pelayan rangkaian standard."
+  },
+  {
+   "q": "Apakah perbezaan antara Kelas A, B dan C?",
+   "a": "Kelas A mendengar hanya selepas ia menghantar — kuasa paling rendah, kebanyakan sensor. Kelas B menambah tetingkap terima berbeacon untuk pautan bawah yang boleh dijangka. Kelas C membiarkan penerima terbuka dan adalah untuk peranti berkuasa sesalur yang memerlukan arahan pantas."
+  },
+  {
+   "q": "Berapa kerap sensor LoRaWAN perlu melapor?",
+   "a": "Padankan selang dengan akibat peristiwa yang terlepas. IAQ dan penghunian biasanya menggunakan 5 hingga 15 minit; paras, kebocoran dan rantaian sejuk sering menggunakan 30 hingga 60 minit dengan penggera tercetus ambang di antaranya."
+  },
+  {
+   "q": "Adakah saya perlu satu gateway bagi setiap jenis sensor?",
+   "a": "Tidak. Satu gateway melayani semua sensor LoRaWAN dalam julat tanpa mengira vendor, dengan syarat pelayan rangkaian dapat menyahkod muatan mereka. Gateway khusus vendor yang hanya menerima sensor mereka sendiri menggagalkan tujuan tersebut."
+  },
+  {
+   "q": "Bolehkah sensor LoRaWAN berkomunikasi dengan BMS?",
+   "a": "Ya, secara tidak langsung. Pelayan aplikasi atau platform mendedahkan nilai melalui BACnet, Modbus, MQTT atau API, dan BMS membacanya di sana. Sensor itu sendiri tidak pernah bertutur BACnet."
+  },
+  {
+   "q": "Apa yang perlu saya semak sebelum membeli 200 unit?",
+   "a": "Penyediaan berasaskan telefon, penyahkod muatan yang diterbitkan, kunci yang boleh dieksport, hayat bateri yang dinyatakan pada selang sebenar anda, dan sama ada penarafan kepungan sepadan dengan bilik yang akan dimasukinya."
+  }
+ ],
+ "videoId": "pzixVckbNHo",
+ "videoTitle": "What is a LoRaWAN Sensor?",
+ "videoDuration": "PT5M31S",
+ "videoUpload": "2023-12-28",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN sensors",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

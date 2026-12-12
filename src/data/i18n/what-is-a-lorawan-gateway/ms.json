@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "ms",
+ "title": "Apakah Itu Gateway LoRaWAN? Liputan, Kapasiti dan Penempatan",
+ "metaTitle": "Apakah Itu Gateway LoRaWAN? Liputan dan Kapasiti | XINCA",
+ "description": "Gateway LoRaWAN ialah jambatan radio-ke-IP, bukan pengawal. Apa fungsinya, berapa banyak nod yang boleh ditampung, backhaul mana yang perlu dipilih dan di mana ia perlu dipasang.",
+ "lede": "Gateway LoRaWAN menerima paket LoRa daripada penderia dan memajukannya ke pelayan rangkaian melalui IP. Ia tidak menyahkod nilai penderia anda, ia tidak menyimpan sejarah dan ia bukan pengawal — memahami pembahagian tugas itu ialah perbezaan antara rangkaian yang berfungsi dan tiket sokongan.",
+ "sections": [
+  {
+   "h2": "Jambatan, bukan otak",
+   "p": [
+    "Gateway menjalankan packet forwarder. Ia mendengar pada saluran LoRa, membalut setiap bingkai yang diterima dalam mesej UDP atau MQTT dan menghantarnya ke hulu. Semua kecerdasan — pengesahan peranti, penghapusan pendua, kadar data adaptif, penjadualan pautan bawah — terletak pada pelayan rangkaian.",
+    "Itulah sebabnya satu gateway boleh melayani penderia daripada beberapa vendor serentak, dan sebabnya menukar gateway tidak memerlukan penyediaan semula penderia. Jika vendor memberitahu anda gateway mereka diperlukan untuk penderia mereka, tanyakan apa yang berlaku pada format paket apabila anda menukar gateway."
+   ]
+  },
+  {
+   "h2": "Liputan: apa maksud angka pada kotak",
+   "p": [
+    "Angka julat dalam lembaran data menganggap garis pandang. Dalam sesebuah bangunan, soalan yang berguna ialah berapa banyak tingkat dan berapa banyak konkrit antara penderia dan antena. Gateway dalam almari riser akan berprestasi lebih rendah daripada gateway yang dipasang tinggi di siling koridor, walaupun dengan perkakasan yang sama.",
+    "Untuk plat lantai komersial biasa, satu gateway dalaman bagi setiap dua hingga empat tingkat ialah titik permulaan yang realistik, disahkan melalui tinjauan tapak dengan nod ujian dan bukan melalui pengiraan semata-mata."
+   ]
+  },
+  {
+   "h2": "Kapasiti ialah masa udara, bukan bilangan nod",
+   "p": [
+    "Vendor menyebut ribuan nod setiap gateway. Angka itu menganggap setiap nod menghantar dengan jarang dan singkat. Seratus penderia yang melapor setiap 30 saat akan menyesakkan gateway yang sebenarnya boleh membawa seribu penderia yang melapor setiap jam.",
+    "Peraturan kitaran tugas dalam jalur tanpa lesen juga mengehadkan kekerapan peranti boleh menghantar. Apabila reka bentuk terasa ketat, semak jumlah masa udara sebelum membeli gateway kedua — selalunya selang pelaporan ialah punca sebenar."
+   ]
+  },
+  {
+   "h2": "Backhaul, kuasa dan selongsong",
+   "p": [
+    "Gateway dalaman biasanya menggunakan PoE dengan backhaul Ethernet. Gateway luaran ialah IP67 dan mungkin menawarkan Ethernet, 4G atau kedua-duanya, yang penting di atas bumbung, di tempat letak kereta dan di tapak tanpa titik data.",
+    "Jika gateway memerlukan 4G, anggap itu sebagai langganan berasingan dan mod kegagalan berasingan: gateway yang kehilangan backhaul selular kelihatan sama seperti gateway tanpa penderia dalam julat sehingga anda menyemak status pautan atas."
+   ]
+  },
+  {
+   "h2": "Gateway, penghala, pelayan rangkaian",
+   "p": [
+    "Gateway LoRaWAN bukan penghala selular, dan penghala bukan gateway. Banyak tapak memerlukan kedua-duanya: gateway untuk mendengar penderia, dan penghala untuk menghantar trafik itu ke internet apabila tiada talian tetap.",
+    "Gateway juga bukan pelayan rangkaian. Jika anda hos sendiri, anda menjalankan pelayan itu sendiri; jika anda menggunakan platform vendor, pelayan itu milik mereka. Gateway ialah bahagian yang boleh ditukar ganti di tengah-tengah."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Berapa banyak penderia boleh dikendalikan oleh satu gateway LoRaWAN?",
+   "a": "Vendor menyebut ribuan, tetapi had sebenar ialah jumlah masa udara. Seribu penderia yang melapor setiap jam adalah selesa; seratus yang melapor setiap 30 saat tidak. Saiz berdasarkan masa udara, bukan pada bilangan nod utama."
+  },
+  {
+   "q": "Adakah saya perlu gateway daripada jenama yang sama dengan penderia saya?",
+   "a": "Tidak. Gateway LoRaWAN memajukan mana-mana bingkai LoRaWAN yang didengarnya. Yang mesti sepadan ialah penyahkod muatan di pelayan rangkaian, yang merupakan urusan platform dan bukan urusan gateway."
+  },
+  {
+   "q": "Di mana gateway perlu dipasang di dalam bangunan?",
+   "a": "Tinggi, di tengah dan jauh daripada logam — siling koridor atau dinding tinggi lebih baik daripada almari riser. Ketinggian antena dan halangan lebih penting daripada julat yang dinyatakan oleh gateway."
+  },
+  {
+   "q": "Gateway dalaman atau luaran?",
+   "a": "Dalaman untuk plat lantai dan bilik loji; IP67 luaran apabila kawasan liputan merangkumi bumbung, tempat letak kereta, laman atau tapak terpencil. Unit luaran biasanya lebih mahal dan memerlukan perlindungan lonjakan serta kit pelekap."
+  },
+  {
+   "q": "Bolehkah gateway berfungsi tanpa internet?",
+   "a": "Ia boleh terus menerima bingkai, tetapi tiada apa-apa yang sampai ke pelayan aplikasi, jadi tiada data disimpan atau diisytiharkan sebagai penggera. Jika tapak tiada talian tetap, pilih gateway dengan backhaul 4G dan pantau pautan atas."
+  },
+  {
+   "q": "Berapa banyak gateway yang diperlukan oleh sesebuah bangunan?",
+   "a": "Mulakan dengan satu bagi setiap dua hingga empat tingkat untuk pemasangan komersial biasa, kemudian jalankan tinjauan. Konkrit padat, loji bawah tanah dan teras lif masing-masing meningkatkan bilangan itu."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

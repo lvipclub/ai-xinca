@@ -1,0 +1,79 @@
+{
+ "slug": "what-is-a-lorawan-gateway",
+ "locale": "ro",
+ "title": "Ce este un gateway LoRaWAN? Acoperire, capacitate și amplasare",
+ "metaTitle": "Ce este un gateway LoRaWAN? Acoperire și capacitate | XINCA",
+ "description": "Un gateway LoRaWAN este o punte radio-IP, nu un controller. Ce face, câte noduri suportă, ce backhaul să alegi și unde să îl montezi.",
+ "lede": "Un gateway LoRaWAN recepționează pachete LoRa de la senzori și le transmite către un server de rețea prin IP. Nu decodează valorile senzorilor, nu stochează istoric și nu este un controller — înțelegerea acestei diviziuni a responsabilităților face diferența între o rețea funcțională și un tichet de suport.",
+ "sections": [
+  {
+   "h2": "O punte, nu un creier",
+   "p": [
+    "Gateway-ul rulează un packet forwarder. Ascultă pe canalele LoRa, împachetează fiecare cadru recepționat într-un mesaj UDP sau MQTT și îl trimite în amonte. Toată inteligența — autentificarea dispozitivelor, eliminarea duplicatelor, adaptive data rate, programarea downlink-urilor — se află în serverul de rețea.",
+    "De aceea un singur gateway poate deservi senzori de la mai mulți furnizori simultan și de aceea înlocuirea unui gateway nu necesită reprovisionarea senzorilor. Dacă un furnizor îți spune că gateway-ul său este obligatoriu pentru senzorii săi, întreabă ce se întâmplă cu formatul pachetelor când schimbi gateway-ul."
+   ]
+  },
+  {
+   "h2": "Acoperire: ce înseamnă cifra de pe cutie",
+   "p": [
+    "Valorile de acoperire din fișele tehnice presupun vizibilitate directă. Într-o clădire, întrebarea utilă este câte etaje și cât beton se află între senzor și antenă. Un gateway într-un dulap de coloană va avea performanțe inferioare față de un gateway montat sus, în tavanul unui coridor, chiar și cu hardware identic.",
+    "Pentru un etaj comercial tipic, un gateway interior la două până la patru etaje este un punct de plecare realist, confirmat printr-un studiu de amplasament cu un nod de test, nu doar prin calcul."
+   ]
+  },
+  {
+   "h2": "Capacitatea este timp de emisie, nu număr de noduri",
+   "p": [
+    "Furnizorii citează mii de noduri per gateway. Această cifră presupune că fiecare nod transmite rar și scurt. O sută de senzori care raportează la fiecare 30 de secunde vor satura un gateway care ar putea transporta fără probleme o mie care raportează orar.",
+    "Regulile de duty cycle din benzile neautorizate limitează, de asemenea, cât de des poate transmite un dispozitiv. Când un proiect pare strâns, verifică timpul de emisie agregat înainte de a cumpăra un al doilea gateway — adesea intervalul de raportare este adevărata cauză."
+   ]
+  },
+  {
+   "h2": "Backhaul, alimentare și carcasă",
+   "p": [
+    "Gateway-urile interioare folosesc de obicei PoE cu backhaul Ethernet. Gateway-urile exterioare sunt IP67 și pot oferi Ethernet, 4G sau ambele, ceea ce contează pe acoperișuri, în parcări și pe amplasamente fără punct de date.",
+    "Dacă gateway-ul necesită 4G, tratează acest lucru ca un abonament separat și un mod de defectare separat: un gateway care pierde backhaul-ul celular arată exact ca un gateway fără senzori în rază, până când verifici starea uplink-ului."
+   ]
+  },
+  {
+   "h2": "Gateway, router, server de rețea",
+   "p": [
+    "Un gateway LoRaWAN nu este un router celular, iar un router nu este un gateway. Multe amplasamente au nevoie de ambele: un gateway pentru a recepționa senzorii și un router pentru a duce traficul respectiv pe internet când nu există linie fixă.",
+    "Nici gateway-ul nu este serverul de rețea. Dacă îl găzduiești singur, rulezi serverul pe cont propriu; dacă folosești o platformă de la un furnizor, serverul este al lor. Gateway-ul este partea interschimbabilă din mijloc."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Câți senzori poate gestiona un singur gateway LoRaWAN?",
+   "a": "Furnizorii citează mii, dar limita reală este timpul de emisie agregat. O mie de senzori care raportează orar este confortabil; o sută care raportează la fiecare 30 de secunde nu este. Dimensionează după timpul de emisie, nu după numărul de noduri din titlu."
+  },
+  {
+   "q": "Am nevoie de un gateway de aceeași marcă cu senzorii mei?",
+   "a": "Nu. Un gateway LoRaWAN transmite mai departe orice cadru LoRaWAN pe care îl recepționează. Ceea ce trebuie să corespundă este decodorul de payload de la serverul de rețea, ceea ce ține de platformă, nu de gateway."
+  },
+  {
+   "q": "Unde ar trebui montat un gateway în interior?",
+   "a": "Sus, central și ferit de metal — tavanul unui coridor sau un perete înalt sunt mai bune decât un dulap de coloană. Înălțimea antenei și obstacolele contează mai mult decât raza declarată a gateway-ului."
+  },
+  {
+   "q": "Gateway interior sau exterior?",
+   "a": "Interior pentru etaje și camere tehnice; exterior IP67 când zona de acoperire include acoperișuri, parcări, curți sau amplasamente îndepărtate. Unitățile exterioare costă de obicei mai mult și necesită protecție la supratensiune și un kit de montaj."
+  },
+  {
+   "q": "Poate un gateway funcționa fără internet?",
+   "a": "Poate continua să recepționeze cadre, dar nimic nu ajunge la serverul de aplicație, deci nu se stochează și nu se alarmează nimic. Dacă amplasamentul nu are linie fixă, alege un gateway cu backhaul 4G și monitorizează uplink-ul."
+  },
+  {
+   "q": "Câte gateway-uri are nevoie o clădire?",
+   "a": "Începe cu unul la două până la patru etaje pentru un amenajare comercială tipică, apoi fă studiul de amplasament. Betonul dens, camera tehnică de la subsol și nucleele de lifturi cresc fiecare numărul necesar."
+  }
+ ],
+ "videoId": "Hk7r9wwcjpg",
+ "videoTitle": "What is a LoRaWAN Gateway?",
+ "videoDuration": "PT7M0S",
+ "videoUpload": "2024-01-23",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN gateways",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

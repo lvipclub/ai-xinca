@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "ms",
+ "title": "Cara Memilih Pemancar Tekanan Berbeza",
+ "metaTitle": "Cara Memilih Pemancar Tekanan Berbeza | XINCA",
+ "description": "Cara memilih dan memasang pemancar tekanan berbeza: pemilihan julat, pemasangan, pendawaian dan hanyutan untuk bacaan jangka panjang yang boleh dipercayai.",
+ "lede": "Pemancar tekanan berbeza hanya berguna jika bacaannya kekal boleh dipercayai selepas pemasangan. Julat, pemasangan, pendawaian dan hanyutan semuanya mempengaruhi ketepatan jangka panjang. Panduan ini menerangkan cara memilih dan memasang pemancar Series MS Magnesense supaya jurutera perkhidmatan bangunan dan kontraktor mendapat ukuran yang boleh dipercayai selama bertahun-tahun.",
+ "sections": [
+  {
+   "h2": "Apa yang Diukur oleh Pemancar Tekanan Berbeza",
+   "p": [
+    "Series MS Magnesense mengukur tekanan berbeza bagi udara dan gas serasi yang tidak mudah terbakar. Ia juga boleh ditetapkan untuk melaporkan halaju udara, yang menjadikannya berguna untuk pengesahan aliran serta pemantauan tekanan. Ukuran ialah perbezaan antara dua port tekanan, jadi kedua-dua bahagian tinggi dan rendah mesti disambungkan dengan betul supaya bacaan bermakna. Sambungan proses ialah tiub ID 3/16 inci. Perumah ialah NEMA 4X (IP66), jadi unit boleh dipasang di kawasan yang mungkin dibasuh atau terdedah kepada habuk dan kelembapan. Memahami apa yang sebenarnya dibandingkan oleh peranti ialah langkah pertama ke arah bacaan yang boleh dipercayai."
+   ]
+  },
+  {
+   "h2": "Memilih Julat yang Betul",
+   "p": [
+    "Pemilihan julat menentukan kedua-dua resolusi dan ketepatan. Series MS menawarkan julat 0.25, 0.5, 2, 5, 10, 15 dan 25 in w.c., serta julat 0.1 in w.c. dan 1 in w.c. Ketepatan ialah +/-1% daripada skala penuh pada julat 0.25, 0.5, 2, 5, 10, 15 dan 25 in w.c., dan +/-2% pada julat 0.1 in w.c. dan 1 in w.c. serta pada semua julat dua hala. Pilih julat di mana tekanan operasi normal berada di bahagian atas rentang, kerana ketepatan dinyatakan sebagai peratusan skala penuh. Unit yang bersaiz jauh melebihi tekanan sebenar akan mempunyai ralat mutlak yang lebih besar. Tekanan operasi maksimum ialah 1 psi, dengan kadar pecah 10 psi."
+   ]
+  },
+  {
+   "h2": "Pemasangan untuk Bacaan yang Stabil",
+   "p": [
+    "Pasang pemancar pada permukaan menegak dengan sambungan menghala ke bawah. Orientasi ini menghalang kelembapan daripada memasuki port atau laluan kabel, dan memastikan diafragma menegak supaya graviti tidak mempengaruhinya. Semasa pemasangan di saluran, jauhkan probe daripada kipas, sudut, gegelung pemanasan dan penyejukan serta peralatan lain yang mengganggu tekanan yang diukur. Gangguan tersebut mencipta gelora dan perbezaan palsu yang tidak dapat diperbetulkan oleh sebarang penentukuran. Perumah ialah NEMA 4X (IP66), tetapi penarafan itu menganggap unit dipasang dengan betul. Lokasi pemasangan yang lemah ialah salah satu sebab paling biasa pemancar kelihatan hanyut atau membaca dengan tidak betul."
+   ]
+  },
+  {
+   "h2": "Mendawai Pemancar dengan Betul",
+   "p": [
+    "Pendawaian bergantung pada unit yang dipilih. Unit dua wayar mengambil 10-35 VDC dan mengeluarkan 4-20 mA; ia tidak boleh digunakan pada AC. Unit tiga wayar mengambil 17-36 VDC atau 21.6-33 VAC terasing dan mengeluarkan 0-10 V atau 0-5 V. Sahkan bekalan sepadan dengan unit sebelum menggunakan kuasa, dan pastikan laluan kabel menghala ke bawah sebagai sebahagian daripada orientasi pemasangan. Jenis output juga mempengaruhi cara isyarat ditafsirkan oleh sistem pengurusan bangunan. Output punca kuasa dua boleh dipilih untuk tiub pitot dan penderia aliran yang serupa; inilah yang menukar bacaan tekanan kepada bacaan halaju. Tetapkan mod output sebelum pentauliahan supaya BAS menerima isyarat yang dijangka."
+   ]
+  },
+  {
+   "h2": "Menjaga Ketepatan Bacaan Sepanjang Tahun",
+   "p": [
+    "Kestabilan ialah +/-1% daripada skala penuh setahun, jadi sedikit perubahan lama-kelamaan adalah normal. Penentukuran semula tahunan disyorkan. Melepaskan kedua-dua port ke atmosfera dan menetapkan semula sifar ialah pemeriksaan lapangan rutin. Sifar dan rentang ditetapkan dengan butang tekan digital, dan penentukuran kilang dipulihkan dengan menahan kedua-dua butang selama kira-kira 4 hingga 5 saat. Masa tindak balas ialah pemalar masa 0.5 hingga 15 saat yang boleh dilaraskan di lapangan, memberikan tindak balas 95% selama 1.5 hingga 45 saat; pemalar masa yang lebih panjang melicinkan bacaan yang bising tetapi melambatkan tindak balas terhadap perubahan sebenar. Unit ini tidak boleh diservis di lapangan, jadi jika pemeriksaan menunjukkan kerosakan melebihi penetapan sifar, penggantian ialah jalan praktikal."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Apa yang diukur oleh pemancar tekanan berbeza?",
+   "a": "Ia mengukur perbezaan antara dua port tekanan. Series MS Magnesense mengukur tekanan berbeza bagi udara dan gas serasi yang tidak mudah terbakar, dan ia boleh ditetapkan untuk melaporkan halaju udara. Kedua-dua port mesti disambungkan dengan betul supaya bacaan bermakna. Sambungan proses ialah tiub ID 3/16 inci, dan perumah ialah NEMA 4X (IP66)."
+  },
+  {
+   "q": "Bagaimana saya memilih julat untuk pemancar tekanan berbeza?",
+   "a": "Pilih julat di mana tekanan operasi normal berada di bahagian atas rentang, kerana ketepatan ialah peratusan skala penuh. Series MS menawarkan julat 0.25, 0.5, 2, 5, 10, 15 dan 25 in w.c., serta julat 0.1 in w.c. dan 1 in w.c. Ketepatan ialah +/-1% daripada skala penuh pada kebanyakan julat dan +/-2% pada julat 0.1 in w.c., 1 in w.c. dan semua julat dua hala."
+  },
+  {
+   "q": "Bagaimana pemancar tekanan berbeza harus dipasang?",
+   "a": "Pasang pada permukaan menegak dengan sambungan menghala ke bawah supaya kelembapan tidak dapat memasuki port atau laluan kabel, dan supaya diafragma kekal menegak dan graviti tidak mempengaruhinya. Semasa pemasangan di saluran, jauhkan probe daripada kipas, sudut, gegelung pemanasan dan penyejukan serta peralatan lain yang mengganggu tekanan yang diukur. Orientasi dan lokasi yang betul menghalang banyak kerosakan bacaan yang ketara."
+  },
+  {
+   "q": "Bolehkah saya menggunakan pemancar dua wayar pada kuasa AC?",
+   "a": "Tidak. Unit dua wayar mengambil 10-35 VDC dan mengeluarkan 4-20 mA; ia tidak boleh digunakan pada AC. Unit tiga wayar mengambil 17-36 VDC atau 21.6-33 VAC terasing dan mengeluarkan 0-10 V atau 0-5 V. Semak bekalan terhadap unit sebelum menggunakan kuasa, dan sahkan jenis output yang dijangka oleh sistem pengurusan bangunan supaya isyarat ditafsirkan dengan betul."
+  },
+  {
+   "q": "Berapa kerap pemancar tekanan berbeza perlu ditentukur semula?",
+   "a": "Penentukuran semula tahunan disyorkan. Kestabilan ialah +/-1% daripada skala penuh setahun, jadi sedikit perubahan lama-kelamaan adalah normal. Melepaskan kedua-dua port ke atmosfera dan menetapkan semula sifar ialah pemeriksaan lapangan rutin. Sifar dan rentang ditetapkan dengan butang tekan digital, dan penentukuran kilang dipulihkan dengan menahan kedua-dua butang selama kira-kira 4 hingga 5 saat. Unit ini tidak boleh diservis di lapangan."
+  },
+  {
+   "q": "Bagaimana saya mendapatkan bacaan halaju daripada pemancar tekanan berbeza?",
+   "a": "Pilih output punca kuasa dua. Output punca kuasa dua boleh dipilih untuk tiub pitot dan penderia aliran yang serupa; inilah yang menukar bacaan tekanan kepada bacaan halaju. Series MS boleh ditetapkan untuk melaporkan halaju udara. Tetapkan mod output sebelum pentauliahan supaya sistem pengurusan bangunan menerima isyarat yang dijangka dan memaparkan halaju dan bukan tekanan."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

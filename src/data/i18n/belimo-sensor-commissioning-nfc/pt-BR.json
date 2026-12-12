@@ -1,0 +1,86 @@
+{
+ "slug": "belimo-sensor-commissioning-nfc",
+ "locale": "pt-BR",
+ "title": "Sensores Inteligentes Belimo: Comissionamento via NFC Explicado",
+ "metaTitle": "Comissionamento NFC dos Sensores Belimo | XINCA",
+ "description": "Como os sensores de ambiente Belimo usam NFC e o app Assistant 2 para comissionamento, o que o LED de status significa e quais configurações definir antes de energizar.",
+ "lede": "Comissionar sensores de ambiente em campo consome um tempo que você raramente tem. Chaves DIP, sequências de energização e visitas repetidas somam-se rapidamente. Os sensores de ambiente atuais da Belimo transferem esse trabalho para o NFC e o app Assistant 2, permitindo que as configurações sejam gravadas antes de o dispositivo ser energizado — e verificadas antes de você deixar o pavimento.",
+ "sections": [
+  {
+   "h2": "O que é o comissionamento via NFC nos sensores inteligentes Belimo",
+   "p": [
+    "Os sensores de ambiente Belimo são comissionados via NFC usando o app Belimo Assistant 2 em vez de chaves DIP. A diferença prática é que as configurações podem ser gravadas no sensor antes de o dispositivo ser energizado. Você aproxima um celular do sensor, o app lê ou grava a configuração, e o dispositivo mantém essa configuração até ser energizado em campo. Como não há chaves físicas para ajustar, não existe ambiguidade de posição de chave a verificar nem tampa a remover apenas para alterar um parâmetro. O mesmo app também orienta a calibração manual do ponto zero nos modelos que a suportam, de modo que configuração e calibração ficam em uma única ferramenta em vez de divididas entre hardware e software."
+   ]
+  },
+  {
+   "h2": "Por que isso importa: menos tempo em campo e menos visitas de retorno",
+   "p": [
+    "O tempo de comissionamento em um pavimento geralmente se perde em sequências, não nos próprios sensores. Com chaves DIP, o dispositivo geralmente precisa estar energizado e acessível antes de você poder configurá-lo, e qualquer alteração exige voltar ao dispositivo. O comissionamento via NFC muda a ordem do trabalho: as configurações podem ser gravadas antes de o sensor ser energizado, então a configuração pode ocorrer antes ou durante a instalação, em vez de após a energização. Isso reduz o número de deslocamentos até um forro ou um shaft e permite confirmar a configuração de um sensor pelo app em vez de interpretar posições de chaves. Para empreiteiras que entregam pavimentos em etapas, a capacidade de pré-configurar dispositivos fora do forro é o principal ganho de tempo."
+   ]
+  },
+  {
+   "h2": "Como funciona: app, NFC e o LED de status",
+   "p": [
+    "Você configura o sensor com o app Belimo Assistant 2 via NFC. O app grava as configurações, e o LED de status no dispositivo indica em que estado ele está: verde significa operacional, piscando significa um aviso, e apagado significa ou um problema de fiação ou de alimentação, ou que o LED foi desativado. Esse último ponto importa durante o troubleshooting — um LED apagado não é automaticamente uma falha. Nos modelos que autocalibram o ponto zero a cada 12 horas, a rotina leva cerca de 15 segundos, então uma breve mudança de comportamento nessa janela é esperada, e não um defeito. A calibração manual do ponto zero é orientada no app quando você precisa fazê-la deliberadamente."
+   ]
+  },
+  {
+   "h2": "O que acertar em campo antes de energizar o sensor",
+   "p": [
+    "Defina suas configurações antes de o dispositivo ser energizado, porque essa é a vantagem que o NFC oferece. Confirme a faixa e a configuração de saída de que você precisa e, na plataforma atual de sensores de pressão diferencial de ar, observe que as faixas são livremente escaláveis, a vazão volumétrica é calculada e as saídas analógicas são configuráveis em passos de 1 V e 1 mA. Confirme o protocolo de barramento — os sensores da nova plataforma suportam BACnet MS/TP, Modbus RTU e Belimo MP-Bus — para que o dispositivo corresponda à rede à qual se conectará. Decida se o NFC deve ser permanentemente desativado para um edifício com requisitos de segurança; o app confirma repetidamente porque a desativação é irreversível. Por fim, planeje a janela de autocalibração nos modelos que zeram a cada 12 horas."
+   ]
+  },
+  {
+   "h2": "Quando não usar o comissionamento via NFC",
+   "p": [
+    "Há casos em que o comissionamento via NFC não é a escolha certa. Se o edifício tem requisitos de segurança, o NFC pode ser permanentemente desativado — e, como essa ação é irreversível e o app confirma repetidamente, é uma decisão a tomar deliberadamente na etapa de configuração, não algo a reverter depois. Se o NFC for desativado, planeje como o dispositivo será configurado e mantido sem ele. Também trate o LED de status com cuidado: como apagado pode significar que o LED foi desativado em vez de uma falha, não confie apenas em um LED apagado como diagnóstico. E, onde um modelo autocalibra seu ponto zero a cada 12 horas por cerca de 15 segundos, programe as verificações para que essa rotina não seja mal interpretada como instabilidade."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Os sensores de ambiente Belimo podem ser configurados antes de serem energizados?",
+   "a": "Sim. Os sensores de ambiente Belimo são comissionados via NFC com o app Belimo Assistant 2 em vez de chaves DIP, e as configurações podem ser gravadas antes de o dispositivo ser energizado. Isso permite configurar os sensores antes ou durante a instalação, em vez de esperar até que sejam energizados, o que reduz deslocamentos até forros ou shafts e permite confirmar a configuração no app."
+  },
+  {
+   "q": "O que significa o LED de status em um sensor Belimo?",
+   "a": "O LED de status mostra o estado do dispositivo: verde significa operacional, piscando significa um aviso, e apagado significa ou um problema de fiação ou de alimentação, ou que o LED foi desativado. Como apagado pode significar que o LED foi deliberadamente desativado, um LED apagado não é por si só prova de falha — verifique alimentação e fiação antes de presumir que o sensor falhou."
+  },
+  {
+   "q": "O NFC pode ser desligado nos sensores Belimo?",
+   "a": "Sim. O NFC pode ser permanentemente desativado para edifícios com requisitos de segurança. O app Belimo Assistant 2 confirma repetidamente antes de fazê-lo porque a desativação é irreversível. Trate isso como uma decisão da etapa de configuração: uma vez que o NFC está desligado, você precisa de outro plano para configurar e manter esse dispositivo, então confirme o requisito antes de desativá-lo."
+  },
+  {
+   "q": "Com que frequência os sensores Belimo autocalibram o ponto zero?",
+   "a": "Alguns modelos autocalibram o ponto zero a cada 12 horas, e a rotina leva cerca de 15 segundos. Uma breve mudança de comportamento nessa janela é esperada. A calibração manual do ponto zero também está disponível e é orientada no app Belimo Assistant 2, para que você possa realizá-la deliberadamente quando necessário, em vez de esperar pela rotina automática."
+  },
+  {
+   "q": "Quais protocolos os sensores da nova plataforma Belimo suportam?",
+   "a": "Os sensores da nova plataforma suportam BACnet MS/TP, Modbus RTU e Belimo MP-Bus. Confirme o protocolo de que você precisa antes de energizar o sensor, para que o dispositivo corresponda à rede à qual se conectará. Na plataforma atual de sensores de pressão diferencial de ar, as faixas são livremente escaláveis, a vazão volumétrica é calculada e as saídas analógicas são configuráveis em passos de 1 V e 1 mA."
+  },
+  {
+   "q": "O que devo decidir antes de energizar um sensor Belimo?",
+   "a": "Defina a faixa e a configuração de saída, o protocolo de barramento (BACnet MS/TP, Modbus RTU ou Belimo MP-Bus) e se o NFC deve ser permanentemente desativado para um edifício com requisitos de segurança — lembrando que a desativação é irreversível e o app confirma repetidamente. Planeje também em torno da janela de autocalibração nos modelos que zeram a cada 12 horas por cerca de 15 segundos."
+  }
+ ],
+ "videoId": "KMI-Wb-B6Cc",
+ "videoTitle": "Webinar: How Belimo's Smart Sensors Revolutionize Installation and Building Control",
+ "videoDuration": "PT54M08S",
+ "videoUpload": "2025-12-12",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo sensors product documentation",
+   "url": "https://www.belimo.com/us/en_US/products/sensors",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "Belimo Assistant 2 app documentation",
+   "url": "https://www.belimo.com/us/en_US/products/software",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Belimo sensors and NFC commissioning",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

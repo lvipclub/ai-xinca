@@ -1,0 +1,382 @@
+{
+ "ar": {
+  "label": "العربية",
+  "lang": "ar",
+  "dir": "rtl",
+  "name": "Arabic",
+  "ui": {
+   "productsHeading": "منتجات لهذا الموضوع",
+   "productsNote": "الأسعار بالدولار الهونغ كونغي من shop.xinca.com. تظهر عملتك المحلية والتوفر عند الدفع.",
+   "viewProduct": "عرض المنتج",
+   "faqHeading": "الأسئلة الشائعة",
+   "sourceNote": "الفيديو المصدر: {video} من Milesight IoT. ملاحظات تحريرية وتقنية من XINCA. آخر تحديث {date}.",
+   "ctaTitle": "هل تخطط لتطبيق LoRaWAN في مبنى؟",
+   "ctaBody": "اسأل Lady Havi — مساعدة XINCA — عن عدد البوابات أو فترات أخذ القراءات من المستشعرات أو كيفية تكامل هذه الأجهزة مع نظام إدارة المباني BMS لديك.",
+   "ctaLink": "اطرح سؤالاً",
+   "sourcesHeading": "المصادر",
+   "sourcesNote": "الأرقام الواردة في هذا المقال مستمدة من هذه الوثائق.",
+   "relatedHeading": "قراءات ذات صلة"
+  }
+ },
+ "de": {
+  "label": "Deutsch",
+  "lang": "de",
+  "name": "German",
+  "ui": {
+   "productsHeading": "Produkte zu diesem Thema",
+   "productsNote": "Preise in HKD von shop.xinca.com. Ihre Währung und Verfügbarkeit werden an der Kasse angezeigt.",
+   "viewProduct": "Produkt ansehen",
+   "faqHeading": "Häufig gestellte Fragen",
+   "sourceNote": "Quellvideo: {video} von Milesight IoT. Redaktionelle und technische Hinweise von XINCA. Aktualisiert am {date}.",
+   "ctaTitle": "Planen Sie LoRaWAN für ein Gebäude?",
+   "ctaBody": "Fragen Sie Lady Havi — die Assistentin von XINCA — nach der Anzahl der Gateways, den Sensorintervallen oder der Integration dieser Geräte in Ihr GLT-System.",
+   "ctaLink": "Eine Frage stellen",
+   "sourcesHeading": "Quellen",
+   "sourcesNote": "Die in diesem Artikel zitierten Zahlen stammen aus diesen Dokumenten.",
+   "relatedHeading": "Verwandte Lektüre"
+  }
+ },
+ "en": {
+  "label": "EN",
+  "lang": "en",
+  "name": "English",
+  "ui": {
+   "productsHeading": "Products for this topic",
+   "productsNote": "Prices in HKD from shop.xinca.com. Your local currency and stock are shown at checkout.",
+   "viewProduct": "View product",
+   "faqHeading": "Frequently asked questions",
+   "sourceNote": "Source video: {video} by Milesight IoT. Editorial and technical notes by XINCA. Updated {date}.",
+   "ctaTitle": "Specifying LoRaWAN for a building?",
+   "ctaBody": "Ask Lady Havi — XINCA's assistant — about gateway counts, sensor intervals or how these devices integrate with your BMS.",
+   "ctaLink": "Ask a question",
+   "sourcesHeading": "Sources",
+   "sourcesNote": "Figures quoted in this article are drawn from these documents.",
+   "relatedHeading": "Related reading"
+  }
+ },
+ "es": {
+  "label": "Español",
+  "lang": "es",
+  "name": "Spanish",
+  "ui": {
+   "productsHeading": "Productos sobre este tema",
+   "productsNote": "Precios en HKD de shop.xinca.com. Tu moneda local y disponibilidad se muestran al pagar.",
+   "viewProduct": "Ver producto",
+   "faqHeading": "Preguntas frecuentes",
+   "sourceNote": "Video de origen: {video} de Milesight IoT. Notas editoriales y técnicas de XINCA. Actualizado {date}.",
+   "ctaTitle": "¿Especificando LoRaWAN para un edificio?",
+   "ctaBody": "Pregunta a Lady Havi —la asistente de XINCA— sobre el número de gateways, los intervalos de los sensores o cómo se integran estos dispositivos con tu BMS.",
+   "ctaLink": "Hacer una pregunta",
+   "sourcesHeading": "Fuentes",
+   "sourcesNote": "Las cifras citadas en este artículo provienen de estos documentos.",
+   "relatedHeading": "Lecturas relacionadas"
+  }
+ },
+ "fi": {
+  "label": "Suomi",
+  "lang": "fi",
+  "name": "Finnish",
+  "ui": {
+   "productsHeading": "Tämän aiheen tuotteet",
+   "productsNote": "Hinnat HKD:na kaupasta shop.xinca.com. Paikallinen valuuttasi ja varastotilanne näytetään kassalla.",
+   "viewProduct": "Näytä tuote",
+   "faqHeading": "Usein kysytyt kysymykset",
+   "sourceNote": "Lähdevideo: {video}, tekijä Milesight IoT. Toimitukselliset ja tekniset huomautukset: XINCA. Päivitetty {date}.",
+   "ctaTitle": "Suunnitteletko LoRaWAN-ratkaisua rakennukseen?",
+   "ctaBody": "Kysy Lady Havilta — XINCAn avustajalta — yhdyskäytävien määrästä, anturien mittausväleistä tai siitä, miten nämä laitteet integroituvat BMS-järjestelmääsi.",
+   "ctaLink": "Esitä kysymys",
+   "sourcesHeading": "Lähteet",
+   "sourcesNote": "Tässä artikkelissa esitetyt luvut on otettu näistä asiakirjoista.",
+   "relatedHeading": "Aiheeseen liittyvää luettavaa"
+  }
+ },
+ "fr": {
+  "label": "Français",
+  "lang": "fr",
+  "name": "French",
+  "ui": {
+   "productsHeading": "Produits liés à ce sujet",
+   "productsNote": "Prix en HKD sur shop.xinca.com. Votre devise locale et le stock s'affichent au paiement.",
+   "viewProduct": "Voir le produit",
+   "faqHeading": "Questions fréquentes",
+   "sourceNote": "Vidéo source : {video} par Milesight IoT. Notes éditoriales et techniques par XINCA. Mise à jour le {date}.",
+   "ctaTitle": "Vous spécifiez du LoRaWAN pour un bâtiment ?",
+   "ctaBody": "Interrogez Lady Havi — l'assistante de XINCA — sur le nombre de passerelles, les intervalles des capteurs ou l'intégration de ces appareils à votre GTB.",
+   "ctaLink": "Poser une question",
+   "sourcesHeading": "Sources",
+   "sourcesNote": "Les chiffres cités dans cet article proviennent de ces documents.",
+   "relatedHeading": "Lectures associées"
+  }
+ },
+ "he": {
+  "label": "עברית",
+  "lang": "he",
+  "dir": "rtl",
+  "name": "Hebrew",
+  "ui": {
+   "productsHeading": "מוצרים בנושא זה",
+   "productsNote": "מחירים בדולר הונג קונגי מ-shop.xinca.com. המטבע המקומי והמלאי שלך מוצגים בקופה.",
+   "viewProduct": "צפה במוצר",
+   "faqHeading": "שאלות נפוצות",
+   "sourceNote": "סרטון מקור: {video} מאת Milesight IoT. הערות עריכה וטכניות מאת XINCA. עודכן {date}.",
+   "ctaTitle": "מתכננים LoRaWAN עבור בניין?",
+   "ctaBody": "שאלו את ליידי חבי — העוזרת של XINCA — על מספר שערים, מרווחי חיישנים או כיצד התקנים אלה משתלבים עם ה-BMS שלכם.",
+   "ctaLink": "שאלו שאלה",
+   "sourcesHeading": "מקורות",
+   "sourcesNote": "הנתונים המצוטטים במאמר זה לקוחים ממסמכים אלה.",
+   "relatedHeading": "קריאה נוספת"
+  }
+ },
+ "hi": {
+  "label": "हिन्दी",
+  "lang": "hi",
+  "name": "Hindi",
+  "ui": {
+   "productsHeading": "इस विषय के उत्पाद",
+   "productsNote": "shop.xinca.com से HKD में कीमतें। आपकी स्थानीय मुद्रा और स्टॉक चेकआउट पर दिखेंगे।",
+   "viewProduct": "उत्पाद देखें",
+   "faqHeading": "अक्सर पूछे जाने वाले प्रश्न",
+   "sourceNote": "स्रोत वीडियो: Milesight IoT द्वारा {video}। XINCA द्वारा संपादकीय और तकनीकी टिप्पणियाँ। {date} को अपडेट किया गया।",
+   "ctaTitle": "क्या आप किसी भवन के लिए LoRaWAN निर्दिष्ट कर रहे हैं?",
+   "ctaBody": "XINCA की सहायक Lady Havi से गेटवे की संख्या, सेंसर अंतराल या इन उपकरणों के आपके BMS के साथ एकीकरण के बारे में पूछें।",
+   "ctaLink": "प्रश्न पूछें",
+   "sourcesHeading": "स्रोत",
+   "sourcesNote": "इस लेख में उद्धृत आंकड़े इन दस्तावेज़ों से लिए गए हैं।",
+   "relatedHeading": "संबंधित पठन"
+  }
+ },
+ "id": {
+  "label": "Indonesia",
+  "lang": "id",
+  "name": "Indonesian",
+  "ui": {
+   "productsHeading": "Produk untuk topik ini",
+   "productsNote": "Harga dalam HKD dari shop.xinca.com. Mata uang lokal dan stok ditampilkan saat checkout.",
+   "viewProduct": "Lihat produk",
+   "faqHeading": "Pertanyaan yang sering diajukan",
+   "sourceNote": "Video sumber: {video} oleh Milesight IoT. Catatan editorial dan teknis oleh XINCA. Diperbarui {date}.",
+   "ctaTitle": "Menentukan LoRaWAN untuk sebuah gedung?",
+   "ctaBody": "Tanyakan kepada Lady Havi — asisten XINCA — tentang jumlah gateway, interval sensor, atau bagaimana perangkat ini terintegrasi dengan BMS Anda.",
+   "ctaLink": "Ajukan pertanyaan",
+   "sourcesHeading": "Sumber",
+   "sourcesNote": "Angka yang dikutip dalam artikel ini diambil dari dokumen-dokumen berikut.",
+   "relatedHeading": "Bacaan terkait"
+  }
+ },
+ "it": {
+  "label": "Italiano",
+  "lang": "it",
+  "name": "Italian",
+  "ui": {
+   "productsHeading": "Prodotti per questo argomento",
+   "productsNote": "Prezzi in HKD da shop.xinca.com. La valuta locale e la disponibilità sono mostrate al checkout.",
+   "viewProduct": "Vedi prodotto",
+   "faqHeading": "Domande frequenti",
+   "sourceNote": "Video di origine: {video} di Milesight IoT. Note editoriali e tecniche di XINCA. Aggiornato {date}.",
+   "ctaTitle": "Stai specificando LoRaWAN per un edificio?",
+   "ctaBody": "Chiedi a Lady Havi — l'assistente di XINCA — il numero di gateway, gli intervalli dei sensori o come questi dispositivi si integrano con il tuo BMS.",
+   "ctaLink": "Fai una domanda",
+   "sourcesHeading": "Fonti",
+   "sourcesNote": "I dati citati in questo articolo sono tratti da questi documenti.",
+   "relatedHeading": "Letture correlate"
+  }
+ },
+ "ja": {
+  "label": "日本語",
+  "lang": "ja",
+  "name": "Japanese",
+  "ui": {
+   "productsHeading": "このトピックの製品",
+   "productsNote": "価格はshop.xinca.comのHKD表示です。現地通貨と在庫はチェックアウト時に表示されます。",
+   "viewProduct": "製品を見る",
+   "faqHeading": "よくある質問",
+   "sourceNote": "出典動画：{video}（Milesight IoT提供）。編集・技術注記：XINCA。更新日：{date}。",
+   "ctaTitle": "建物にLoRaWANを導入しますか？",
+   "ctaBody": "ゲートウェイの台数、センサーの送信間隔、これらのデバイスのBMSとの統合方法について、XINCAのアシスタントであるLady Haviにお問い合わせください。",
+   "ctaLink": "質問する",
+   "sourcesHeading": "出典",
+   "sourcesNote": "この記事で引用されている数値は、これらの文書に基づいています。",
+   "relatedHeading": "関連記事"
+  }
+ },
+ "ko": {
+  "label": "한국어",
+  "lang": "ko",
+  "name": "Korean",
+  "ui": {
+   "productsHeading": "이 주제의 제품",
+   "productsNote": "가격은 shop.xinca.com의 HKD 기준입니다. 결제 시 현지 통화와 재고가 표시됩니다.",
+   "viewProduct": "제품 보기",
+   "faqHeading": "자주 묻는 질문",
+   "sourceNote": "출처 영상: Milesight IoT의 {video}. 편집 및 기술 노트: XINCA. 업데이트: {date}.",
+   "ctaTitle": "건물에 LoRaWAN을 도입하려고 하시나요?",
+   "ctaBody": "XINCA의 어시스턴트인 Lady Havi에게 게이트웨이 수, 센서 간격 또는 이러한 장치가 BMS와 통합되는 방식에 대해 문의하세요.",
+   "ctaLink": "질문하기",
+   "sourcesHeading": "출처",
+   "sourcesNote": "이 기사에 인용된 수치는 다음 문서에서 발췌한 것입니다.",
+   "relatedHeading": "관련 읽을거리"
+  }
+ },
+ "ms": {
+  "label": "Bahasa Melayu",
+  "lang": "ms",
+  "name": "Malay",
+  "ui": {
+   "productsHeading": "Produk untuk topik ini",
+   "productsNote": "Harga dalam HKD dari shop.xinca.com. Mata wang dan stok tempatan anda dipaparkan semasa pembayaran.",
+   "viewProduct": "Lihat produk",
+   "faqHeading": "Soalan lazim",
+   "sourceNote": "Video sumber: {video} oleh Milesight IoT. Nota editorial dan teknikal oleh XINCA. Dikemas kini {date}.",
+   "ctaTitle": "Menentukan LoRaWAN untuk sesebuah bangunan?",
+   "ctaBody": "Tanya Lady Havi — pembantu XINCA — tentang bilangan gateway, selang sensor atau cara peranti ini berintegrasi dengan BMS anda.",
+   "ctaLink": "Tanya soalan",
+   "sourcesHeading": "Sumber",
+   "sourcesNote": "Angka yang dipetik dalam artikel ini diambil daripada dokumen-dokumen ini.",
+   "relatedHeading": "Bacaan berkaitan"
+  }
+ },
+ "nl": {
+  "label": "Nederlands",
+  "lang": "nl",
+  "name": "Dutch",
+  "ui": {
+   "productsHeading": "Producten voor dit onderwerp",
+   "productsNote": "Prijzen in HKD van shop.xinca.com. Uw lokale valuta en voorraad worden bij het afrekenen getoond.",
+   "viewProduct": "Product bekijken",
+   "faqHeading": "Veelgestelde vragen",
+   "sourceNote": "Bronvideo: {video} door Milesight IoT. Redactionele en technische opmerkingen door XINCA. Bijgewerkt op {date}.",
+   "ctaTitle": "LoRaWAN specificeren voor een gebouw?",
+   "ctaBody": "Vraag het aan Lady Havi — de assistent van XINCA — over gateway-aantallen, sensorintervallen of hoe deze apparaten integreren met uw BMS.",
+   "ctaLink": "Stel een vraag",
+   "sourcesHeading": "Bronnen",
+   "sourcesNote": "De in dit artikel genoemde cijfers zijn afkomstig uit deze documenten.",
+   "relatedHeading": "Gerelateerde lectuur"
+  }
+ },
+ "pl": {
+  "label": "Polski",
+  "lang": "pl",
+  "name": "Polish",
+  "ui": {
+   "productsHeading": "Produkty w tym temacie",
+   "productsNote": "Ceny w HKD ze shop.xinca.com. Twoja waluta i dostępność są pokazane przy kasie.",
+   "viewProduct": "Zobacz produkt",
+   "faqHeading": "Najczęściej zadawane pytania",
+   "sourceNote": "Wideo źródłowe: {video} od Milesight IoT. Uwagi redakcyjne i techniczne: XINCA. Zaktualizowano {date}.",
+   "ctaTitle": "Określasz wymagania LoRaWAN dla budynku?",
+   "ctaBody": "Zapytaj Lady Havi — asystentkę XINCA — o liczbę bram, interwały czujników lub o to, jak te urządzenia integrują się z Twoim systemem BMS.",
+   "ctaLink": "Zadaj pytanie",
+   "sourcesHeading": "Źródła",
+   "sourcesNote": "Dane liczbowe cytowane w tym artykule pochodzą z tych dokumentów.",
+   "relatedHeading": "Powiązane lektury"
+  }
+ },
+ "pt-BR": {
+  "label": "Português",
+  "lang": "pt-BR",
+  "name": "Portuguese (Brazil)",
+  "ui": {
+   "productsHeading": "Produtos deste tema",
+   "productsNote": "Preços em HKD da shop.xinca.com. Sua moeda local e estoque aparecem no checkout.",
+   "viewProduct": "Ver produto",
+   "faqHeading": "Perguntas frequentes",
+   "sourceNote": "Vídeo de origem: {video} por Milesight IoT. Notas editoriais e técnicas por XINCA. Atualizado em {date}.",
+   "ctaTitle": "Especificando LoRaWAN para um edifício?",
+   "ctaBody": "Pergunte à Lady Havi — assistente da XINCA — sobre quantidade de gateways, intervalos de sensores ou como esses dispositivos se integram ao seu BMS.",
+   "ctaLink": "Faça uma pergunta",
+   "sourcesHeading": "Fontes",
+   "sourcesNote": "Os números citados neste artigo são provenientes destes documentos.",
+   "relatedHeading": "Leitura relacionada"
+  }
+ },
+ "ro": {
+  "label": "Română",
+  "lang": "ro",
+  "name": "Romanian",
+  "ui": {
+   "productsHeading": "Produse pentru acest subiect",
+   "productsNote": "Prețuri în HKD de pe shop.xinca.com. Moneda locală și stocul sunt afișate la finalizare.",
+   "viewProduct": "Vezi produsul",
+   "faqHeading": "Întrebări frecvente",
+   "sourceNote": "Videoclip sursă: {video} de Milesight IoT. Note editoriale și tehnice de XINCA. Actualizat {date}.",
+   "ctaTitle": "Specificați LoRaWAN pentru o clădire?",
+   "ctaBody": "Întrebați-o pe Lady Havi — asistenta XINCA — despre numărul de gateway-uri, intervalele senzorilor sau modul în care aceste dispozitive se integrează cu BMS-ul dumneavoastră.",
+   "ctaLink": "Puneți o întrebare",
+   "sourcesHeading": "Surse",
+   "sourcesNote": "Cifrele citate în acest articol provin din aceste documente.",
+   "relatedHeading": "Lecturi conexe"
+  }
+ },
+ "sv": {
+  "label": "Svenska",
+  "lang": "sv",
+  "name": "Swedish",
+  "ui": {
+   "productsHeading": "Produkter för detta ämne",
+   "productsNote": "Priser i HKD från shop.xinca.com. Din lokala valuta och lager visas i kassan.",
+   "viewProduct": "Visa produkt",
+   "faqHeading": "Vanliga frågor",
+   "sourceNote": "Källvideo: {video} av Milesight IoT. Redaktionella och tekniska kommentarer av XINCA. Uppdaterad {date}.",
+   "ctaTitle": "Specificerar du LoRaWAN för en byggnad?",
+   "ctaBody": "Fråga Lady Havi — XINCAs assistent — om antal gateways, sensorintervall eller hur dessa enheter integreras med ditt BMS.",
+   "ctaLink": "Ställ en fråga",
+   "sourcesHeading": "Källor",
+   "sourcesNote": "Siffror som citeras i den här artikeln är hämtade från dessa dokument.",
+   "relatedHeading": "Relaterad läsning"
+  }
+ },
+ "th": {
+  "label": "ไทย",
+  "lang": "th",
+  "name": "Thai",
+  "ui": {
+   "productsHeading": "สินค้าสำหรับหัวข้อนี้",
+   "productsNote": "ราคาเป็น HKD จาก shop.xinca.com สกุลเงินท้องถิ่นและสต็อกจะแสดงตอนชำระเงิน",
+   "viewProduct": "ดูสินค้า",
+   "faqHeading": "คำถามที่พบบ่อย",
+   "sourceNote": "วิดีโอต้นฉบับ: {video} โดย Milesight IoT บันทึกเชิงบรรณาธิการและเชิงเทคนิคโดย XINCA อัปเดต {date}",
+   "ctaTitle": "กำลังกำหนดสเปก LoRaWAN สำหรับอาคารอยู่หรือไม่?",
+   "ctaBody": "สอบถาม Lady Havi — ผู้ช่วยของ XINCA — เกี่ยวกับจำนวนเกตเวย์ ช่วงเวลาการส่งข้อมูลของเซ็นเซอร์ หรือวิธีที่อุปกรณ์เหล่านี้เชื่อมต่อกับ BMS ของคุณ",
+   "ctaLink": "ถามคำถาม",
+   "sourcesHeading": "แหล่งที่มา",
+   "sourcesNote": "ตัวเลขที่อ้างในบทความนี้มาจากเอกสารเหล่านี้",
+   "relatedHeading": "บทความที่เกี่ยวข้อง"
+  }
+ },
+ "vi": {
+  "label": "Tiếng Việt",
+  "lang": "vi",
+  "name": "Vietnamese",
+  "ui": {
+   "productsHeading": "Sản phẩm cho chủ đề này",
+   "productsNote": "Giá bằng HKD từ shop.xinca.com. Tiền tệ địa phương và tồn kho hiển thị khi thanh toán.",
+   "viewProduct": "Xem sản phẩm",
+   "faqHeading": "Câu hỏi thường gặp",
+   "sourceNote": "Video nguồn: {video} của Milesight IoT. Ghi chú biên tập và kỹ thuật bởi XINCA. Cập nhật {date}.",
+   "ctaTitle": "Đang cân nhắc LoRaWAN cho một tòa nhà?",
+   "ctaBody": "Hỏi Lady Havi — trợ lý của XINCA — về số lượng gateway, chu kỳ cảm biến hoặc cách các thiết bị này tích hợp với BMS của bạn.",
+   "ctaLink": "Đặt câu hỏi",
+   "sourcesHeading": "Nguồn",
+   "sourcesNote": "Các số liệu được trích dẫn trong bài viết này được lấy từ các tài liệu sau.",
+   "relatedHeading": "Bài đọc liên quan"
+  }
+ },
+ "zh-TW": {
+  "label": "繁體中文",
+  "lang": "zh-Hant",
+  "name": "Chinese (Traditional)",
+  "ui": {
+   "productsHeading": "本主題產品",
+   "productsNote": "價格為 shop.xinca.com 的港幣售價。結帳時顯示您的本地貨幣與庫存。",
+   "viewProduct": "查看產品",
+   "faqHeading": "常見問題",
+   "sourceNote": "來源影片：{video}，由 Milesight IoT 製作。編輯與技術註解由 XINCA 提供。更新於 {date}。",
+   "ctaTitle": "正在為建築物規劃 LoRaWAN？",
+   "ctaBody": "詢問 Lady Havi——XINCA 的助理——關於閘道器數量、感測器間隔，或這些裝置如何與您的 BMS 整合。",
+   "ctaLink": "提出問題",
+   "sourcesHeading": "資料來源",
+   "sourcesNote": "本文引用的數據均出自以下文件。",
+   "relatedHeading": "延伸閱讀"
+  }
+ }
+}

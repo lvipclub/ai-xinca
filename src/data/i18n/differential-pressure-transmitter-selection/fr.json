@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "fr",
+ "title": "Comment choisir un transmetteur de pression différentielle",
+ "metaTitle": "Comment choisir un transmetteur de pression différentielle | XINCA",
+ "description": "Comment choisir et installer un transmetteur de pression différentielle : choix de gamme, montage, câblage et dérive pour des mesures fiables à long terme.",
+ "lede": "Un transmetteur de pression différentielle n'est utile que si sa mesure reste fiable après l'installation. La gamme, le montage, le câblage et la dérive influent tous sur la précision à long terme. Ce guide explique comment sélectionner et installer un transmetteur Series MS Magnesense afin que les ingénieurs en génie climatique et les installateurs obtiennent des mesures fiables pendant des années.",
+ "sections": [
+  {
+   "h2": "Ce que mesure un transmetteur de pression différentielle",
+   "p": [
+    "Le Series MS Magnesense mesure la pression différentielle de l'air et de gaz compatibles non combustibles. Il peut également être configuré pour indiquer la vitesse d'air, ce qui le rend utile pour la vérification de débit comme pour la surveillance de pression. La mesure correspond à la différence entre deux prises de pression ; les côtés haut et bas doivent donc être raccordés correctement pour que la lecture ait un sens. Le raccordement process se fait par tube de 3/16 inch de diamètre intérieur. Le boîtier est de type NEMA 4X (IP66), ce qui permet d'installer l'appareil dans des zones susceptibles d'être lavées ou exposées à la poussière et à l'humidité. Comprendre ce que l'appareil compare réellement est la première étape vers une mesure fiable."
+   ]
+  },
+  {
+   "h2": "Choisir la bonne gamme",
+   "p": [
+    "Le choix de la gamme détermine à la fois la résolution et la précision. Le Series MS propose des gammes de 0,25, 0,5, 2, 5, 10, 15 et 25 in w.c., ainsi que des gammes de 0,1 in w.c. et 1 in w.c. La précision est de +/-1 % de l'étendue de mesure sur les gammes de 0,25, 0,5, 2, 5, 10, 15 et 25 in w.c., et de +/-2 % sur les gammes de 0,1 in w.c. et 1 in w.c. ainsi que sur toutes les gammes bidirectionnelles. Choisissez une gamme où la pression de service normale se situe dans la partie supérieure de l'étendue, car la précision est exprimée en pourcentage de l'étendue de mesure. Un appareil dimensionné très au-dessus de la pression réelle présentera une erreur absolue plus importante. La pression de service maximale est de 1 psi, avec une pression de rupture de 10 psi."
+   ]
+  },
+  {
+   "h2": "Un montage garantissant une mesure stable",
+   "p": [
+    "Montez le transmetteur sur une surface verticale, raccordements orientés vers le bas. Cette orientation empêche l'humidité de pénétrer dans les prises ou dans l'entrée de câble, et maintient le diaphragme vertical afin que la gravité ne l'affecte pas. En montage sur gaine, éloignez la sonde des ventilateurs, des angles, des batteries de chauffage et de refroidissement et de tout autre équipement qui perturbe la pression mesurée. Ces perturbations créent de la turbulence et de faux différentiels qu'aucun étalonnage ne peut corriger. Le boîtier est de type NEMA 4X (IP66), mais cette classification suppose une installation correcte de l'appareil. Un mauvais emplacement de montage est l'une des causes les plus fréquentes de dérive apparente ou de lecture erronée d'un transmetteur."
+   ]
+  },
+  {
+   "h2": "Câbler correctement le transmetteur",
+   "p": [
+    "Le câblage dépend de l'appareil choisi. Les appareils à deux fils fonctionnent en 10-35 VDC et délivrent une sortie 4-20 mA ; ils ne doivent pas être utilisés en alternatif. Les appareils à trois fils fonctionnent en 17-36 VDC ou en 21,6-33 VAC isolé et délivrent une sortie 0-10 V ou 0-5 V. Vérifiez que l'alimentation correspond à l'appareil avant de mettre sous tension, et maintenez l'entrée de câble orientée vers le bas dans le cadre de l'orientation de montage. Le type de sortie influe également sur la façon dont le signal est interprété par la gestion technique du bâtiment. Une sortie racine carrée peut être sélectionnée pour les tubes de Pitot et capteurs de débit similaires ; c'est ce qui transforme une mesure de pression en mesure de vitesse. Réglez le mode de sortie avant la mise en service afin que la GTB reçoive le signal attendu."
+   ]
+  },
+  {
+   "h2": "Maintenir la précision de la mesure au fil des années",
+   "p": [
+    "La stabilité est de +/-1 % de l'étendue de mesure par an, une certaine évolution dans le temps est donc normale. Un réétalonnage annuel est recommandé. Mettre les deux prises à l'atmosphère et remettre à zéro est la vérification de routine sur site. Le zéro et l'étendue se règlent au moyen de boutons-poussoirs numériques, et l'étalonnage usine est restauré en maintenant les deux boutons enfoncés pendant environ 4 à 5 secondes. Le temps de réponse est une constante de temps réglable sur site de 0,5 à 15 secondes, donnant une réponse à 95 % de 1,5 à 45 secondes ; une constante de temps plus longue lisse les mesures bruitées mais ralentit la réponse aux variations réelles. L'appareil n'est pas réparable sur site ; si une vérification révèle un défaut au-delà de la remise à zéro, le remplacement est la solution pratique."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que mesure un transmetteur de pression différentielle ?",
+   "a": "Il mesure la différence entre deux prises de pression. Le Series MS Magnesense mesure la pression différentielle de l'air et de gaz compatibles non combustibles, et il peut être configuré pour indiquer la vitesse d'air. Les deux prises doivent être raccordées correctement pour que la lecture ait un sens. Le raccordement process se fait par tube de 3/16 inch de diamètre intérieur, et le boîtier est de type NEMA 4X (IP66)."
+  },
+  {
+   "q": "Comment choisir la gamme d'un transmetteur de pression différentielle ?",
+   "a": "Choisissez une gamme où la pression de service normale se situe dans la partie supérieure de l'étendue, car la précision est un pourcentage de l'étendue de mesure. Le Series MS propose des gammes de 0,25, 0,5, 2, 5, 10, 15 et 25 in w.c., ainsi que des gammes de 0,1 in w.c. et 1 in w.c. La précision est de +/-1 % de l'étendue de mesure sur la plupart des gammes et de +/-2 % sur les gammes de 0,1 in w.c., 1 in w.c. et toutes les gammes bidirectionnelles."
+  },
+  {
+   "q": "Comment monter un transmetteur de pression différentielle ?",
+   "a": "Montez-le sur une surface verticale, raccordements orientés vers le bas, afin que l'humidité ne puisse pas pénétrer dans les prises ou dans l'entrée de câble, et afin que le diaphragme reste vertical et ne soit pas affecté par la gravité. En montage sur gaine, éloignez la sonde des ventilateurs, des angles, des batteries de chauffage et de refroidissement et de tout autre équipement qui perturbe la pression mesurée. Une orientation et un emplacement corrects évitent de nombreux défauts de lecture apparents."
+  },
+  {
+   "q": "Puis-je utiliser un transmetteur à deux fils sur alimentation alternative ?",
+   "a": "Non. Les appareils à deux fils fonctionnent en 10-35 VDC et délivrent une sortie 4-20 mA ; ils ne doivent pas être utilisés en alternatif. Les appareils à trois fils fonctionnent en 17-36 VDC ou en 21,6-33 VAC isolé et délivrent une sortie 0-10 V ou 0-5 V. Vérifiez l'alimentation par rapport à l'appareil avant de mettre sous tension, et confirmez le type de sortie attendu par la gestion technique du bâtiment afin que le signal soit interprété correctement."
+  },
+  {
+   "q": "À quelle fréquence faut-il réétalonner un transmetteur de pression différentielle ?",
+   "a": "Un réétalonnage annuel est recommandé. La stabilité est de +/-1 % de l'étendue de mesure par an, une certaine évolution dans le temps est donc normale. Mettre les deux prises à l'atmosphère et remettre à zéro est la vérification de routine sur site. Le zéro et l'étendue se règlent au moyen de boutons-poussoirs numériques, et l'étalonnage usine est restauré en maintenant les deux boutons enfoncés pendant environ 4 à 5 secondes. L'appareil n'est pas réparable sur site."
+  },
+  {
+   "q": "Comment obtenir une mesure de vitesse à partir d'un transmetteur de pression différentielle ?",
+   "a": "Sélectionnez la sortie racine carrée. Une sortie racine carrée peut être sélectionnée pour les tubes de Pitot et capteurs de débit similaires ; c'est ce qui transforme une mesure de pression en mesure de vitesse. Le Series MS peut être configuré pour indiquer la vitesse d'air. Réglez le mode de sortie avant la mise en service afin que la gestion technique du bâtiment reçoive le signal attendu et affiche la vitesse plutôt que la pression."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

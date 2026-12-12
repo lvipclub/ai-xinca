@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "ro",
+ "title": "Ce este LoRaWAN? Ghid practic pentru inginerii de clădiri",
+ "metaTitle": "Ce este LoRaWAN? Ghid practic pentru clădiri | XINCA",
+ "description": "Cum funcționează LoRaWAN, cât costă operarea, unde depășește Wi-Fi și BLE și ce trebuie verificat înainte de a-l specifica pentru o clădire comercială.",
+ "lede": "LoRaWAN este un protocol de rețea de arie largă cu consum redus, conceput pentru senzori alimentați cu baterii care transmit cantități mici de date pe distanțe lungi. Acest ghid acoperă modul în care este asamblată rețeaua, cum arată raza de acoperire și capacitatea în practică și unde LoRaWAN este alegerea greșită.",
+ "sections": [
+  {
+   "h2": "Cele patru componente ale unei rețele LoRaWAN",
+   "p": [
+    "Nodurile terminale sunt senzorii și controlerele. Acestea transmit payload-uri mici conform unui program radio cu ciclu de lucru și își petrec restul duratei de viață în repaus, motiv pentru care o baterie poate rezista ani de zile.",
+    "Gateway-urile sunt receptoarele radio. Acestea convertesc pachetele LoRa în trafic IP și le redirecționează în amonte. Un gateway nu decodează valorile senzorilor — este o punte transparentă.",
+    "Serverul de rețea gestionează autentificarea, suprimarea duplicatelor, rata de date adaptivă și rutarea. Aici este recunoscut un dispozitiv ca legitim și aici sunt programate downlink-urile.",
+    "Serverul de aplicație transformă payload-urile în citiri utilizabile pentru o clădire: CO₂ în ppm, temperatură, stare scurgeri, numărători de ocupare. Aici se află dashboard-ul, integrarea cu BMS sau analitica."
+   ]
+  },
+  {
+   "h2": "Raza de acoperire și capacitatea în practică",
+   "p": [
+    "Milesight indică aproximativ 2 km în condiții urbane dense și până la 15 km în linie de vedere rurală. Considerați aceste valori drept cazuri optime. Betonul, profilele metalice, nucleele de lift și camerele tehnice de la subsol reduc toate bugetul de legătură, iar un gateway plasat într-un puț de instalații nu va acoperi planșeele pentru care a fost specificat.",
+    "Un singur gateway poate deservi mii de noduri, dar timpul de emisie (airtime) este constrângerea reală. Un senzor care raportează la fiecare 15 minute reprezintă o încărcare foarte diferită față de unul care raportează la fiecare 30 de secunde. Când proiectul devine strâns, soluția este de obicei un interval de raportare mai lung sau un al doilea gateway, nu o antenă mai mare."
+   ]
+  },
+  {
+   "h2": "Securitatea face parte din protocol, nu este un supliment",
+   "p": [
+    "LoRaWAN criptează payload-urile cu AES-128 folosind chei unice pentru fiecare dispozitiv. Dispozitivele se alătură rețelei printr-o procedură de join care le autentifică înainte de a putea trimite date de aplicație, iar verificările de integritate a mesajelor împiedică acceptarea cadrelor modificate. Materialul criptografic poate fi rotit prin aer.",
+    "Pentru un operator de clădire, acest lucru contează mai puțin ca detaliu criptografic și mai mult ca întrebare de achiziție: cine deține cheile rădăcină și ce se întâmplă cu senzorii când furnizorul platformei se schimbă? Întrebați înainte de a cumpăra, nu după."
+   ]
+  },
+  {
+   "h2": "Unde LoRaWAN își merită locul",
+   "p": [
+    "Este cel mai puternic acolo unde dispozitivele sunt numeroase, dispersate, alimentate cu baterii și trimit mesaje mici: monitorizarea IAQ și CO₂, subcontorizare, detectarea scurgerilor și inundațiilor, detectarea ocupării și a birourilor, înregistrarea temperaturii în lanțul frigorific, monitorizarea nivelului în rezervoare și containere.",
+    "Deoarece funcționează în benzi ISM neautorizate, nu există un contract SIM per dispozitiv și nici un cost recurent de conectivitate la senzor. Costul se află în gateway-uri și platformă, motiv pentru care LoRaWAN tinde să câștige în proiecte cu zeci până la mii de puncte."
+   ]
+  },
+  {
+   "h2": "Unde nu se potrivește",
+   "p": [
+    "Nu este un transport video, o conductă de distribuție a firmware-ului sau un bus de control în timp real strict. Dacă aveți nevoie de control în buclă închisă sub o secundă, utilizați un fieldbus cu fir. Dacă trebuie să transmiteți în flux imagini de la camere, utilizați Wi-Fi HaLow, Ethernet sau 4G/5G.",
+    "Testul onest: dacă senzorul poate aștepta un minut pentru următorul uplink și mesajul încape în câteva zeci de octeți, LoRaWAN este un candidat. Dacă oricare dintre răspunsuri este nu, nu este."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Ce înseamnă LoRaWAN?",
+   "a": "Long Range Wide Area Network. Este un strat de control al accesului la mediu construit peste modulația radio LoRa, standardizat de LoRa Alliance și conceput pentru dispozitive cu consum redus care trimit payload-uri mici pe kilometri."
+  },
+  {
+   "q": "Cât de departe poate ajunge un senzor LoRaWAN?",
+   "a": "Milesight indică aproximativ 2 km în medii urbane și până la 15 km în linie de vedere rurală. În interior, așteptați-vă la câteva etaje per gateway într-o clădire comercială și planificați un studiu de amplasament în loc să vă bazați pe cifra din fișa tehnică."
+  },
+  {
+   "q": "Senzorii LoRaWAN necesită cartelă SIM sau plan de date?",
+   "a": "Nu. LoRaWAN funcționează în benzi ISM neautorizate, deci nu există abonament celular per dispozitiv. Plătiți pentru gateway-uri, backhaul și platformă, nu pentru conectivitatea fiecărui senzor."
+  },
+  {
+   "q": "Cât durează de fapt bateriile LoRaWAN?",
+   "a": "Ani, nu luni, dar cifra depinde de intervalul de raportare, factorul de împrăștiere și dimensiunea payload-ului. Un interval de 15 minute cu un payload mic este foarte diferit de un interval de 30 de secunde; recalculați întotdeauna pentru propriul interval în loc să acceptați cifra din titlu."
+  },
+  {
+   "q": "Este LoRaWAN suficient de sigur pentru datele clădirii?",
+   "a": "Payload-urile sunt criptate cu AES-128 folosind chei per dispozitiv, dispozitivele se autentifică la join, iar verificările de integritate a mesajelor resping cadrele modificate. Riscul practic este custodia cheilor și blocarea la furnizor, nu stratul radio."
+  },
+  {
+   "q": "Poate un singur gateway acoperi o clădire întreagă?",
+   "a": "Adesea da, pentru senzori răspândiți pe mai multe etaje, dacă gateway-ul este plasat judicios — de obicei sus, central și departe de puțul de instalații. Capacitatea de airtime, nu acoperirea, este ceea ce limitează un implementare densă."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

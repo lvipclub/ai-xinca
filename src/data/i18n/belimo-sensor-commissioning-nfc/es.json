@@ -1,0 +1,86 @@
+{
+ "slug": "belimo-sensor-commissioning-nfc",
+ "locale": "es",
+ "title": "Sensores inteligentes Belimo: puesta en marcha por NFC explicada",
+ "metaTitle": "Puesta en marcha NFC de sensores Belimo | XINCA",
+ "description": "Cómo los sensores de sala Belimo usan NFC y la app Assistant 2 para la puesta en marcha, qué significa el LED de estado y qué ajustes decidir antes de encender.",
+ "lede": "La puesta en marcha de sensores de sala en obra consume un tiempo que rara vez se tiene. Los DIP switches, las secuencias de encendido y las visitas repetidas se acumulan. Los sensores de sala actuales de Belimo trasladan ese trabajo al NFC y a la app Assistant 2, de modo que los ajustes pueden escribirse antes de que el dispositivo reciba alimentación, y verificarse antes de abandonar la planta.",
+ "sections": [
+  {
+   "h2": "Qué es la puesta en marcha por NFC en los sensores inteligentes Belimo",
+   "p": [
+    "Los sensores de sala Belimo se ponen en marcha por NFC con la app Belimo Assistant 2 en lugar de DIP switches. La diferencia práctica es que los ajustes pueden escribirse en el sensor antes de que el dispositivo reciba alimentación. Se acerca un teléfono al sensor, la app lee o escribe la configuración y el dispositivo conserva esa configuración hasta que se energiza en obra. Como no hay interruptores físicos que ajustar, no hay ambigüedad de posición de interruptores que comprobar ni tapa que retirar solo para cambiar un parámetro. La misma app también guía la calibración manual del punto cero en los modelos que la admiten, de modo que configuración y calibración conviven en una sola herramienta en lugar de repartirse entre hardware y software."
+   ]
+  },
+  {
+   "h2": "Por qué importa: menos tiempo en obra y menos visitas repetidas",
+   "p": [
+    "El tiempo de puesta en marcha en una planta suele perderse en las secuencias, no en los propios sensores. Con DIP switches, el dispositivo generalmente debe estar alimentado y accesible antes de poder ajustarlo, y cualquier cambio obliga a volver al dispositivo. La puesta en marcha por NFC cambia el orden del trabajo: los ajustes pueden escribirse antes de que el sensor reciba alimentación, de modo que la configuración puede realizarse antes o durante la instalación en lugar de después de la energización. Eso reduce el número de desplazamientos a un techo o a un montante y permite confirmar la configuración de un sensor con la app en lugar de interpretar posiciones de interruptores. Para los instaladores que entregan plantas por fases, la capacidad de preconfigurar dispositivos fuera del techo es el principal ahorro de tiempo."
+   ]
+  },
+  {
+   "h2": "Cómo funciona: app, NFC y el LED de estado",
+   "p": [
+    "El sensor se configura con la app Belimo Assistant 2 por NFC. La app escribe los ajustes y el LED de estado del dispositivo indica en qué estado se encuentra: verde significa operativo, parpadeando significa un aviso, y apagado significa un problema de cableado o de alimentación, o que el LED se ha desactivado. Este último punto importa durante la resolución de problemas: un LED apagado no es automáticamente un fallo. En los modelos que autocalibran el punto cero cada 12 horas, la rutina dura unos 15 segundos, por lo que un cambio breve de comportamiento durante esa ventana es esperado y no un defecto. La calibración manual del punto cero se guía en la app cuando hay que realizarla deliberadamente."
+   ]
+  },
+  {
+   "h2": "Qué hay que dejar bien resuelto en obra antes de alimentar el sensor",
+   "p": [
+    "Decida los ajustes antes de que el dispositivo reciba alimentación, porque esa es la ventaja que ofrece el NFC. Confirme el rango y la configuración de salida que necesita y, en la plataforma actual de sensores de presión diferencial de aire, tenga en cuenta que los rangos son libremente escalables, el caudal volumétrico se calcula y las salidas analógicas son configurables en pasos de 1 V y 1 mA. Confirme el protocolo de bus —los sensores de la nueva plataforma admiten BACnet MS/TP, Modbus RTU y Belimo MP-Bus— para que el dispositivo coincida con la red a la que se conectará. Decida si el NFC debe desactivarse de forma permanente para un edificio con requisitos de seguridad; la app confirma repetidamente porque la desactivación es irreversible. Por último, prevea la ventana de autocalibración en los modelos que ponen a cero cada 12 horas."
+   ]
+  },
+  {
+   "h2": "Cuándo no usar la puesta en marcha por NFC",
+   "p": [
+    "Hay casos en los que la puesta en marcha por NFC no es la opción adecuada. Si el edificio tiene requisitos de seguridad, el NFC puede desactivarse de forma permanente, y como esa acción es irreversible y la app confirma repetidamente, es una decisión que debe tomarse deliberadamente en la fase de configuración, no algo que se revierta después. Si el NFC está desactivado, planifique cómo se configurará y mantendrá el dispositivo sin él. Además, trate el LED de estado con cuidado: como apagado puede significar que el LED se ha desactivado y no un fallo, no se base únicamente en un LED apagado como diagnóstico. Y cuando un modelo autocalibra su punto cero cada 12 horas durante unos 15 segundos, programe las comprobaciones para que esa rutina no se malinterprete como inestabilidad."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Se pueden configurar los sensores de sala Belimo antes de alimentarlos?",
+   "a": "Sí. Los sensores de sala Belimo se ponen en marcha por NFC con la app Belimo Assistant 2 en lugar de DIP switches, y los ajustes pueden escribirse antes de que el dispositivo reciba alimentación. Eso permite configurar los sensores antes o durante la instalación en lugar de esperar a que se energicen, lo que reduce los desplazamientos a ubicaciones en techo o montante y permite confirmar la configuración en la app."
+  },
+  {
+   "q": "¿Qué significa el LED de estado de un sensor Belimo?",
+   "a": "El LED de estado muestra el estado del dispositivo: verde significa operativo, parpadeando significa un aviso, y apagado significa un problema de cableado o de alimentación, o que el LED se ha desactivado. Como apagado puede significar que el LED se desactivó deliberadamente, un LED apagado no es por sí mismo prueba de un fallo: compruebe la alimentación y el cableado antes de suponer que el sensor ha fallado."
+  },
+  {
+   "q": "¿Se puede desactivar el NFC en los sensores Belimo?",
+   "a": "Sí. El NFC puede desactivarse de forma permanente para edificios con requisitos de seguridad. La app Belimo Assistant 2 confirma repetidamente antes de hacerlo porque la desactivación es irreversible. Trátelo como una decisión de la fase de configuración: una vez desactivado el NFC, necesita otro plan para configurar y mantener ese dispositivo, así que confirme el requisito antes de desactivarlo."
+  },
+  {
+   "q": "¿Con qué frecuencia autocalibran el punto cero los sensores Belimo?",
+   "a": "Algunos modelos autocalibran el punto cero cada 12 horas, y la rutina dura unos 15 segundos. Un cambio breve de comportamiento durante esa ventana es esperado. La calibración manual del punto cero también está disponible y se guía en la app Belimo Assistant 2, de modo que puede realizarla deliberadamente cuando sea necesario en lugar de esperar a la rutina automática."
+  },
+  {
+   "q": "¿Qué protocolos admiten los sensores de la nueva plataforma Belimo?",
+   "a": "Los sensores de la nueva plataforma admiten BACnet MS/TP, Modbus RTU y Belimo MP-Bus. Confirme el protocolo que necesita antes de que el sensor reciba alimentación para que el dispositivo coincida con la red a la que se conectará. En la plataforma actual de sensores de presión diferencial de aire, los rangos son libremente escalables, el caudal volumétrico se calcula y las salidas analógicas son configurables en pasos de 1 V y 1 mA."
+  },
+  {
+   "q": "¿Qué debo decidir antes de alimentar un sensor Belimo?",
+   "a": "Decida el rango y la configuración de salida, el protocolo de bus (BACnet MS/TP, Modbus RTU o Belimo MP-Bus) y si el NFC debe desactivarse de forma permanente para un edificio con requisitos de seguridad, recordando que la desactivación es irreversible y que la app confirma repetidamente. Prevea también la ventana de autocalibración en los modelos que ponen a cero cada 12 horas durante unos 15 segundos."
+  }
+ ],
+ "videoId": "KMI-Wb-B6Cc",
+ "videoTitle": "Webinar: How Belimo's Smart Sensors Revolutionize Installation and Building Control",
+ "videoDuration": "PT54M08S",
+ "videoUpload": "2025-12-12",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo sensors product documentation",
+   "url": "https://www.belimo.com/us/en_US/products/sensors",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "Belimo Assistant 2 app documentation",
+   "url": "https://www.belimo.com/us/en_US/products/software",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Belimo sensors and NFC commissioning",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

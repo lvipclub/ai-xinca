@@ -1,0 +1,86 @@
+{
+ "slug": "belimo-sensor-commissioning-nfc",
+ "locale": "de",
+ "title": "Belimo Smart Sensors: NFC-Inbetriebnahme erklärt",
+ "metaTitle": "Belimo Smart Sensor NFC-Inbetriebnahme: Das Wichtigste | XINCA",
+ "description": "Wie Belimo Raumfühler NFC und die Assistant 2 App für die Inbetriebnahme nutzen, was die Status-LED bedeutet und welche Einstellungen vor dem Einschalten festgelegt werden sollten.",
+ "lede": "Die Inbetriebnahme von Raumfühlern vor Ort kostet Zeit, die man selten hat. DIP-Schalter, Einschaltsequenzen und wiederholte Besuche summieren sich. Die aktuellen Raumfühler von Belimo verlagern diese Arbeit auf NFC und die Assistant 2 App, sodass Einstellungen geschrieben werden können, bevor das Gerät mit Spannung versorgt wird – und überprüft werden können, bevor man die Etage verlässt.",
+ "sections": [
+  {
+   "h2": "Was NFC-Inbetriebnahme bei Belimo Smart Sensors bedeutet",
+   "p": [
+    "Belimo Raumfühler werden über NFC mit der Belimo Assistant 2 App in Betrieb genommen statt über DIP-Schalter. Der praktische Unterschied: Einstellungen können in den Fühler geschrieben werden, bevor das Gerät mit Spannung versorgt wird. Man hält ein Smartphone an den Fühler, die App liest oder schreibt die Konfiguration, und das Gerät behält diese Konfiguration, bis es vor Ort bestromt wird. Da keine physischen Schalter gesetzt werden müssen, gibt es keine Mehrdeutigkeit von Schalterstellungen zu prüfen und keine Abdeckung zu entfernen, nur um einen Parameter zu ändern. Dieselbe App führt auch durch die manuelle Nullpunktkalibrierung bei Modellen, die diese unterstützen, sodass Konfiguration und Kalibrierung in einem Werkzeug liegen statt zwischen Hardware und Software aufgeteilt zu sein."
+   ]
+  },
+  {
+   "h2": "Warum das zählt: weniger Zeit vor Ort und weniger Nachbesuche",
+   "p": [
+    "Die Inbetriebnahmezeit auf einer Etage geht üblicherweise für Abläufe verloren, nicht für die Fühler selbst. Bei DIP-Schaltern muss das Gerät in der Regel bestromt und zugänglich sein, bevor man es einstellen kann, und jede Änderung bedeutet, zum Gerät zurückzukehren. Die NFC-Inbetriebnahme ändert die Reihenfolge der Arbeit: Einstellungen können geschrieben werden, bevor der Fühler bestromt wird, sodass die Konfiguration vor oder während der Installation erfolgen kann statt nach dem Einschalten. Das reduziert die Anzahl der Wege zur Decke oder zum Steigschacht und ermöglicht es, die Konfiguration eines Fühlers mit der App zu bestätigen, statt Schalterstellungen zu interpretieren. Für Auftragnehmer, die Etagen in Etappen übergeben, ist die Möglichkeit, Geräte außerhalb der Decke vorzukonfigurieren, die wesentliche Zeitersparnis."
+   ]
+  },
+  {
+   "h2": "So funktioniert es: App, NFC und die Status-LED",
+   "p": [
+    "Sie konfigurieren den Fühler mit der Belimo Assistant 2 App über NFC. Die App schreibt die Einstellungen, und die Status-LED am Gerät zeigt den Zustand an: Grün bedeutet betriebsbereit, Blinken bedeutet einen Hinweis, und Aus bedeutet entweder ein Verdrahtungs- oder Stromversorgungsproblem oder dass die LED deaktiviert wurde. Der letzte Punkt ist bei der Fehlersuche wichtig – eine nicht leuchtende LED ist nicht automatisch ein Fehler. Bei Modellen, die den Nullpunkt alle 12 Stunden selbst kalibrieren, dauert die Routine etwa 15 Sekunden, sodass eine kurze Verhaltensänderung in diesem Fenster zu erwarten ist und kein Defekt. Die manuelle Nullpunktkalibrierung wird in der App geführt, wenn Sie sie gezielt durchführen möchten."
+   ]
+  },
+  {
+   "h2": "Was vor Ort vor der Bestromung des Fühlers geklärt sein muss",
+   "p": [
+    "Legen Sie Ihre Einstellungen fest, bevor das Gerät bestromt wird, denn das ist der Vorteil, den NFC bietet. Bestätigen Sie den benötigten Messbereich und die Ausgangskonfiguration, und beachten Sie bei der aktuellen Plattform der Differenzdruck-Luftfühler, dass Messbereiche frei skalierbar sind, der Volumenstrom berechnet wird und Analogsausgänge in 1-V- und 1-mA-Schritten konfigurierbar sind. Bestätigen Sie das Busprotokoll – die Fühler der neuen Plattform unterstützen BACnet MS/TP, Modbus RTU und Belimo MP-Bus –, damit das Gerät zum Netzwerk passt, dem es beitreten wird. Entscheiden Sie, ob NFC für ein sicherheitskritisches Gebäude dauerhaft deaktiviert werden muss; die App bestätigt mehrfach, weil die Deaktivierung irreversibel ist. Planen Sie schließlich das Selbstkalibrierungsfenster bei Modellen ein, die alle 12 Stunden nullen."
+   ]
+  },
+  {
+   "h2": "Wann NFC-Inbetriebnahme nicht die richtige Wahl ist",
+   "p": [
+    "Es gibt Fälle, in denen die NFC-Inbetriebnahme nicht die richtige Wahl ist. Wenn das Gebäude sicherheitskritisch ist, kann NFC dauerhaft deaktiviert werden – und weil diese Aktion irreversibel ist und die App mehrfach bestätigt, ist dies eine Entscheidung, die bewusst in der Konfigurationsphase getroffen werden sollte und nicht etwas, das später rückgängig gemacht wird. Wenn NFC deaktiviert ist, planen Sie, wie das Gerät ohne NFC konfiguriert und gewartet wird. Gehen Sie auch mit der Status-LED sorgfältig um: Da Aus bedeuten kann, dass die LED deaktiviert wurde statt eines Fehlers, verlassen Sie sich nicht allein auf eine nicht leuchtende LED als Diagnose. Und wo ein Modell seinen Nullpunkt alle 12 Stunden für etwa 15 Sekunden selbst kalibriert, planen Sie Prüfungen so, dass diese Routine nicht als Instabilität fehlinterpretiert wird."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Können Belimo Raumfühler konfiguriert werden, bevor sie bestromt werden?",
+   "a": "Ja. Belimo Raumfühler werden über NFC mit der Belimo Assistant 2 App in Betrieb genommen statt über DIP-Schalter, und Einstellungen können geschrieben werden, bevor das Gerät bestromt wird. So können Sie Fühler vor oder während der Installation konfigurieren, statt zu warten, bis sie bestromt sind, was Wege zu Decken- oder Steigschachtpositionen reduziert und es ermöglicht, die Konfiguration in der App zu bestätigen."
+  },
+  {
+   "q": "Was bedeutet die Status-LED an einem Belimo Fühler?",
+   "a": "Die Status-LED zeigt den Gerätezustand: Grün bedeutet betriebsbereit, Blinken bedeutet einen Hinweis, und Aus bedeutet entweder ein Verdrahtungs- oder Stromversorgungsproblem oder dass die LED deaktiviert wurde. Da Aus bedeuten kann, dass die LED bewusst deaktiviert wurde, ist eine nicht leuchtende LED für sich genommen kein Beweis für einen Fehler – prüfen Sie Stromversorgung und Verdrahtung, bevor Sie annehmen, dass der Fühler ausgefallen ist."
+  },
+  {
+   "q": "Kann NFC bei Belimo Fühlern ausgeschaltet werden?",
+   "a": "Ja. NFC kann für sicherheitskritische Gebäude dauerhaft deaktiviert werden. Die Belimo Assistant 2 App bestätigt mehrfach, bevor sie dies tut, weil die Deaktivierung irreversibel ist. Behandeln Sie dies als Entscheidung in der Konfigurationsphase: Sobald NFC aus ist, benötigen Sie einen anderen Plan für die Konfiguration und Wartung dieses Geräts, daher sollten Sie die Anforderung bestätigen, bevor Sie es deaktivieren."
+  },
+  {
+   "q": "Wie oft kalibrieren Belimo Fühler den Nullpunkt selbst?",
+   "a": "Einige Modelle kalibrieren den Nullpunkt alle 12 Stunden selbst, und die Routine dauert etwa 15 Sekunden. Eine kurze Verhaltensänderung in diesem Fenster ist zu erwarten. Die manuelle Nullpunktkalibrierung ist ebenfalls verfügbar und wird in der Belimo Assistant 2 App geführt, sodass Sie sie bei Bedarf gezielt durchführen können, statt auf die automatische Routine zu warten."
+  },
+  {
+   "q": "Welche Protokolle unterstützen die Fühler der neuen Belimo Plattform?",
+   "a": "Fühler der neuen Plattform unterstützen BACnet MS/TP, Modbus RTU und Belimo MP-Bus. Bestätigen Sie das benötigte Protokoll, bevor der Fühler bestromt wird, damit das Gerät zum Netzwerk passt, dem es beitreten wird. Bei der aktuellen Plattform der Differenzdruck-Luftfühler sind Messbereiche frei skalierbar, der Volumenstrom wird berechnet und Analogsausgänge sind in 1-V- und 1-mA-Schritten konfigurierbar."
+  },
+  {
+   "q": "Was sollte ich entscheiden, bevor ich einen Belimo Fühler bestrome?",
+   "a": "Legen Sie die Messbereichs- und Ausgangskonfiguration fest, das Busprotokoll (BACnet MS/TP, Modbus RTU oder Belimo MP-Bus) und ob NFC für ein sicherheitskritisches Gebäude dauerhaft deaktiviert werden muss – und bedenken Sie, dass die Deaktivierung irreversibel ist und die App mehrfach bestätigt. Planen Sie außerdem das Selbstkalibrierungsfenster bei Modellen ein, die alle 12 Stunden für etwa 15 Sekunden nullen."
+  }
+ ],
+ "videoId": "KMI-Wb-B6Cc",
+ "videoTitle": "Webinar: How Belimo's Smart Sensors Revolutionize Installation and Building Control",
+ "videoDuration": "PT54M08S",
+ "videoUpload": "2025-12-12",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "label": "Belimo sensors product documentation",
+   "url": "https://www.belimo.com/us/en_US/products/sensors",
+   "publisher": "Belimo"
+  },
+  {
+   "label": "Belimo Assistant 2 app documentation",
+   "url": "https://www.belimo.com/us/en_US/products/software",
+   "publisher": "Belimo"
+  }
+ ],
+ "about": "Belimo sensors and NFC commissioning",
+ "videoPublisher": "Belimo",
+ "videoPublisherUrl": "https://www.belimo.com"
+}

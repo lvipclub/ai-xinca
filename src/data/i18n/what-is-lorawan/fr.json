@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "fr",
+ "title": "Qu'est-ce que LoRaWAN ? Guide pratique pour les ingénieurs du bâtiment",
+ "metaTitle": "Qu'est-ce que LoRaWAN ? Guide pratique pour les bâtiments | XINCA",
+ "description": "Fonctionnement de LoRaWAN, coûts d'exploitation, avantages face au Wi-Fi et au BLE, et points à vérifier avant de le prescrire pour un bâtiment commercial.",
+ "lede": "LoRaWAN est un protocole réseau étendu à faible consommation conçu pour des capteurs sur batterie qui transmettent de petits volumes de données sur de longues distances. Ce guide couvre l'architecture du réseau, les portées et capacités réelles, et les cas où LoRaWAN n'est pas le bon choix.",
+ "sections": [
+  {
+   "h2": "Les quatre composants d'un réseau LoRaWAN",
+   "p": [
+    "Les nœuds terminaux sont les capteurs et les contrôleurs. Ils émettent de petites charges utiles selon un cycle d'émission réglementé et restent en veille le reste du temps, ce qui permet à une batterie de durer des années.",
+    "Les passerelles sont les récepteurs radio. Elles convertissent les paquets LoRa en trafic IP et les transmettent en amont. Une passerelle ne décode pas les valeurs des capteurs : c'est un pont transparent.",
+    "Le serveur de réseau gère l'authentification, la suppression des doublons, le débit de données adaptatif et le routage. C'est là qu'un équipement est reconnu comme légitime et que les liaisons descendantes sont planifiées.",
+    "Le serveur d'application transforme les charges utiles en mesures exploitables par le bâtiment : CO₂ en ppm, température, état de fuite, comptage d'occupation. C'est là que résident votre tableau de bord, l'intégration GTB ou les analyses."
+   ]
+  },
+  {
+   "h2": "Portée et capacité en pratique",
+   "p": [
+    "Milesight annonce environ 2 km en milieu urbain dense et jusqu'à 15 km en zone rurale en visée directe. Considérez ces valeurs comme des cas optimaux. Le béton, les montants métalliques, les gaines techniques et les locaux techniques en sous-sol entament le bilan de liaison, et une passerelle placée dans une colonne montante ne couvrira pas les plateaux pour lesquels elle a été prescrite.",
+    "Une seule passerelle peut desservir des milliers de nœuds, mais le temps de parole radio est la véritable contrainte. Un capteur qui remonte toutes les 15 minutes représente une charge très différente d'un capteur qui remonte toutes les 30 secondes. Quand la conception devient tendue, la solution est généralement un intervalle de remontée plus long ou une seconde passerelle, pas une antenne plus grande."
+   ]
+  },
+  {
+   "h2": "La sécurité fait partie du protocole, ce n'est pas un ajout",
+   "p": [
+    "LoRaWAN chiffre les charges utiles avec AES-128 à l'aide de clés propres à chaque équipement. Les équipements rejoignent le réseau via une procédure d'adhésion qui les authentifie avant qu'ils puissent envoyer des données applicatives, et les contrôles d'intégrité des messages empêchent l'acceptation de trames altérées. Le matériel de clé peut être renouvelé par voie hertzienne.",
+    "Pour un exploitant de bâtiment, l'enjeu tient moins au détail cryptographique qu'à une question d'achat : qui détient les clés racines, et que deviennent les capteurs lorsque le fournisseur de plateforme change ? Posez la question avant d'acheter, pas après."
+   ]
+  },
+  {
+   "h2": "Là où LoRaWAN trouve sa place",
+   "p": [
+    "Il excelle lorsque les équipements sont nombreux, dispersés, sur batterie et émettent de très petits messages : mesure de la QAI et du CO₂, sous-comptage, détection de fuites et d'inondations, détection d'occupation et de postes de travail, enregistrement de température en chaîne du froid, surveillance de niveaux de cuves et de conteneurs.",
+    "Comme il fonctionne dans les bandes ISM non licenciées, il n'y a ni contrat SIM par équipement ni redevance de connectivité récurrente au niveau du capteur. Le coût se situe dans les passerelles et la plateforme, ce qui explique pourquoi LoRaWAN s'impose souvent sur les projets de quelques dizaines à plusieurs milliers de points."
+   ]
+  },
+  {
+   "h2": "Là où il ne convient pas",
+   "p": [
+    "Ce n'est ni un transport vidéo, ni un canal de distribution de firmware, ni un bus de contrôle temps réel strict. Si vous avez besoin d'une régulation en boucle fermée inférieure à la seconde, utilisez un bus de terrain filaire. Si vous devez diffuser des flux caméra, utilisez Wi-Fi HaLow, Ethernet ou 4G/5G.",
+    "Le test honnête : si le capteur peut attendre une minute avant sa prochaine remontée et que le message tient en quelques dizaines d'octets, LoRaWAN est candidat. Si l'une des deux réponses est non, il ne l'est pas."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que signifie LoRaWAN ?",
+   "a": "Long Range Wide Area Network. C'est une couche de contrôle d'accès au support bâtie sur la modulation radio LoRa, normalisée par la LoRa Alliance et conçue pour des équipements à faible consommation émettant de petites charges utiles sur plusieurs kilomètres."
+  },
+  {
+   "q": "Quelle portée peut atteindre un capteur LoRaWAN ?",
+   "a": "Milesight annonce environ 2 km en milieu urbain et jusqu'à 15 km en zone rurale en visée directe. En intérieur, comptez quelques étages par passerelle dans un bâtiment commercial, et prévoyez une étude de site plutôt que de vous fier à la valeur de la fiche technique."
+  },
+  {
+   "q": "Les capteurs LoRaWAN nécessitent-ils une carte SIM ou un forfait données ?",
+   "a": "Non. LoRaWAN fonctionne dans les bandes ISM non licenciées, il n'y a donc pas d'abonnement cellulaire par équipement. Vous payez les passerelles, le backhaul et la plateforme, pas la connectivité de chaque capteur."
+  },
+  {
+   "q": "Combien de temps durent réellement les batteries LoRaWAN ?",
+   "a": "Des années, pas des mois, mais cette durée dépend de l'intervalle de remontée, du facteur d'étalement et de la taille de la charge utile. Un intervalle de 15 minutes sur une petite charge utile est très différent d'un intervalle de 30 secondes ; recalculez toujours pour votre propre intervalle plutôt que d'accepter le chiffre annoncé."
+  },
+  {
+   "q": "LoRaWAN est-il suffisamment sécurisé pour les données du bâtiment ?",
+   "a": "Les charges utiles sont chiffrées avec AES-128 à l'aide de clés propres à chaque équipement, les équipements s'authentifient à l'adhésion et les contrôles d'intégrité des messages rejettent les trames altérées. Le risque pratique réside dans la garde des clés et l'enfermement propriétaire, pas dans la couche radio."
+  },
+  {
+   "q": "Une seule passerelle peut-elle couvrir tout un bâtiment ?",
+   "a": "Souvent oui pour des capteurs répartis sur plusieurs étages, si la passerelle est placée judicieusement — généralement en hauteur, au centre et à l'écart de la colonne montante. C'est la capacité de temps de parole, et non la couverture, qui limite un déploiement dense."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

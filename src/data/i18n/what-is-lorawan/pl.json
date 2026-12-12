@@ -1,0 +1,81 @@
+{
+ "slug": "what-is-lorawan",
+ "locale": "pl",
+ "title": "Czym jest LoRaWAN? Praktyczny przewodnik dla inżynierów budownictwa",
+ "metaTitle": "Czym jest LoRaWAN? Praktyczny przewodnik dla budynków | XINCA",
+ "description": "Jak działa LoRaWAN, ile kosztuje jego eksploatacja, gdzie przewyższa Wi-Fi i BLE oraz co sprawdzić przed jego specyfikacją dla budynku komercyjnego.",
+ "lede": "LoRaWAN to niskomocowy protokół sieci rozległej stworzony dla czujników zasilanych bateryjnie, które przesyłają niewielkie ilości danych na duże odległości. Ten przewodnik opisuje, jak zbudowana jest sieć, jak w praktyce wyglądają zasięg i pojemność oraz gdzie LoRaWAN jest złym wyborem.",
+ "sections": [
+  {
+   "h2": "Cztery elementy sieci LoRaWAN",
+   "p": [
+    "Węzły końcowe to czujniki i sterowniki. Nadają niewielkie pakiety według harmonogramu radiowego z cyklicznym dostępem do kanału, a resztę czasu pozostają w uśpieniu — dlatego bateria może wystarczyć na lata.",
+    "Bramy to odbiorniki radiowe. Konwertują pakiety LoRa na ruch IP i przekazują je dalej w górę. Brama nie dekoduje wartości z czujników — jest przezroczystym mostem.",
+    "Serwer sieciowy obsługuje uwierzytelnianie, eliminację duplikatów, adaptacyjną szybkość transmisji i routing. To tutaj urządzenie jest rozpoznawane jako legalne i tutaj planowane są transmisje w dół.",
+    "Serwer aplikacji zamienia pakiety na odczyty użyteczne dla budynku: CO₂ w ppm, temperaturę, status wycieku, liczbę osób. Tutaj znajduje się Twój dashboard, integracja z BMS lub analityka."
+   ]
+  },
+  {
+   "h2": "Zasięg i pojemność w praktyce",
+   "p": [
+    "Milesight podaje około 2 km w gęstych warunkach miejskich i do 15 km w terenie otwartym z widocznością. Należy traktować te wartości jako najlepsze przypadki. Beton, profile metalowe, rdzenie windowe i pomieszczenia techniczne w piwnicach obniżają budżet łącza, a brama umieszczona w szachcie nie pokryje kondygnacji, dla których została zaprojektowana.",
+    "Pojedyncza brama może obsłużyć tysiące węzłów, ale rzeczywistym ograniczeniem jest czas antenowy. Czujnik raportujący co 15 minut to zupełnie inne obciążenie niż ten raportujący co 30 sekund. Gdy projekt staje się napięty, rozwiązaniem jest zwykle dłuższy interwał raportowania lub druga brama, a nie większa antena."
+   ]
+  },
+  {
+   "h2": "Bezpieczeństwo jest częścią protokołu, a nie dodatkiem",
+   "p": [
+    "LoRaWAN szyfruje pakiety za pomocą AES-128 z kluczami unikalnymi dla każdego urządzenia. Urządzenia dołączają do sieci poprzez procedurę join, która uwierzytelnia je, zanim będą mogły wysłać dane aplikacji, a kontrole integralności wiadomości blokują akceptację zmodyfikowanych ramek. Materiał kluczy można rotować drogą radiową.",
+    "Dla operatora budynku ma to znaczenie nie tyle jako szczegół kryptograficzny, ile jako pytanie przy zakupie: kto przechowuje klucze główne i co stanie się z czujnikami, gdy zmieni się dostawca platformy? Zapytaj przed zakupem, nie po."
+   ]
+  },
+  {
+   "h2": "Gdzie LoRaWAN znajduje swoje miejsce",
+   "p": [
+    "Jest najsilniejszy tam, gdzie urządzenia są liczne, rozproszone, zasilane bateryjnie i wysyłają drobne wiadomości: pomiar IAQ i CO₂, podliczniki, wykrywanie wycieków i zalania, czujniki obecności i zajętości biurek, rejestracja temperatury w łańcuchu chłodniczym, monitorowanie poziomu w zbiornikach i koszach.",
+    "Ponieważ działa w nielicencjonowanych pasmach ISM, nie ma umowy SIM na urządzenie ani cyklicznych opłat za łączność na poziomie czujnika. Koszty skupiają się w bramach i platformie — dlatego LoRaWAN wygrywa w projektach od kilkudziesięciu do kilku tysięcy punktów."
+   ]
+  },
+  {
+   "h2": "Gdzie się nie sprawdza",
+   "p": [
+    "Nie służy do transmisji wideo, dystrybucji firmware'u ani jako magistrala sterowania w czasie rzeczywistym. Jeśli potrzebujesz sterowania w pętli zamkniętej z czasem poniżej sekundy, użyj przewodowej magistrali fieldbus. Jeśli potrzebujesz strumieniować obraz z kamer, użyj Wi-Fi HaLow, Ethernetu lub 4G/5G.",
+    "Uczciwy test: jeśli czujnik może poczekać minutę na następną transmisję w górę, a wiadomość mieści się w kilkudziesięciu bajtach, LoRaWAN jest kandydatem. Jeśli którakolwiek odpowiedź brzmi „nie”, to nie jest."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Co oznacza skrót LoRaWAN?",
+   "a": "Long Range Wide Area Network. To warstwa kontroli dostępu do medium zbudowana na modulacji radiowej LoRa, standaryzowana przez LoRa Alliance i zaprojektowana dla urządzeń niskomocowych wysyłających niewielkie pakiety na odległości kilku kilometrów."
+  },
+  {
+   "q": "Jaki zasięg może osiągnąć czujnik LoRaWAN?",
+   "a": "Milesight podaje około 2 km w środowisku miejskim i do 15 km w terenie otwartym z widocznością. Wewnątrz budynku komercyjnego licz na kilka kondygnacji na bramę i zaplanuj wizję lokalną zamiast ufać wartości z karty katalogowej."
+  },
+  {
+   "q": "Czy czujniki LoRaWAN wymagają karty SIM lub planu danych?",
+   "a": "Nie. LoRaWAN działa w nielicencjonowanych pasmach ISM, więc nie ma abonamentu komórkowego na urządzenie. Płacisz za bramy, backhaul i platformę, a nie za łączność każdego czujnika."
+  },
+  {
+   "q": "Jak długo faktycznie wytrzymują baterie w LoRaWAN?",
+   "a": "Lata, nie miesiące, ale ta wartość zależy od interwału raportowania, współczynnika rozproszenia i rozmiaru pakietu. Interwał 15 minut przy małym pakiecie to coś zupełnie innego niż 30 sekund; zawsze przelicz dla własnego interwału, zamiast przyjmować wartość nagłówkową."
+  },
+  {
+   "q": "Czy LoRaWAN jest wystarczająco bezpieczny dla danych budynkowych?",
+   "a": "Pakiety są szyfrowane za pomocą AES-128 z kluczami per urządzenie, urządzenia uwierzytelniają się przy dołączaniu, a kontrole integralności wiadomości odrzucają zmodyfikowane ramki. Praktyczne ryzyko dotyczy przechowywania kluczy i uzależnienia od dostawcy, a nie warstwy radiowej."
+  },
+  {
+   "q": "Czy jedna brama może pokryć cały budynek?",
+   "a": "Często tak, dla czujników rozproszonych na kondygnacjach, jeśli brama jest rozsądnie umieszczona — zwykle wysoko, centralnie i z dala od szachtu. To pojemność czasu antenowego, a nie zasięg, ogranicza gęste wdrożenie."
+  }
+ ],
+ "videoId": "GAnnXN_yrcQ",
+ "videoTitle": "LoRaWAN Explained: The Guide from Theory to Practical",
+ "videoDuration": "PT4M43S",
+ "videoUpload": "2023-07-17",
+ "updated": "2026-12-03",
+ "about": "LoRaWAN and low-power wide-area networks",
+ "videoPublisher": "Milesight IoT",
+ "videoPublisherUrl": "https://www.milesight.com"
+}

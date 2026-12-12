@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "nl",
+ "title": "Gemotoriseerde zonekleppen: werking en wanneer u er een gebruikt",
+ "metaTitle": "Zoneklep gids: aan/uit vs modulerend | XINCA",
+ "description": "Hoe gemotoriseerde zonekleppen werken, hoe ze in een verwarmingscircuit worden aangestuurd, veelvoorkomende storingen en hoe u kiest tussen aan/uit- en modulerende kleppen.",
+ "lede": "Een zoneklep die open blijft staan, zoemt of de pomp niet inschakelt, kan van een eenvoudig verwarmingscircuit een terugroepactie maken. Begrijpen wat een gemotoriseerde zoneklep doet, hoe deze wordt geschakeld en of een aan/uit- of modulerende unit bij de belasting past, voorkomt de meeste van deze problemen vóór installatie.",
+ "sections": [
+  {
+   "h2": "Wat een gemotoriseerde zoneklep doet",
+   "p": [
+    "Een gemotoriseerde zoneklep regelt de waterstroom door een deel van een verwarmings- of koelcircuit. De Honeywell V4043 biedt bijvoorbeeld aan/uit-rechte-doorstroming van water en bestaat uit een aandrijfmotor en een klephuis. Bij een aan/uit-klep stuurt de actuator de klep volledig open of volledig dicht op basis van een geschakeld contact van een thermostaat of regelaar. De klep blijft niet in tussenstanden staan. Sommige modellen, zoals bepaalde V8043 5000-serie units die zijn ontworpen voor voedingswater tot 300 psi bedrijfsdruk, hebben een geïntegreerde hulpeindschakelaar. Die schakelaar maakt het mogelijk hulpapparatuur te sequencen, bijvoorbeeld een pomp of brander pas te starten nadat de klep open is."
+   ]
+  },
+  {
+   "h2": "Waar de zoneklep in het circuit zit",
+   "p": [
+    "De klep wordt geïnstalleerd in de leidingen die één zone bedienen, zodat deze de stroom naar die belasting isoleert of toelaat in plaats van naar het hele systeem. Een tweewegklep varieert de stroom door de belasting; een driewegklep leidt de stroom om tussen twee trajecten. De actuator is bedraad naar de thermostaat of regelaar die warmte vraagt, en het klephuis zit in de aanvoer- of retourleiding zoals het ontwerp vereist. Waar een hulpeindschakelaar is gemonteerd, is deze bedraad in het regelcircuit van de pomp of brander, zodat apparatuur pas draait nadat de klep zijn open positie heeft bereikt. Deze sequentie beschermt de ketel en pomp tegen dead-heading tegen een gesloten klep."
+   ]
+  },
+  {
+   "h2": "Hoe de klep wordt aangestuurd",
+   "p": [
+    "Aan/uit-kleppen worden aangestuurd door een geschakeld contact van een thermostaat of regelaar, niet door een proportioneel signaal. Het contact sluit, de aandrijfmotor opent de klep en de eindschakelaar bevestigt de positie indien aanwezig. Wanneer het contact opent, zet de actuator de klep terug naar gesloten. Een modulerende klep is anders: deze ontvangt een 0-10 V- of vergelijkbaar signaal en blijft in tussenstanden om stroom of temperatuur te regelen. Ook het gedrag van de actuator bij stroomuitval is belangrijk. Veerterugkerende actuatoren sturen de klep naar een gedefinieerde positie bij stroomuitval; niet-veerterugkerende actuatoren blijven staan waar ze zijn. De V4043 heeft een handmatige opener, zodat de klep tijdens een stroomstoring kan worden bediend en terugkeert naar zijn automatische positie wanneer de stroom wordt hersteld."
+   ]
+  },
+  {
+   "h2": "Wat er op locatie misgaat",
+   "p": [
+    "De meeste storingen zijn terug te voeren op aannames over de bedrading of het gedrag van de actuator. Klemmarkeringen en draadkleuren verschillen per model, dus het bedradingsschema op de actuator is bepalend, niet een vuistregel. Een klep die nooit opent kan een probleem met het regelcontact zijn in plaats van een defecte motor; een klep die de pomp nooit start kan een eindschakelaar hebben die op het verkeerde circuit is aangesloten. Een klep die na stroomuitval blijft staan kan een niet-veerterugkerende unit zijn die doet waarvoor hij is ontworpen. De handmatige opener op de V4043 maakt bediening tijdens stroomuitval mogelijk, maar de klep keert terug naar zijn automatische positie wanneer de stroom wordt hersteld, dus het is geen permanente override. Controleer het schema voordat u de actuator afkeurt."
+   ]
+  },
+  {
+   "h2": "Kiezen tussen aan/uit en modulerend",
+   "p": [
+    "Kies een aan/uit-klep wanneer de zone aan/uit-regeling nodig heeft: de thermostaat vraagt, de klep opent, de pomp of brander wordt via de eindschakelaar gesequenced en de zone draait op ontwerpdebiet. Dit past bij de meeste huishoudelijke en kleine commerciële zonering. Kies een modulerende klep wanneer de belasting tussentijdse stroom- of temperatuurregeling nodig heeft, omdat deze een 0-10 V- of vergelijkbaar signaal ontvangt en in tussenstanden blijft in plaats van volledig open of dicht. Bepaal vervolgens tweeweg versus drieweg: een tweewegklep varieert de stroom door de belasting, een driewegklep leidt de stroom om tussen twee trajecten. Specificeer ten slotte veerterugkerende of niet-veerterugkerende actuatie afhankelijk van wat het systeem bij stroomuitval moet doen."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Wat is het verschil tussen een aan/uit- en een modulerende zoneklep?",
+   "a": "Een aan/uit-klep is volledig open of volledig gesloten en wordt aangestuurd door een geschakeld contact van een thermostaat of regelaar. Een modulerende klep ontvangt een 0-10 V- of vergelijkbaar signaal en blijft in tussenstanden om stroom of temperatuur te regelen. Aan/uit past bij aan/uit-zonering; modulerend past bij belastingen die proportionele regeling nodig hebben."
+  },
+  {
+   "q": "Hoe wordt een gemotoriseerde zoneklep aangestuurd?",
+   "a": "Een aan/uit-klep wordt aangestuurd door een geschakeld contact van een thermostaat of regelaar, niet door een proportioneel signaal. Het contact sluit en de actuator opent de klep; wanneer deze opent, kan een eindschakelaar indien aanwezig een pomp of brander starten. Wanneer het contact opent, keert de klep terug naar gesloten."
+  },
+  {
+   "q": "Wat doet een hulpeindschakelaar op een zoneklep?",
+   "a": "Een geïntegreerde hulpeindschakelaar maakt sequencing van hulpapparatuur mogelijk, bijvoorbeeld een pomp of brander pas starten nadat de klep open is. Bepaalde modellen van de V8043 5000-serie hebben deze functie. Het voorkomt dat de pomp of brander draait tegen een gesloten klep."
+  },
+  {
+   "q": "Kan ik een zoneklep handmatig openen tijdens een stroomstoring?",
+   "a": "De Honeywell V4043 heeft een handmatige opener, zodat de klep tijdens een stroomstoring kan worden bediend. De klep keert terug naar zijn automatische positie wanneer de stroom wordt hersteld, dus de handmatige opener is voor tijdelijke bediening, geen permanente override. Raadpleeg het actuator-schema voor de juiste procedure."
+  },
+  {
+   "q": "Moet ik een tweeweg- of drieweg-zoneklep gebruiken?",
+   "a": "Een tweewegklep varieert de stroom door de belasting, dus past bij een zone die eenvoudig aan of uit wordt geschakeld. Een driewegklep leidt de stroom om tussen twee trajecten, wat past bij omschakel- of omleidingsopstellingen. De keuze hangt af van de leidingen en wat de zone moet doen, niet van de actuator."
+  },
+  {
+   "q": "Waarom komt mijn zoneklepbedrading niet overeen met het schema?",
+   "a": "Klemmarkeringen en draadkleuren verschillen per model, dus het bedradingsschema op de actuator is bepalend, niet een vuistregel. Bedraad altijd volgens het schema dat bij die actuator is geleverd. Als de klep niet opent of de pomp niet start, controleer het regelcontact en het eindschakelaarcircuit voordat u de actuator vervangt."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

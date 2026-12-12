@@ -1,0 +1,86 @@
+{
+ "slug": "differential-pressure-transmitter-selection",
+ "locale": "de",
+ "title": "So wählen Sie einen Differenzdruckmessumformer aus",
+ "metaTitle": "Differenzdruckmessumformer auswählen | XINCA",
+ "description": "Auswahl und Installation eines Differenzdruckmessumformers: Messbereich, Montage, Verdrahtung und Drift für zuverlässige Langzeitmesswerte.",
+ "lede": "Ein Differenzdruckmessumformer ist nur nützlich, wenn sein Messwert auch nach der Installation vertrauenswürdig bleibt. Messbereich, Montage, Verdrahtung und Drift beeinflussen die Langzeitgenauigkeit. Dieser Leitfaden erläutert, wie Sie einen Series MS Magnesense Messumformer auswählen und installieren, damit Gebäudetechnik-Ingenieure und Fachinstallateure über Jahre zuverlässige Messwerte erhalten.",
+ "sections": [
+  {
+   "h2": "Was ein Differenzdruckmessumformer misst",
+   "p": [
+    "Der Series MS Magnesense misst den Differenzdruck von Luft und nicht brennbaren, kompatiblen Gasen. Er kann auch so eingestellt werden, dass er die Luftgeschwindigkeit ausgibt, was ihn sowohl für die Durchflussverifizierung als auch für die Drucküberwachung nützlich macht. Die Messung ist die Differenz zwischen zwei Druckanschlüssen, daher müssen sowohl die Hoch- als auch die Niederdruckseite korrekt angeschlossen sein, damit der Messwert eine Aussagekraft hat. Der Prozessanschluss ist ein Schlauch mit 3/16 Zoll Innendurchmesser. Das Gehäuse ist NEMA 4X (IP66), sodass das Gerät in Bereichen installiert werden kann, die abgespritzt werden oder Staub und Feuchtigkeit ausgesetzt sein können. Zu verstehen, was das Gerät tatsächlich vergleicht, ist der erste Schritt zu einem vertrauenswürdigen Messwert."
+   ]
+  },
+  {
+   "h2": "Den richtigen Messbereich auswählen",
+   "p": [
+    "Die Messbereichsauswahl bestimmt sowohl die Auflösung als auch die Genauigkeit. Der Series MS bietet Messbereiche von 0,25, 0,5, 2, 5, 10, 15 und 25 in w.c. sowie Messbereiche von 0,1 in w.c. und 1 in w.c. Die Genauigkeit beträgt +/-1 % des Messbereichsendwerts bei den Bereichen 0,25, 0,5, 2, 5, 10, 15 und 25 in w.c. und +/-2 % bei den Bereichen 0,1 in w.c. und 1 in w.c. sowie bei allen bidirektionalen Bereichen. Wählen Sie einen Messbereich, in dem der normale Betriebsdruck im oberen Teil der Spanne liegt, da die Genauigkeit als Prozentsatz des Messbereichsendwerts angegeben wird. Ein Gerät, das weit über dem tatsächlichen Druck dimensioniert ist, hat einen größeren absoluten Fehler. Der maximale Betriebsdruck beträgt 1 psi, mit einer Berstdruckfestigkeit von 10 psi."
+   ]
+  },
+  {
+   "h2": "Montage für einen stabilen Messwert",
+   "p": [
+    "Montieren Sie den Messumformer auf einer vertikalen Fläche mit den Anschlüssen nach unten. Diese Ausrichtung verhindert das Eindringen von Feuchtigkeit in die Anschlüsse oder die Kabeleinführung und hält die Membran vertikal, sodass die Schwerkraft sie nicht beeinflusst. Bei der Kanalmontage halten Sie die Sonde von Ventilatoren, Ecken, Heiz- und Kühlregistern und anderen Geräten fern, die den zu messenden Druck stören. Diese Störungen erzeugen Turbulenzen und falsche Differenzdrücke, die durch keine Kalibrierung korrigiert werden können. Das Gehäuse ist NEMA 4X (IP66), aber diese Schutzart setzt eine korrekte Installation des Geräts voraus. Ein ungünstiger Montageort ist eine der häufigsten Ursachen dafür, dass ein Messumformer scheinbar driftet oder falsch anzeigt."
+   ]
+  },
+  {
+   "h2": "Den Messumformer korrekt verdrahten",
+   "p": [
+    "Die Verdrahtung hängt vom gewählten Gerät ab. Zweileiter-Geräte benötigen 10-35 VDC und geben 4-20 mA aus; sie dürfen nicht mit Wechselstrom betrieben werden. Dreileiter-Geräte benötigen 17-36 VDC oder isolierte 21,6-33 VAC und geben 0-10 V oder 0-5 V aus. Prüfen Sie, ob die Versorgung zum Gerät passt, bevor Sie Spannung anlegen, und halten Sie die Kabeleinführung als Teil der Montageausrichtung nach unten. Der Ausgangstyp beeinflusst auch, wie das Signal von der Gebäudeleittechnik interpretiert wird. Für Pitotrohre und ähnliche Durchflusssensoren kann ein Wurzelausgang gewählt werden; dieser wandelt einen Druckmesswert in einen Geschwindigkeitsmesswert um. Stellen Sie den Ausgangsmodus vor der Inbetriebnahme ein, damit die GLT das erwartete Signal erhält."
+   ]
+  },
+  {
+   "h2": "Den Messwert über Jahre genau halten",
+   "p": [
+    "Die Stabilität beträgt +/-1 % des Messbereichsendwerts pro Jahr, daher sind gewisse Änderungen über die Zeit normal. Eine jährliche Nachkalibrierung wird empfohlen. Das Belüften beider Anschlüsse zur Atmosphäre und das erneute Nullabgleichen ist die routinemäßige Feldprüfung. Nullpunkt und Spanne werden mit digitalen Drucktasten eingestellt, und die Werkskalibrierung wird durch Halten beider Tasten für etwa 4 bis 5 Sekunden wiederhergestellt. Die Ansprechzeit ist eine feldjustierbare Zeitkonstante von 0,5 bis 15 Sekunden, was einer 95-%-Ansprechzeit von 1,5 bis 45 Sekunden entspricht; eine längere Zeitkonstante glättet verrauschte Messwerte, verlangsamt aber die Reaktion auf reale Änderungen. Das Gerät ist nicht im Feld wartbar; zeigt eine Prüfung einen Fehler über den Nullabgleich hinaus, ist der Austausch der praktikable Weg."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was misst ein Differenzdruckmessumformer?",
+   "a": "Er misst die Differenz zwischen zwei Druckanschlüssen. Der Series MS Magnesense misst den Differenzdruck von Luft und nicht brennbaren, kompatiblen Gasen und kann so eingestellt werden, dass er die Luftgeschwindigkeit ausgibt. Beide Anschlüsse müssen korrekt verbunden sein, damit der Messwert aussagekräftig ist. Der Prozessanschluss ist ein Schlauch mit 3/16 Zoll Innendurchmesser, und das Gehäuse ist NEMA 4X (IP66)."
+  },
+  {
+   "q": "Wie wähle ich den Messbereich für einen Differenzdruckmessumformer?",
+   "a": "Wählen Sie einen Messbereich, in dem der normale Betriebsdruck im oberen Teil der Spanne liegt, da die Genauigkeit ein Prozentsatz des Messbereichsendwerts ist. Der Series MS bietet Messbereiche von 0,25, 0,5, 2, 5, 10, 15 und 25 in w.c. sowie Messbereiche von 0,1 in w.c. und 1 in w.c. Die Genauigkeit beträgt +/-1 % des Messbereichsendwerts bei den meisten Bereichen und +/-2 % bei 0,1 in w.c., 1 in w.c. und allen bidirektionalen Bereichen."
+  },
+  {
+   "q": "Wie sollte ein Differenzdruckmessumformer montiert werden?",
+   "a": "Montieren Sie ihn auf einer vertikalen Fläche mit den Anschlüssen nach unten, damit keine Feuchtigkeit in die Anschlüsse oder die Kabeleinführung eindringen kann und die Membran vertikal bleibt, sodass die Schwerkraft sie nicht beeinflusst. Bei der Kanalmontage halten Sie die Sonde von Ventilatoren, Ecken, Heiz- und Kühlregistern und anderen Geräten fern, die den zu messenden Druck stören. Korrekte Ausrichtung und Position verhindern viele scheinbare Messfehler."
+  },
+  {
+   "q": "Kann ich einen Zweileiter-Messumformer mit Wechselstrom betreiben?",
+   "a": "Nein. Zweileiter-Geräte benötigen 10-35 VDC und geben 4-20 mA aus; sie dürfen nicht mit Wechselstrom betrieben werden. Dreileiter-Geräte benötigen 17-36 VDC oder isolierte 21,6-33 VAC und geben 0-10 V oder 0-5 V aus. Prüfen Sie die Versorgung gegen das Gerät, bevor Sie Spannung anlegen, und bestätigen Sie den von der Gebäudeleittechnik erwarteten Ausgangstyp, damit das Signal korrekt interpretiert wird."
+  },
+  {
+   "q": "Wie oft sollte ein Differenzdruckmessumformer nachkalibriert werden?",
+   "a": "Eine jährliche Nachkalibrierung wird empfohlen. Die Stabilität beträgt +/-1 % des Messbereichsendwerts pro Jahr, daher sind gewisse Änderungen über die Zeit normal. Das Belüften beider Anschlüsse zur Atmosphäre und das erneute Nullabgleichen ist die routinemäßige Feldprüfung. Nullpunkt und Spanne werden mit digitalen Drucktasten eingestellt, und die Werkskalibrierung wird durch Halten beider Tasten für etwa 4 bis 5 Sekunden wiederhergestellt. Das Gerät ist nicht im Feld wartbar."
+  },
+  {
+   "q": "Wie erhalte ich einen Geschwindigkeitsmesswert von einem Differenzdruckmessumformer?",
+   "a": "Wählen Sie den Wurzelausgang. Für Pitotrohre und ähnliche Durchflusssensoren kann ein Wurzelausgang gewählt werden; dieser wandelt einen Druckmesswert in einen Geschwindigkeitsmesswert um. Der Series MS kann so eingestellt werden, dass er die Luftgeschwindigkeit ausgibt. Stellen Sie den Ausgangsmodus vor der Inbetriebnahme ein, damit die Gebäudeleittechnik das erwartete Signal erhält und Geschwindigkeit statt Druck anzeigt."
+  }
+ ],
+ "videoId": "9OgIu551Owc",
+ "videoTitle": "Magnesense Differential Pressure Transmitter | Series MS",
+ "videoDuration": "PT2M23S",
+ "videoUpload": "2024-03-01",
+ "updated": "2026-12-10",
+ "sources": [
+  {
+   "label": "Dwyer Bulletin A-26, Series MS installation and operating instructions (PDF)",
+   "url": "https://assets.dwyeromega.com/manuals-do/A_26_Instruction_Manual_(ranges_lower_than_10).pdf",
+   "publisher": "Dwyer Instruments"
+  },
+  {
+   "label": "Dwyer Series MS Magnesense data sheet (PDF)",
+   "url": "https://assets.alliedelec.com/image/upload/v1578308486/Datasheets/e4886e43200c9f3a508c34953cf5f6cf.pdf",
+   "publisher": "Dwyer Instruments"
+  }
+ ],
+ "about": "Differential pressure measurement",
+ "videoPublisher": "Dwyer Instruments",
+ "videoPublisherUrl": "https://www.dwyer-inst.com"
+}

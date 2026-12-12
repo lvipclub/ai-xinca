@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "pt-BR",
+ "title": "Válvulas de zona motorizadas: como funcionam e quando usar uma",
+ "metaTitle": "Guia de válvula de zona motorizada: duas posições vs modulante | XINCA",
+ "description": "Como funcionam as válvulas de zona motorizadas, como são controladas em um circuito de aquecimento, falhas comuns e como escolher entre válvulas de duas posições e modulantes.",
+ "lede": "Uma válvula de zona que trava aberta, zumbe ou não dá partida na bomba pode transformar um circuito de aquecimento simples em uma visita de retorno. Entender o que uma válvula de zona motorizada faz, como é acionada e se uma unidade de duas posições ou modulante atende à carga evita a maioria desses problemas antes da instalação.",
+ "sections": [
+  {
+   "h2": "O que uma válvula de zona motorizada faz",
+   "p": [
+    "Uma válvula de zona motorizada controla o fluxo de água através de uma seção de um circuito de aquecimento ou resfriamento. A Honeywell V4043, por exemplo, fornece controle de duas posições, de passagem direta, para água, e consiste em um motor atuador e um corpo de válvula. Em uma válvula de duas posições, o atuador leva a válvula à posição totalmente aberta ou totalmente fechada em resposta a um contato comutado de um termostato ou controlador. Ela não fica em posições intermediárias. Alguns modelos, como certas unidades da série V8043 5000 classificadas para água de alimentação com pressão operacional de até 300 psi, incluem um fim de curso auxiliar integrado. Esse switch permite o sequenciamento de equipamentos auxiliares, por exemplo, dar partida em uma bomba ou queimador somente depois que a válvula estiver aberta."
+   ]
+  },
+  {
+   "h2": "Onde a válvula de zona se posiciona no circuito",
+   "p": [
+    "A válvula é instalada na tubulação que atende uma zona, de modo que isola ou admite fluxo para aquela carga, e não para o sistema inteiro. Uma válvula de duas vias varia o fluxo através da carga; uma válvula de três vias desvia o fluxo entre dois caminhos. O atuador é ligado ao termostato ou controlador que solicita calor, e o corpo da válvula fica na tubulação de alimentação ou retorno conforme o projeto exigir. Quando um fim de curso auxiliar está instalado, ele é ligado ao circuito de controle da bomba ou queimador para que o equipamento funcione somente após a válvula atingir sua posição aberta. Esse sequenciamento protege a caldeira e a bomba de operar contra uma válvula fechada."
+   ]
+  },
+  {
+   "h2": "Como a válvula é controlada",
+   "p": [
+    "Válvulas de duas posições são acionadas por um contato comutado de um termostato ou controlador, não por um sinal proporcional. O contato fecha, o motor do atuador leva a válvula a abrir, e o fim de curso confirma a posição, se houver um instalado. Quando o contato abre, o atuador retorna a válvula para fechada. Uma válvula modulante é diferente: ela recebe um sinal de 0-10 V ou similar e fica em posições intermediárias para controlar vazão ou temperatura. O comportamento do atuador em caso de perda de energia também importa. Atuadores com retorno por mola levam a válvula a uma posição definida quando há perda de energia; atuadores sem retorno por mola permanecem onde estão. A V4043 possui um abridor manual, de modo que a válvula pode ser operada durante uma falha de energia e retorna à sua posição automática quando a energia é restabelecida."
+   ]
+  },
+  {
+   "h2": "O que dá errado em campo",
+   "p": [
+    "A maioria das falhas remonta a premissas de fiação ou ao comportamento do atuador. As marcações dos terminais e as cores dos fios diferem entre modelos, portanto o diagrama de fiação no atuador é a autoridade, não uma regra geral. Uma válvula que nunca abre pode ser um problema de contato de controle, e não um motor com falha; uma válvula que nunca dá partida na bomba pode ter um fim de curso ligado ao circuito errado. Uma válvula que permanece na mesma posição após uma falha de energia pode ser uma unidade sem retorno por mola comportando-se conforme projetado. O abridor manual na V4043 permite operação durante uma falha de energia, mas a válvula retorna à sua posição automática quando a energia é restabelecida, portanto não é um override permanente. Verifique o diagrama antes de condenar o atuador."
+   ]
+  },
+  {
+   "h2": "Escolhendo entre duas posições e modulante",
+   "p": [
+    "Escolha uma válvula de duas posições quando a zona precisar de controle liga/desliga: o termostato solicita, a válvula abre, a bomba ou queimador é sequenciado pelo fim de curso, e a zona opera na vazão de projeto. Isso atende à maioria das zonas domésticas e comerciais de pequeno porte. Escolha uma válvula modulante quando a carga precisar de vazão ou controle de temperatura intermediários, porque ela recebe um sinal de 0-10 V ou similar e fica em posições intermediárias, em vez de totalmente aberta ou fechada. Em seguida, decida entre duas vias e três vias: uma válvula de duas vias varia o fluxo através da carga, uma válvula de três vias desvia o fluxo entre dois caminhos. Por fim, especifique atuação com retorno por mola ou sem retorno por mola de acordo com o que o sistema deve fazer em caso de perda de energia."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qual é a diferença entre uma válvula de zona de duas posições e uma modulante?",
+   "a": "Uma válvula de duas posições está totalmente aberta ou totalmente fechada e é acionada por um contato comutado de um termostato ou controlador. Uma válvula modulante recebe um sinal de 0-10 V ou similar e fica em posições intermediárias para controlar vazão ou temperatura. Duas posições atendem ao zoneamento liga/desliga; modulante atende a cargas que precisam de controle proporcional."
+  },
+  {
+   "q": "Como uma válvula de zona motorizada é controlada?",
+   "a": "Uma válvula de duas posições é acionada por um contato comutado de um termostato ou controlador, não por um sinal proporcional. O contato fecha e o atuador leva a válvula a abrir; quando ela abre, um fim de curso, se instalado, pode dar partida em uma bomba ou queimador. Quando o contato abre, a válvula retorna para fechada."
+  },
+  {
+   "q": "O que um fim de curso auxiliar faz em uma válvula de zona?",
+   "a": "Um fim de curso auxiliar integrado permite o sequenciamento de equipamentos auxiliares, por exemplo, dar partida em uma bomba ou queimador somente depois que a válvula estiver aberta. Certos modelos da série V8043 5000 possuem esse recurso. Ele impede que a bomba ou o queimador funcione contra uma válvula fechada."
+  },
+  {
+   "q": "Posso abrir uma válvula de zona manualmente durante uma falha de energia?",
+   "a": "A Honeywell V4043 possui um abridor manual, de modo que a válvula pode ser operada durante uma falha de energia. A válvula retorna à sua posição automática quando a energia é restabelecida, portanto o abridor manual serve para operação temporária, não como override permanente. Verifique o diagrama do atuador para o procedimento correto."
+  },
+  {
+   "q": "Devo usar uma válvula de zona de duas vias ou de três vias?",
+   "a": "Uma válvula de duas vias varia o fluxo através da carga, portanto atende a uma zona que é simplesmente ligada ou desligada. Uma válvula de três vias desvia o fluxo entre dois caminhos, o que atende a arranjos de comutação ou desvio. A escolha depende da tubulação e do que a zona deve fazer, não do atuador."
+  },
+  {
+   "q": "Por que a fiação da minha válvula de zona não corresponde ao diagrama?",
+   "a": "As marcações dos terminais e as cores dos fios diferem entre modelos, portanto o diagrama de fiação no atuador é a autoridade, não uma regra geral. Sempre faça a fiação conforme o diagrama fornecido com aquele atuador. Se a válvula não abrir ou não der partida na bomba, verifique o contato de controle e o circuito do fim de curso antes de substituir o atuador."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

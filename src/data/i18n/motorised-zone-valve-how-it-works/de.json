@@ -1,0 +1,91 @@
+{
+ "slug": "motorised-zone-valve-how-it-works",
+ "locale": "de",
+ "title": "Motorisierte Zonenventile: Funktionsweise und Einsatz",
+ "metaTitle": "Zonenventil-Leitfaden: Zweipunkt vs. modulierend | XINCA",
+ "description": "Funktionsweise motorisierter Zonenventile, Ansteuerung im Heizkreis, typische Fehler und Auswahl zwischen Zweipunkt- und modulierenden Ventilen.",
+ "lede": "Ein Zonenventil, das offen klemmt, brummt oder die Pumpe nicht startet, macht aus einem einfachen Heizkreis einen Rückruf. Wer versteht, was ein motorisiertes Zonenventil tut, wie es geschaltet wird und ob ein Zweipunkt- oder modulierendes Gerät zur Last passt, vermeidet die meisten dieser Probleme bereits vor der Installation.",
+ "sections": [
+  {
+   "h2": "Was ein motorisiertes Zonenventil tut",
+   "p": [
+    "Ein motorisiertes Zonenventil steuert den Wasserfluss durch einen Abschnitt eines Heiz- oder Kühlkreises. Das Honeywell V4043 beispielsweise bietet Zweipunkt-Durchgangsregelung von Wasser und besteht aus einem Stellmotor und einem Ventilkörper. Bei einem Zweipunktventil fährt der Stellantrieb das Ventil als Reaktion auf einen geschalteten Kontakt von einem Thermostat oder Regler vollständig auf oder vollständig zu. Es verharrt nicht in Zwischenstellungen. Einige Modelle, wie bestimmte Geräte der V8043 5000-Serie, ausgelegt für Vorlaufwasser bis 300 psi Betriebsdruck, enthalten einen integrierten Hilfsendschalter. Dieser Schalter ermöglicht die Verriegelung von Zusatzgeräten, beispielsweise das Starten einer Pumpe oder eines Brenners erst nach Öffnen des Ventils."
+   ]
+  },
+  {
+   "h2": "Wo das Zonenventil im Kreis sitzt",
+   "p": [
+    "Das Ventil wird in der Rohrleitung einer Zone installiert, sodass es den Durchfluss zu dieser Last absperrt oder freigibt und nicht zum gesamten System. Ein Zweiwegeventil variiert den Durchfluss durch die Last; ein Dreiwegeventil leitet den Durchfluss zwischen zwei Wegen um. Der Stellantrieb ist mit dem Thermostat oder Regler verdrahtet, der Wärme anfordert, und der Ventilkörper sitzt je nach Auslegung in der Vorlauf- oder Rücklaufleitung. Ist ein Hilfsendschalter vorhanden, wird er in den Steuerkreis der Pumpe oder des Brenners verdrahtet, sodass Geräte erst laufen, nachdem das Ventil seine Offenstellung erreicht hat. Diese Verriegelung schützt Kessel und Pumpe vor dem Betrieb gegen ein geschlossenes Ventil."
+   ]
+  },
+  {
+   "h2": "Wie das Ventil angesteuert wird",
+   "p": [
+    "Zweipunktventile werden durch einen geschalteten Kontakt von einem Thermostat oder Regler angesteuert, nicht durch ein proportionales Signal. Der Kontakt schließt, der Stellmotor fährt das Ventil auf, und der Endschalter bestätigt die Position, sofern vorhanden. Öffnet der Kontakt, fährt der Stellantrieb das Ventil wieder zu. Ein modulierendes Ventil unterscheidet sich: Es nimmt ein 0-10 V- oder ähnliches Signal auf und verharrt in Zwischenstellungen zur Durchfluss- oder Temperaturregelung. Auch das Verhalten des Stellantriebs bei Stromausfall ist wichtig. Federrücklaufende Antriebe fahren das Ventil bei Stromausfall in eine definierte Position; Antriebe ohne Federrücklauf bleiben stehen. Das V4043 hat einen Handöffner, sodass das Ventil bei Stromausfall betätigt werden kann und nach Wiederherstellung der Versorgung in seine automatische Position zurückkehrt."
+   ]
+  },
+  {
+   "h2": "Was vor Ort schiefgeht",
+   "p": [
+    "Die meisten Fehler gehen auf Annahmen zur Verdrahtung oder auf das Verhalten des Stellantriebs zurück. Klemmenbezeichnungen und Aderfarben unterscheiden sich zwischen Modellen, daher ist der Schaltplan am Stellantrieb maßgeblich, nicht eine Faustregel. Ein Ventil, das nie öffnet, kann ein Problem des Steuerkontakts statt eines defekten Motors sein; ein Ventil, das die Pumpe nie startet, kann einen Endschalter im falschen Kreis haben. Ein Ventil, das nach einem Stromausfall stehen bleibt, kann ein Gerät ohne Federrücklauf sein, das sich bestimmungsgemäß verhält. Der Handöffner am V4043 ermöglicht den Betrieb bei Stromausfall, aber das Ventil kehrt nach Wiederherstellung der Versorgung in seine automatische Position zurück, ist also keine dauerhafte Überbrückung. Prüfen Sie den Plan, bevor Sie den Stellantrieb verurteilen."
+   ]
+  },
+  {
+   "h2": "Auswahl zwischen Zweipunkt und modulierend",
+   "p": [
+    "Wählen Sie ein Zweipunktventil, wenn die Zone Ein/Aus-Regelung benötigt: Das Thermostat fordert an, das Ventil öffnet, Pumpe oder Brenner werden über den Endschalter verriegelt, und die Zone läuft mit Auslegungsdurchfluss. Das passt zu den meisten Wohn- und kleinen Gewerbezonen. Wählen Sie ein modulierendes Ventil, wenn die Last Zwischendurchfluss oder Temperaturregelung benötigt, denn es nimmt ein 0-10 V- oder ähnliches Signal auf und verharrt in Zwischenstellungen statt vollständig offen oder geschlossen. Dann entscheiden Sie Zweiwege versus Dreiwege: Ein Zweiwegeventil variiert den Durchfluss durch die Last, ein Dreiwegeventil leitet den Durchfluss zwischen zwei Wegen um. Schließlich legen Sie federrücklaufende oder nicht federrücklaufende Betätigung entsprechend dem erforderlichen Verhalten bei Stromausfall fest."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was ist der Unterschied zwischen einem Zweipunkt- und einem modulierenden Zonenventil?",
+   "a": "Ein Zweipunktventil ist entweder vollständig offen oder vollständig geschlossen und wird durch einen geschalteten Kontakt von einem Thermostat oder Regler angesteuert. Ein modulierendes Ventil nimmt ein 0-10 V- oder ähnliches Signal auf und verharrt in Zwischenstellungen zur Durchfluss- oder Temperaturregelung. Zweipunkt eignet sich für Ein/Aus-Zonierung; modulierend für Lasten, die proportionale Regelung benötigen."
+  },
+  {
+   "q": "Wie wird ein motorisiertes Zonenventil angesteuert?",
+   "a": "Ein Zweipunktventil wird durch einen geschalteten Kontakt von einem Thermostat oder Regler angesteuert, nicht durch ein proportionales Signal. Der Kontakt schließt und der Stellantrieb fährt das Ventil auf; beim Öffnen kann ein vorhandener Endschalter eine Pumpe oder einen Brenner starten. Öffnet der Kontakt, kehrt das Ventil in die Geschlossenstellung zurück."
+  },
+  {
+   "q": "Was bewirkt ein Hilfsendschalter an einem Zonenventil?",
+   "a": "Ein integrierter Hilfsendschalter ermöglicht die Verriegelung von Zusatzgeräten, beispielsweise das Starten einer Pumpe oder eines Brenners erst nach Öffnen des Ventils. Bestimmte Modelle der V8043 5000-Serie haben diese Funktion. Er verhindert, dass Pumpe oder Brenner gegen ein geschlossenes Ventil laufen."
+  },
+  {
+   "q": "Kann ich ein Zonenventil bei Stromausfall manuell öffnen?",
+   "a": "Das Honeywell V4043 hat einen Handöffner, sodass das Ventil bei Stromausfall betätigt werden kann. Das Ventil kehrt nach Wiederherstellung der Versorgung in seine automatische Position zurück, der Handöffner dient also dem temporären Betrieb, nicht als dauerhafte Überbrückung. Prüfen Sie den Plan des Stellantriebs für das korrekte Vorgehen."
+  },
+  {
+   "q": "Sollte ich ein Zweiwege- oder ein Dreiwege-Zonenventil verwenden?",
+   "a": "Ein Zweiwegeventil variiert den Durchfluss durch die Last und eignet sich für eine Zone, die einfach ein- oder ausgeschaltet wird. Ein Dreiwegeventil leitet den Durchfluss zwischen zwei Wegen um, was zu Umschalt- oder Umleitungsanordnungen passt. Die Wahl hängt von der Rohrleitung und der Aufgabe der Zone ab, nicht vom Stellantrieb."
+  },
+  {
+   "q": "Warum passt meine Zonenventil-Verdrahtung nicht zum Plan?",
+   "a": "Klemmenbezeichnungen und Aderfarben unterscheiden sich zwischen Modellen, daher ist der Schaltplan am Stellantrieb maßgeblich, nicht eine Faustregel. Verdrahten Sie stets nach dem mitgelieferten Plan des jeweiligen Stellantriebs. Wenn das Ventil nicht öffnet oder die Pumpe nicht startet, prüfen Sie den Steuerkontakt und den Endschalterkreis, bevor Sie den Stellantrieb austauschen."
+  }
+ ],
+ "videoId": "1sIEdsybCQ8",
+ "videoTitle": "How to fix a Honeywell Zone Valve (V8043E1012 / V8043E1061)",
+ "videoDuration": "PT10M14S",
+ "videoUpload": "2020-02-13",
+ "updated": "2026-12-10",
+ "tags": [
+  "Zone valves",
+  "Hydronic controls",
+  "Explainers"
+ ],
+ "about": "Motorised zone valves and two-position control",
+ "sources": [
+  {
+   "label": "Honeywell valves and actuators (product range)",
+   "url": "https://buildings.honeywell.com/us/en/products/valves-and-actuators",
+   "publisher": "Honeywell"
+  },
+  {
+   "label": "XINCA product page: Honeywell V4043 two-way fan coil valve",
+   "url": "https://shop.xinca.com/products/honeywell-v4043a1720b",
+   "publisher": "XINCA"
+  }
+ ],
+ "videoPublisher": "FurnaceTech",
+ "videoPublisherUrl": ""
+}

@@ -1,0 +1,63 @@
+---
+// ProductMentions.astro — shop.xinca.com product cards on an article page.
+// Data comes from src/data/article-products.json (refreshed from the Admin API),
+// so prices are a build-time snapshot, not hand-typed copy.
+export interface Props {
+  products: any[];
+  heading: string;
+  note: string;
+  viewLabel: string;
+  slug: string;
+}
+
+const { products, heading, note, viewLabel, slug } = Astro.props;
+
+function money(amount: number, currency: string) {
+  const n = Math.round(amount * 100) / 100;
+  const s = n.toLocaleString('en-HK', { minimumFractionDigits: n % 1 === 0 ? 0 : 2, maximumFractionDigits: 2 });
+  return currency === 'HKD' ? `HK$${s}` : `${currency} ${s}`;
+}
+
+const utm = (h: string) =>
+  `https://shop.xinca.com/products/${h}?utm_source=help.xinca.com&utm_medium=article&utm_campaign=${slug}`;
+---
+
+{products.length > 0 && (
+  <section class="mt-12 border-t border-gray-200 pt-8 -mx-4 px-4 sm:-mx-6 sm:px-6 lg:-mx-24 lg:px-6" aria-label={heading}>
+    <div class="flex items-baseline justify-between mb-4">
+      <h2 class="text-2xl font-bold text-[#0a1628]">{heading}</h2>
+      <span class="text-xs text-gray-400">{products.length}</span>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      {products.map((p: any) => (
+        <a
+          href={utm(p.handle)}
+          target="_blank"
+          rel="noopener sponsored"
+          class="group block no-underline border border-gray-200 rounded-lg overflow-hidden bg-white hover:shadow-md transition-shadow"
+          data-ga-event="product_click"
+          data-ga-product={p.handle}
+        >
+          <div class="h-32 bg-white flex items-center justify-center overflow-hidden">
+            {p.image
+              ? <img src={p.image} alt={p.imageAlt} loading="lazy" class="max-h-28 w-auto object-contain group-hover:scale-105 transition-transform duration-300" />
+              : <span class="text-xs text-gray-400 px-2 text-center">{p.title}</span>}
+          </div>
+          <div class="p-3 border-t border-gray-100">
+            <p class="text-[13px] font-medium text-[#0a1628] leading-snug line-clamp-2 h-9">{p.title}</p>
+            <div class="mt-2 flex items-center justify-between">
+              <span class="text-sm font-semibold text-[#0a1628]">{money(p.price, p.currency)}</span>
+              <span class={`text-[10px] px-1.5 py-0.5 rounded ${p.available ? 'bg-emerald-50 text-emerald-700' : 'bg-gray-100 text-gray-500'}`}>
+                {p.available ? '●' : '○'}
+              </span>
+            </div>
+            <span class="sr-only">{viewLabel}</span>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <p class="mt-3 text-xs text-gray-500">{note}</p>
+  </section>
+)}

@@ -1,0 +1,203 @@
+---
+// TechFaqPage.astro — shared renderer for the Milesight "Tech Explained" pages.
+// One page per locale (never all languages in one document — Google read that
+// as pt-BR on the chowying build). Schema is a single @graph: TechArticle +
+// VideoObject + FAQPage + BreadcrumbList, with inLanguage per locale.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProductMentions from './ProductMentions.astro';
+import RelatedReading from './RelatedReading.astro';
+import catalogue from '../data/article-products.json';
+
+export interface Props {
+  article: any;
+  locale: string;
+  localeLabel: string;
+  lang: string;
+  dir?: 'ltr' | 'rtl';
+  canonical: string;
+  alternates: { code: string; href: string }[];
+  basePath: string;
+  switcher?: { code: string; href: string; label: string }[];
+  ui?: { productsHeading?: string; productsNote?: string; viewProduct?: string; sourcesHeading?: string; sourcesNote?: string; relatedHeading?: string };
+  sources?: { label: string; url: string; publisher: string }[];
+  siblings?: { href: string; title: string; desc?: string }[];
+}
+
+const { article, locale, localeLabel, lang, dir = 'ltr', canonical, alternates, basePath, switcher = [],
+        ui = {}, sources = [], siblings = [] } = Astro.props;
+const products = (catalogue as any).articles?.[article.slug] ?? [];
+const hasVideo = Boolean(article.videoId);
+const videoUrl = hasVideo ? `https://www.youtube-nocookie.com/embed/${article.videoId}?rel=0` : '';
+const thumb = hasVideo ? `https://i.ytimg.com/vi/${article.videoId}/maxresdefault.jpg`
+  : 'https://help.xinca.com/og-default.jpg';
+
+const graph = [
+  {
+    '@type': 'TechArticle',
+    '@id': canonical + '#article',
+    headline: article.title,
+    description: article.description,
+    inLanguage: lang,
+    datePublished: article.updated,
+    dateModified: article.updated,
+    author: { '@type': 'Organization', name: 'XINCA', url: 'https://help.xinca.com' },
+    publisher: { '@type': 'Organization', name: 'XINCA', url: 'https://help.xinca.com' },
+    mainEntityOfPage: { '@id': canonical + '#webpage' },
+    about: { '@type': 'Thing', name: article.about ?? article.title },
+    ...(hasVideo ? { video: { '@id': canonical + '#video' } } : {}),
+    hasPart: { '@id': canonical + '#faq' },
+  },
+  ...(hasVideo ? [{
+    '@type': 'VideoObject',
+    '@id': canonical + '#video',
+    name: article.videoTitle,
+    description: article.description,
+    thumbnailUrl: [thumb],
+    uploadDate: article.videoUpload,
+    duration: article.videoDuration,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${article.videoId}`,
+    inLanguage: 'en',
+    publisher: { '@type': 'Organization', name: article.videoPublisher ?? 'Milesight IoT',
+                 ...(article.videoPublisherUrl ? { url: article.videoPublisherUrl } : {}) },
+  }] : []),
+  {
+    '@type': 'FAQPage',
+    '@id': canonical + '#faq',
+    inLanguage: lang,
+    mainEntity: article.faq.map((f: any) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': canonical + '#breadcrumb',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://help.xinca.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Articles', item: 'https://help.xinca.com/a/' },
+      { '@type': 'ListItem', position: 3, name: article.title, item: canonical },
+    ],
+  },
+];
+const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
+---
+
+<BaseLayout
+  title={article.metaTitle}
+  description={article.description}
+  ogImage={thumb}
+  ogType="article"
+  canonical={canonical}
+  lang={lang}
+  dir={dir}
+  alternates={alternates}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <nav class="flex items-center gap-2 text-sm text-gray-500 mb-6" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-[#0a1628]">Home</a><span>/</span>
+      <a href="/a/" class="hover:text-[#0a1628]">Articles</a><span>/</span>
+      <span class="text-[#0a1628]">{article.title}</span>
+    </nav>
+
+    <div class="flex flex-wrap gap-2 mb-4">
+      {(article.tags ?? ['Explainers']).map((t: string) => (
+        <span class="inline-block text-xs px-2.5 py-0.5 rounded-full font-medium bg-[#7EBEC5]/15 text-[#0a1628] border border-[#7EBEC5]/40">{t}</span>
+      ))}
+      <span class="inline-block text-xs px-2.5 py-0.5 rounded-full font-medium bg-gray-100 text-gray-600 border border-gray-200">{localeLabel}</span>
+    </div>
+
+    <h1 class="text-3xl md:text-4xl font-extrabold leading-tight mb-4 text-[#0a1628]">{article.title}</h1>
+    <p class="text-lg text-gray-700 leading-relaxed mb-8">{article.lede}</p>
+
+    {hasVideo && (
+      <figure class="mb-10">
+        <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
+          <iframe
+            src={videoUrl}
+            title={article.videoTitle}
+            loading="lazy"
+            allowfullscreen
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>
+        </div>
+        <figcaption class="mt-2 text-sm text-gray-500">
+          {article.videoTitle} — {article.videoPublisher ?? 'Milesight IoT'}, official video (English).
+        </figcaption>
+      </figure>
+    )}
+
+    {article.sections.map((s: any) => (
+      <section class="mb-8">
+        <h2 class="text-2xl font-bold text-[#0a1628] mb-3">{s.h2}</h2>
+        {s.p.map((p: string) => <p class="text-gray-700 leading-relaxed mb-3">{p}</p>)}
+      </section>
+    ))}
+
+    <ProductMentions
+      products={products}
+      heading={ui.productsHeading ?? 'Products for this topic'}
+      note={ui.productsNote ?? 'Prices in HKD from shop.xinca.com.'}
+      viewLabel={ui.viewProduct ?? 'View product'}
+      slug={article.slug}
+    />
+
+    <section id="faq" class="mt-12 border-t border-gray-200 pt-8">
+      <h2 class="text-2xl font-bold text-[#0a1628] mb-4">{ui.faqHeading ?? 'Frequently asked questions'}</h2>
+      {article.faq.map((f: any) => (
+        <div class="mb-5">
+          <h3 class="text-lg font-semibold text-[#0a1628] mb-1">{f.q}</h3>
+          <p class="text-gray-700 leading-relaxed">{f.a}</p>
+        </div>
+      ))}
+    </section>
+
+    {sources.length > 0 && (
+      <section id="sources" class="mt-10 border-t border-gray-200 pt-6">
+        <h2 class="text-lg font-bold text-[#0a1628] mb-3">{ui.sourcesHeading ?? 'Sources'}</h2>
+        <ul class="space-y-1 text-sm">
+          {sources.map((s: any) => (
+            <li>
+              <a href={s.url} target="_blank" rel="noopener" class="text-[#0a3764] hover:underline">{s.label}</a>
+              <span class="text-gray-400"> — {s.publisher}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-2 text-xs text-gray-500">{ui.sourcesNote ?? 'Figures quoted in this article are drawn from these documents.'}</p>
+      </section>
+    )}
+
+    {siblings.length > 0 && (
+      <div class="mt-10">
+        <RelatedReading heading={ui.relatedHeading ?? 'Related reading'} items={siblings} />
+      </div>
+    )}
+
+    {switcher.length > 1 && (
+      <nav class="mt-10 pt-6 border-t border-gray-200" aria-label="Languages">
+        <p class="text-xs uppercase tracking-wide text-gray-500 mb-2">This page in other languages</p>
+        <ul class="flex flex-wrap gap-x-3 gap-y-1 text-sm">
+          {switcher.map((s: any) => (
+            <li><a href={s.href} hreflang={s.code} class="text-[#0a3764] hover:underline">{s.label}</a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
+
+    <aside class="mt-10 rounded-xl bg-[#0a1628] text-white p-6">
+      <p class="font-semibold mb-1">{ui.ctaTitle ?? 'Specifying LoRaWAN for a building?'}</p>
+      <p class="text-sm text-gray-300 mb-3">{ui.ctaBody ?? 'Ask Lady Havi about gateway counts, sensor intervals or BMS integration.'}</p>
+      <a href="/#ask-havi" class="inline-block text-sm font-medium text-[#7EBEC5] hover:underline">{ui.ctaLink ?? 'Ask a question'} →</a>
+    </aside>
+
+    <p class="mt-8 text-xs text-gray-500">
+      {hasVideo
+        ? (ui.sourceNote ?? 'Source video: {video} by Milesight IoT. Editorial and technical notes by XINCA. Updated {date}.')
+            .replace('{video}', article.videoTitle).replace('{date}', article.updated)
+        : (ui.updatedNote ?? 'Editorial and technical notes by XINCA. Updated {date}.').replace('{date}', article.updated)}
+      {hasVideo && <a class="underline" href={`https://www.youtube.com/watch?v=${article.videoId}`} rel="noopener" target="_blank">YouTube ↗</a>}
+    </p>
+  </article>
+</BaseLayout>
