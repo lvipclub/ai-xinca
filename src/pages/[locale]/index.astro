@@ -1,0 +1,60 @@
+---
+// Locale index — /<locale>/ — the destination for the header language menu
+// on every page that is not an article. Lists the translated articles that
+// actually exist for that language (no dead links).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { locales, SLUGS, loadArticle, hasArticle, urlFor } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return Object.keys(locales())
+    .filter((c) => c !== 'en')
+    .map((locale) => ({ params: { locale } }));
+}
+
+const { locale } = Astro.params as { locale: string };
+const all = locales();
+const meta = all[locale];
+const ui = meta.ui ?? {};
+const articles = SLUGS
+  .filter((s) => hasArticle(s, locale))
+  .map((s) => ({ slug: s, data: loadArticle(s, locale), href: urlFor(locale, s) }));
+
+const title = ui.indexTitle ?? 'HVAC engineering articles';
+const lede = ui.indexLede ?? 'Practical guidance translated from the XINCA knowledge base.';
+const readLabel = ui.indexRead ?? 'Read article';
+const enLabel = ui.indexEnglish ?? 'Read in English';
+const homeLabel = ui.indexHome ?? 'Home';
+---
+<BaseLayout
+  title={title}
+  description={lede}
+  lang={meta.lang}
+  dir={meta.dir ?? 'ltr'}
+  canonical={`https://help.xinca.com/${locale}/`}
+  alternates={articles.length ? [{ code: locale, href: `https://help.xinca.com/${locale}/` }, { code: 'en', href: 'https://help.xinca.com/' }] : []}
+>
+  <section class="max-w-[900px] mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <p class="text-xs uppercase tracking-[0.2em] text-[#2ea3f2] mb-2">{meta.name}</p>
+    <h1 class="text-3xl sm:text-4xl font-bold text-[#0a1628] mb-3">{title}</h1>
+    <p class="text-lg text-[#555] mb-8 max-w-[65ch]">{lede}</p>
+
+    <ul class="divide-y divide-gray-200 border-y border-gray-200">
+      {articles.map((a: any) => (
+        <li class="py-5">
+          <a href={a.href} class="group block">
+            <h2 class="text-lg font-semibold text-[#0a3764] group-hover:text-[#2ea3f2] transition-colors">
+              {a.data.title}
+            </h2>
+            <p class="mt-1 text-sm text-[#666] line-clamp-2">{a.data.lede}</p>
+            <span class="mt-2 inline-block text-xs font-medium text-[#2ea3f2]">{readLabel} →</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="mt-8 flex flex-wrap gap-4 text-sm">
+      <a href="/" class="text-[#0a3764] hover:underline">← {homeLabel}</a>
+      <a href="/articles/" class="text-[#666] hover:underline">{enLabel}</a>
+    </div>
+  </section>
+</BaseLayout>

@@ -15,7 +15,12 @@
    "ctaLink": "اطرح سؤالاً",
    "sourcesHeading": "المصادر",
    "sourcesNote": "الأرقام الواردة في هذا المقال مستمدة من هذه الوثائق.",
-   "relatedHeading": "قراءات ذات صلة"
+   "relatedHeading": "قراءات ذات صلة",
+   "indexTitle": "مقالات هندسة التكييف والتهوية",
+   "indexLede": "إرشادات عملية حول الصمامات والمشغلات والمستشعرات وجودة الهواء الداخلي، مترجمة من قاعدة معارف XINCA.",
+   "indexRead": "اقرأ المقال",
+   "indexEnglish": "اقرأ بالإنجليزية",
+   "indexHome": "الرئيسية"
   }
  },
  "de": {
@@ -33,7 +38,12 @@
    "ctaLink": "Eine Frage stellen",
    "sourcesHeading": "Quellen",
    "sourcesNote": "Die in diesem Artikel zitierten Zahlen stammen aus diesen Dokumenten.",
-   "relatedHeading": "Verwandte Lektüre"
+   "relatedHeading": "Verwandte Lektüre",
+   "indexTitle": "Artikel zur Gebäudetechnik",
+   "indexLede": "Praxisleitfäden zu Ventilen, Antrieben, Sensoren und Raumluftqualität – übersetzt aus der XINCA-Wissensdatenbank.",
+   "indexRead": "Artikel lesen",
+   "indexEnglish": "Auf Englisch lesen",
+   "indexHome": "Startseite"
   }
  },
  "en": {
@@ -51,7 +61,12 @@
    "ctaLink": "Ask a question",
    "sourcesHeading": "Sources",
    "sourcesNote": "Figures quoted in this article are drawn from these documents.",
-   "relatedHeading": "Related reading"
+   "relatedHeading": "Related reading",
+   "indexTitle": "HVAC engineering articles",
+   "indexLede": "Practical guidance on valves, actuators, sensors and IAQ, translated from the XINCA knowledge base.",
+   "indexRead": "Read article",
+   "indexEnglish": "Read in English",
+   "indexHome": "Home"
   }
  },
  "es": {
@@ -69,7 +84,12 @@
    "ctaLink": "Hacer una pregunta",
    "sourcesHeading": "Fuentes",
    "sourcesNote": "Las cifras citadas en este artículo provienen de estos documentos.",
-   "relatedHeading": "Lecturas relacionadas"
+   "relatedHeading": "Lecturas relacionadas",
+   "indexTitle": "Artículos de ingeniería HVAC",
+   "indexLede": "Guías prácticas sobre válvulas, actuadores, sensores y calidad del aire interior, traducidas de la base de conocimiento de XINCA.",
+   "indexRead": "Leer artículo",
+   "indexEnglish": "Leer en inglés",
+   "indexHome": "Inicio"
   }
  },
  "fi": {
@@ -87,7 +107,12 @@
    "ctaLink": "Esitä kysymys",
    "sourcesHeading": "Lähteet",
    "sourcesNote": "Tässä artikkelissa esitetyt luvut on otettu näistä asiakirjoista.",
-   "relatedHeading": "Aiheeseen liittyvää luettavaa"
+   "relatedHeading": "Aiheeseen liittyvää luettavaa",
+   "indexTitle": "HVAC-tekniikan artikkelit",
+   "indexLede": "Käytännön ohjeita venttiileistä, toimilaitteista, antureista ja sisäilman laadusta – käännetty XINCAn tietopankista.",
+   "indexRead": "Lue artikkeli",
+   "indexEnglish": "Lue englanniksi",
+   "indexHome": "Etusivu"
   }
  },
  "fr": {
@@ -105,7 +130,12 @@
    "ctaLink": "Poser une question",
    "sourcesHeading": "Sources",
    "sourcesNote": "Les chiffres cités dans cet article proviennent de ces documents.",
-   "relatedHeading": "Lectures associées"
+   "relatedHeading": "Lectures associées",
+   "indexTitle": "Articles d'ingénierie CVC",
+   "indexLede": "Guides pratiques sur les vannes, actionneurs, capteurs et la qualité de l'air intérieur, traduits de la base de connaissances XINCA.",
+   "indexRead": "Lire l'article",
+   "indexEnglish": "Lire en anglais",
+   "indexHome": "Accueil"
   }
  },
  "he": {
@@ -124,7 +154,12 @@
    "ctaLink": "שאלו שאלה",
    "sourcesHeading": "מקורות",
    "sourcesNote": "הנתונים המצוטטים במאמר זה לקוחים ממסמכים אלה.",
-   "relatedHeading": "קריאה נוספת"
+   "relatedHeading": "קריאה נוספת",
+   "indexTitle": "מאמרי הנדסת מיזוג אוויר",
+   "indexLede": "מדריכים מעשיים לשסתומים, מפעילים, חיישנים ואיכות אוויר פנימית — מתורגמים ממאגר הידע של XINCA.",
+   "indexRead": "קרא את המאמר",
+   "indexEnglish": "קרא באנגלית",
+   "indexHome": "דף הבית"
   }
  },
  "hi": {
@@ -142,7 +177,12 @@
    "ctaLink": "प्रश्न पूछें",
    "sourcesHeading": "स्रोत",
    "sourcesNote": "इस लेख में उद्धृत आंकड़े इन दस्तावेज़ों से लिए गए हैं।",
-   "relatedHeading": "संबंधित पठन"
+   "relatedHeading": "संबंधित पठन",
+   "indexTitle": "HVAC इंजीनियरिंग लेख",
+   "indexLede": "वाल्व, एक्चुएटर, सेंसर और इनडोर वायु गुणवत्ता पर व्यावहारिक मार्गदर्शन — XINCA ज्ञान आधार से अनुवादित।",
+   "indexRead": "लेख पढ़ें",
+   "indexEnglish": "अंग्रेज़ी में पढ़ें",
+   "indexHome": "मुखपृष्ठ"
   }
  },
  "id": {
@@ -160,7 +200,12 @@
    "ctaLink": "Ajukan pertanyaan",
    "sourcesHeading": "Sumber",
    "sourcesNote": "Angka yang dikutip dalam artikel ini diambil dari dokumen-dokumen berikut.",
-   "relatedHeading": "Bacaan terkait"
+   "relatedHeading": "Bacaan terkait",
+   "indexTitle": "Artikel teknik HVAC",
+   "indexLede": "Panduan praktis tentang katup, aktuator, sensor, dan kualitas udara dalam ruangan — diterjemahkan dari basis pengetahuan XINCA.",
+   "indexRead": "Baca artikel",
+   "indexEnglish": "Baca dalam bahasa Inggris",
+   "indexHome": "Beranda"
   }
  },
  "it": {
@@ -178,7 +223,12 @@
    "ctaLink": "Fai una domanda",
    "sourcesHeading": "Fonti",
    "sourcesNote": "I dati citati in questo articolo sono tratti da questi documenti.",
-   "relatedHeading": "Letture correlate"
+   "relatedHeading": "Letture correlate",
+   "indexTitle": "Articoli di ingegneria HVAC",
+   "indexLede": "Guide pratiche su valvole, attuatori, sensori e qualità dell'aria interna, tradotte dalla knowledge base XINCA.",
+   "indexRead": "Leggi l'articolo",
+   "indexEnglish": "Leggi in inglese",
+   "indexHome": "Home"
   }
  },
  "ja": {
@@ -196,7 +246,12 @@
    "ctaLink": "質問する",
    "sourcesHeading": "出典",
    "sourcesNote": "この記事で引用されている数値は、これらの文書に基づいています。",
-   "relatedHeading": "関連記事"
+   "relatedHeading": "関連記事",
+   "indexTitle": "HVACエンジニアリング記事",
+   "indexLede": "バルブ、アクチュエータ、センサー、室内空気質に関する実務ガイド。XINCAナレッジベースからの翻訳です。",
+   "indexRead": "記事を読む",
+   "indexEnglish": "英語で読む",
+   "indexHome": "ホーム"
   }
  },
  "ko": {
@@ -214,7 +269,12 @@
    "ctaLink": "질문하기",
    "sourcesHeading": "출처",
    "sourcesNote": "이 기사에 인용된 수치는 다음 문서에서 발췌한 것입니다.",
-   "relatedHeading": "관련 읽을거리"
+   "relatedHeading": "관련 읽을거리",
+   "indexTitle": "HVAC 엔지니어링 아티클",
+   "indexLede": "밸브, 액추에이터, 센서, 실내 공기질에 관한 실무 가이드입니다. XINCA 지식 베이스에서 번역했습니다.",
+   "indexRead": "아티클 읽기",
+   "indexEnglish": "영어로 읽기",
+   "indexHome": "홈"
   }
  },
  "ms": {
@@ -232,7 +292,12 @@
    "ctaLink": "Tanya soalan",
    "sourcesHeading": "Sumber",
    "sourcesNote": "Angka yang dipetik dalam artikel ini diambil daripada dokumen-dokumen ini.",
-   "relatedHeading": "Bacaan berkaitan"
+   "relatedHeading": "Bacaan berkaitan",
+   "indexTitle": "Artikel kejuruteraan HVAC",
+   "indexLede": "Panduan praktikal tentang injap, penggerak, penderia dan kualiti udara dalaman — diterjemah daripada pangkalan pengetahuan XINCA.",
+   "indexRead": "Baca artikel",
+   "indexEnglish": "Baca dalam bahasa Inggeris",
+   "indexHome": "Laman utama"
   }
  },
  "nl": {
@@ -250,7 +315,12 @@
    "ctaLink": "Stel een vraag",
    "sourcesHeading": "Bronnen",
    "sourcesNote": "De in dit artikel genoemde cijfers zijn afkomstig uit deze documenten.",
-   "relatedHeading": "Gerelateerde lectuur"
+   "relatedHeading": "Gerelateerde lectuur",
+   "indexTitle": "HVAC-engineeringartikelen",
+   "indexLede": "Praktische gidsen over kleppen, aandrijvingen, sensoren en binnenluchtkwaliteit, vertaald uit de XINCA-kennisbank.",
+   "indexRead": "Artikel lezen",
+   "indexEnglish": "In het Engels lezen",
+   "indexHome": "Home"
   }
  },
  "pl": {
@@ -268,7 +338,12 @@
    "ctaLink": "Zadaj pytanie",
    "sourcesHeading": "Źródła",
    "sourcesNote": "Dane liczbowe cytowane w tym artykule pochodzą z tych dokumentów.",
-   "relatedHeading": "Powiązane lektury"
+   "relatedHeading": "Powiązane lektury",
+   "indexTitle": "Artykuły inżynierii HVAC",
+   "indexLede": "Praktyczne poradniki dotyczące zaworów, siłowników, czujników i jakości powietrza w pomieszczeniach — przetłumaczone z bazy wiedzy XINCA.",
+   "indexRead": "Przeczytaj artykuł",
+   "indexEnglish": "Czytaj po angielsku",
+   "indexHome": "Strona główna"
   }
  },
  "pt-BR": {
@@ -286,7 +361,12 @@
    "ctaLink": "Faça uma pergunta",
    "sourcesHeading": "Fontes",
    "sourcesNote": "Os números citados neste artigo são provenientes destes documentos.",
-   "relatedHeading": "Leitura relacionada"
+   "relatedHeading": "Leitura relacionada",
+   "indexTitle": "Artigos de engenharia HVAC",
+   "indexLede": "Guias práticos sobre válvulas, atuadores, sensores e qualidade do ar interno, traduzidos da base de conhecimento da XINCA.",
+   "indexRead": "Ler artigo",
+   "indexEnglish": "Ler em inglês",
+   "indexHome": "Início"
   }
  },
  "ro": {
@@ -304,7 +384,12 @@
    "ctaLink": "Puneți o întrebare",
    "sourcesHeading": "Surse",
    "sourcesNote": "Cifrele citate în acest articol provin din aceste documente.",
-   "relatedHeading": "Lecturi conexe"
+   "relatedHeading": "Lecturi conexe",
+   "indexTitle": "Articole de inginerie HVAC",
+   "indexLede": "Ghiduri practice despre vane, actuatoare, senzori și calitatea aerului interior, traduse din baza de cunoștințe XINCA.",
+   "indexRead": "Citește articolul",
+   "indexEnglish": "Citește în engleză",
+   "indexHome": "Acasă"
   }
  },
  "sv": {
@@ -322,7 +407,12 @@
    "ctaLink": "Ställ en fråga",
    "sourcesHeading": "Källor",
    "sourcesNote": "Siffror som citeras i den här artikeln är hämtade från dessa dokument.",
-   "relatedHeading": "Relaterad läsning"
+   "relatedHeading": "Relaterad läsning",
+   "indexTitle": "HVAC-teknikartiklar",
+   "indexLede": "Praktiska guider om ventiler, ställdon, sensorer och inomhusluftkvalitet, översatta från XINCAs kunskapsbas.",
+   "indexRead": "Läs artikeln",
+   "indexEnglish": "Läs på engelska",
+   "indexHome": "Start"
   }
  },
  "th": {
@@ -340,7 +430,12 @@
    "ctaLink": "ถามคำถาม",
    "sourcesHeading": "แหล่งที่มา",
    "sourcesNote": "ตัวเลขที่อ้างในบทความนี้มาจากเอกสารเหล่านี้",
-   "relatedHeading": "บทความที่เกี่ยวข้อง"
+   "relatedHeading": "บทความที่เกี่ยวข้อง",
+   "indexTitle": "บทความวิศวกรรม HVAC",
+   "indexLede": "คู่มือปฏิบัติเกี่ยวกับวาล์ว แอคชูเอเตอร์ เซ็นเซอร์ และคุณภาพอากาศภายในอาคาร แปลจากฐานความรู้ของ XINCA",
+   "indexRead": "อ่านบทความ",
+   "indexEnglish": "อ่านภาษาอังกฤษ",
+   "indexHome": "หน้าแรก"
   }
  },
  "vi": {
@@ -358,7 +453,12 @@
    "ctaLink": "Đặt câu hỏi",
    "sourcesHeading": "Nguồn",
    "sourcesNote": "Các số liệu được trích dẫn trong bài viết này được lấy từ các tài liệu sau.",
-   "relatedHeading": "Bài đọc liên quan"
+   "relatedHeading": "Bài đọc liên quan",
+   "indexTitle": "Bài viết kỹ thuật HVAC",
+   "indexLede": "Hướng dẫn thực hành về van, cơ cấu chấp hành, cảm biến và chất lượng không khí trong nhà, dịch từ cơ sở kiến thức XINCA.",
+   "indexRead": "Đọc bài viết",
+   "indexEnglish": "Đọc bằng tiếng Anh",
+   "indexHome": "Trang chủ"
   }
  },
  "zh-TW": {
@@ -376,7 +476,12 @@
    "ctaLink": "提出問題",
    "sourcesHeading": "資料來源",
    "sourcesNote": "本文引用的數據均出自以下文件。",
-   "relatedHeading": "延伸閱讀"
+   "relatedHeading": "延伸閱讀",
+   "indexTitle": "HVAC 工程文章",
+   "indexLede": "關於閥門、驅動器、感測器與室內空氣品質的實務指南，譯自 XINCA 知識庫。",
+   "indexRead": "閱讀文章",
+   "indexEnglish": "以英文閱讀",
+   "indexHome": "首頁"
   }
  }
 }
