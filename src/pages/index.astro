@@ -5,6 +5,7 @@ import ProductCarousel from '../components/ProductCarousel.astro';
 import ChatPanel from '../components/ChatPanel.astro';
 import articles from '../data/articles.json';
 import featuredProducts from '../data/featured-products.json';
+import { hubAlternates } from '../lib/i18n';
 
 // Leaderboard: Latest Articles (by date), Editor's Picks, Most Read
 // Latest Articles: top 3 by date PLUS the 4 currently-orphaned articles, so every
@@ -127,6 +128,7 @@ const productsJsonLd = {
 <BaseLayout 
   title="XINCA — HVAC Guidance & Compliance"
   description="Technical knowledge base for specifiers, engineers and building services professionals: damper sizing, valve Cv, VAV setup, BACnet and ASHRAE standards."
+  alternates={hubAlternates()}
 >
   <!-- Structured data (homepage only) -->
   <script type="application/ld+json" slot="head-extra" set:html={JSON.stringify(siteJsonLd)}></script>

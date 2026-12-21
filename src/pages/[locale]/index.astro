@@ -3,7 +3,7 @@
 // on every page that is not an article. Lists the translated articles that
 // actually exist for that language (no dead links).
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { locales, SLUGS, loadArticle, hasArticle, urlFor } from '../../lib/i18n';
+import { locales, SLUGS, loadArticle, hasArticle, urlFor, hubAlternates } from '../../lib/i18n';
 
 export function getStaticPaths() {
   return Object.keys(locales())
@@ -31,7 +31,7 @@ const homeLabel = ui.indexHome ?? 'Home';
   lang={meta.lang}
   dir={meta.dir ?? 'ltr'}
   canonical={`https://help.xinca.com/${locale}/`}
-  alternates={articles.length ? [{ code: locale, href: `https://help.xinca.com/${locale}/` }, { code: 'en', href: 'https://help.xinca.com/' }] : []}
+  alternates={hubAlternates()}
 >
   <section class="max-w-[900px] mx-auto px-4 sm:px-6 lg:px-8 py-10">
     <p class="text-xs uppercase tracking-[0.2em] text-[#2ea3f2] mb-2">{meta.name}</p>

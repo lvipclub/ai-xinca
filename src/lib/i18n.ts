@@ -37,6 +37,16 @@ export function alternatesFor(slug: string) {
   return availableLocales(slug).map((code) => ({ code, href: urlFor(code, slug) }));
 }
 
+// Full hreflang cluster for the hub pages: `/` (en) plus every `/<locale>/` index.
+// Every page in the cluster must list the same set, self included, to match the
+// sitemap alternates and stay reciprocal.
+export function hubAlternates() {
+  return Object.keys(locales()).map((code) => ({
+    code,
+    href: code === 'en' ? `${SITE}/` : `${SITE}/${code}/`,
+  }));
+}
+
 export function switcherFor(slug: string, current: string) {
   const all = locales();
   return availableLocales(slug)
