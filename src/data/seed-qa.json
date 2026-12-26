@@ -58,7 +58,8 @@
         "slug": "hydronic-failure-casebook",
         "title": "Chilled-Water Failure Casebook: Four Patterns, First Checks"
       }
-    ]
+    ],
+    "seoTitle": "Sizing a Control Valve Cv for a Chilled Water Coil"
   },
   {
     "id": 4,
@@ -107,7 +108,14 @@
       "spring-return",
       "fail-safe",
       "safety"
-    ]
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
+    ],
+    "seoTitle": "Spring-Return vs Non-Spring-Return Actuators"
   },
   {
     "id": 7,
@@ -128,7 +136,8 @@
         "slug": "hydronic-failure-casebook",
         "title": "Chilled-Water Failure Casebook: Four Patterns, First Checks"
       }
-    ]
+    ],
+    "seoTitle": "Pressure-Independent vs Pressure-Dependent Valves"
   },
   {
     "id": 8,
@@ -231,6 +240,12 @@
       "ventilation",
       "ASHRAE-62.1",
       "outdoor-air"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -243,7 +258,14 @@
       "safety",
       "coil-protection",
       "sensor-placement"
-    ]
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-handling-unit-coil-selection",
+        "title": "Air Handling Unit Coil Selection Guide"
+      }
+    ],
+    "seoTitle": "Freeze-Stat: What It Is and Where to Place It"
   },
   {
     "id": 15,
@@ -261,7 +283,8 @@
         "slug": "ai-building-energy-management",
         "title": "How AI Reshapes Building Energy Management"
       }
-    ]
+    ],
+    "seoTitle": "Duct Static Pressure Sensor Placement in VAV Systems"
   },
   {
     "id": 16,
@@ -273,6 +296,12 @@
       "actuator",
       "outdoor-air",
       "sizing"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -302,6 +331,12 @@
       "VAV",
       "fan-powered",
       "terminal-unit"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -314,6 +349,16 @@
       "AHU",
       "temperature",
       "ASHRAE-36"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "building-controls-bms-integration",
+        "title": "BMS & Building Controls: DDC to IoT"
+      },
+      {
+        "slug": "air-handling-unit-coil-selection",
+        "title": "Air Handling Unit Coil Selection Guide"
+      }
     ]
   },
   {
@@ -326,6 +371,12 @@
       "Energy-Valve",
       "flow-measurement",
       "BACnet"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "water-side-control-valve-selection",
+        "title": "Control Valve & Hydronic Balancing Guide"
+      }
     ]
   },
   {
@@ -417,6 +468,16 @@
       "free-cooling",
       "ASHRAE-90.1",
       "damper"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-handling-unit-coil-selection",
+        "title": "Air Handling Unit Coil Selection Guide"
+      },
+      {
+        "slug": "building-controls-bms-integration",
+        "title": "BMS & Building Controls: DDC to IoT"
+      }
     ]
   },
   {
@@ -435,7 +496,8 @@
         "slug": "air-handling-unit-coil-selection",
         "title": "Air Handling Unit Coil Selection Guide"
       }
-    ]
+    ],
+    "seoTitle": "Damper Seal Types and When to Use Each"
   },
   {
     "id": 27,
@@ -448,6 +510,12 @@
       "TCP",
       "RS-485",
       "protocol"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "building-controls-bms-integration",
+        "title": "BMS & Building Controls: DDC to IoT"
+      }
     ]
   },
   {
@@ -460,6 +528,12 @@
       "modulating",
       "floating",
       "on-off"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -478,7 +552,8 @@
         "slug": "iaq-monitoring-commercial-buildings",
         "title": "IAQ Monitoring for Commercial Buildings"
       }
-    ]
+    ],
+    "seoTitle": "How CO₂ Sensors Work in Demand-Controlled Ventilation"
   },
   {
     "id": 30,
@@ -490,6 +565,12 @@
       "actuator",
       "pressure",
       "sizing"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -520,7 +601,14 @@
       "24V",
       "AC-DC",
       "actuator"
-    ]
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
+    ],
+    "seoTitle": "24V AC vs 24V DC Actuator Power"
   },
   {
     "id": 33,
@@ -532,6 +620,12 @@
       "commissioning",
       "traverse",
       "ASHRAE-111"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -563,6 +657,12 @@
       "NFPA",
       "actuator",
       "fire-safety"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -594,6 +694,12 @@
       "ball-valve",
       "control-valve",
       "characterized"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "water-side-control-valve-selection",
+        "title": "Control Valve & Hydronic Balancing Guide"
+      }
     ]
   },
   {
@@ -642,6 +748,12 @@
       "timing",
       "PID",
       "selection"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -654,7 +766,14 @@
       "leakage",
       "damper",
       "ASHRAE-90.1"
-    ]
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
+    ],
+    "seoTitle": "AMCA Damper Leakage Classes Explained"
   },
   {
     "id": 42,
@@ -705,6 +824,12 @@
       "materials",
       "corrosion",
       "stainless-steel"
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
     ]
   },
   {
@@ -757,7 +882,14 @@
       "spring-return",
       "safety",
       "code"
-    ]
+    ],
+    "relatedArticles": [
+      {
+        "slug": "air-side-vav-damper-selection",
+        "title": "VAV Damper Selection for Commercial Buildings"
+      }
+    ],
+    "seoTitle": "Fail-Safe vs Non-Fail-Safe Actuators"
   },
   {
     "id": 48,

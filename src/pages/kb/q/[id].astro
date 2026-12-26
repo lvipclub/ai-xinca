@@ -35,7 +35,7 @@ const jsonLd = {
   }
 };
 
-const pageTitle = qa.question.length > 60 ? qa.question.substring(0, 60) + '...' : qa.question;
+const pageTitle = (qa as any).seoTitle || qa.question;
 const canonicalUrl = `https://help.xinca.com/kb/q/${qa.id}/`;
 ---
 
