@@ -113,12 +113,12 @@ else
   log "DRY: purge skipped"
 fi
 
-# 6/6 — Health checks (origin-resolved: DNS still points at GitHub Pages until Phase D)
+# 6/6 — Health checks (origin via SSH loopback: k16 web ports are CF-edge-only since
+# D-1003 2026-12-31, so a direct --resolve to the VPS IP times out by design)
 # Retry each URL up to 3x (transient VPS/network blips like 000000 must not fail a deploy;
 # 2026-08-13 incident: /kb/ returned 000000 once at 06:01 and marked the whole job red).
 if [[ "$DRY" -eq 0 ]]; then
   FAIL=0
-  VPS_IP="${VPS_IP:-147.79.18.35}"
   for u in \
     "/" \
     "/kb/" \
@@ -131,7 +131,7 @@ if [[ "$DRY" -eq 0 ]]; then
     "/a/ai-building-energy-management/"; do
     code="000"
     for attempt in 1 2 3; do
-      code=$(curl -skL -o /dev/null -w "%{http_code}" --resolve "help.xinca.com:443:${VPS_IP}" --max-time 20 "https://help.xinca.com${u}" || echo 000)
+      code=$(ssh -o BatchMode=yes -o ConnectTimeout=10 "$VPS" "curl -skL -o /dev/null -w '%{http_code}' --max-time 20 https://127.0.0.1${u} -H 'Host: help.xinca.com'" 2>/dev/null || echo 000)
       [[ "$code" == "200" ]] && break
       [[ $attempt -lt 3 ]] && sleep 8
     done
@@ -140,7 +140,7 @@ if [[ "$DRY" -eq 0 ]]; then
   done
   [[ "$FAIL" -eq 0 ]] || { echo "HEALTH_FAIL"; exit 1; }
   # GA tag present on landing (origin)
-  curl -skL --resolve "help.xinca.com:443:${VPS_IP}" --max-time 20 "https://help.xinca.com/" | grep -q "G-MLH9M91H5W" && echo "GA_OK" || { echo "GA_MISSING"; exit 1; }
+  ssh -o BatchMode=yes -o ConnectTimeout=10 "$VPS" "curl -skL --max-time 20 https://127.0.0.1/ -H 'Host: help.xinca.com'" 2>/dev/null | grep -q "G-MLH9M91H5W" && echo "GA_OK" || { echo "GA_MISSING"; exit 1; }
   log "Health checks OK (origin)"
 fi
 
