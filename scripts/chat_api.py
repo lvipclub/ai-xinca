@@ -2,7 +2,8 @@
 """
 XINCA Havi Chat API
 FastAPI service that provides AI chat for help.xinca.com using FAQ knowledge base
-and DeepSeek via OpenRouter.
+and DeepSeek via @Nous (Nous inference API), gateway-default model class
+(deepseek/deepseek-v4.1-flash-1214), with a DeepSeek-direct fallback rung.
 """
 import json
 import os
@@ -16,9 +17,24 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 # --- Configuration ---
-OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "")
-OPENROUTER_MODEL = os.environ.get("OPENROUTER_MODEL", "deepseek/deepseek-v4-flash-vision-exp")
-OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+# 2027-01-01: switched OFF OpenRouter → @Nous (Marc: "switched to @Nous with gateway
+# default and LLM router enabled"). Primary rung = Nous inference API on the gateway-
+# default model class (deepseek/deepseek-v4.1-flash-1214 — same id as the gateway
+# router rungs); fallback rung = DeepSeek direct (deepseek-flash), mirroring the
+# gateway fallback_providers pattern.
+NOUS_API_KEY = os.environ.get("NOUS_API_KEY", "")
+NOUS_MODEL = os.environ.get("NOUS_MODEL", "deepseek/deepseek-v4.1-flash-1214")
+NOUS_URL = "https://inference-api.nousresearch.com/v1/chat/completions"
+DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY", "")
+DEEPSEEK_MODEL = os.environ.get("DEEPSEEK_MODEL", "deepseek-flash")
+DEEPSEEK_URL = "https://api.deepseek.com/v1/chat/completions"
+
+# Ordered LLM ladder: @Nous primary → DeepSeek direct fallback (the service's "LLM router").
+LLM_LADDER = []
+if NOUS_API_KEY:
+    LLM_LADDER.append({"name": "nous", "url": NOUS_URL, "key": NOUS_API_KEY, "model": NOUS_MODEL})
+if DEEPSEEK_API_KEY:
+    LLM_LADDER.append({"name": "deepseek", "url": DEEPSEEK_URL, "key": DEEPSEEK_API_KEY, "model": DEEPSEEK_MODEL})
 # seed-qa.json lives FLAT next to this script on the VPS (/var/www/ai-xinca-chat/),
 # but in the repo it's at src/data/seed-qa.json (deploy.sh rsyncs it flat).
 # 2026-09-07: qa_count was 0 in production — the repo-only path missed the live file.
@@ -133,12 +149,18 @@ Rules:
 # --- Endpoints ---
 @app.get("/api/health")
 async def health():
-    return {"status": "ok", "model": OPENROUTER_MODEL, "qa_count": len(qa_entries)}
+    return {
+        "status": "ok",
+        "provider": "nous" if NOUS_API_KEY else "unconfigured",
+        "model": NOUS_MODEL,
+        "fallback": DEEPSEEK_MODEL if DEEPSEEK_API_KEY else None,
+        "qa_count": len(qa_entries),
+    }
 
 @app.post("/api/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest):
-    if not OPENROUTER_API_KEY:
-        raise HTTPException(status_code=500, detail="OPENROUTER_API_KEY not configured")
+    if not LLM_LADDER:
+        raise HTTPException(status_code=500, detail="NOUS_API_KEY not configured")
     
     user_message = request.message.strip()
     if not user_message:
@@ -176,46 +198,47 @@ async def chat(request: ChatRequest):
     # read as a prompt continuation.
     messages.append({"role": "user", "content": f"<visitor_question>\n{user_message}\n</visitor_question>"})
     
-    # Call OpenRouter
-    # 2026-09-07: deepseek-v4-flash-vision-exp is a REASONING model. A tight
-    # max_tokens budget can be fully consumed by reasoning
-    # (finish_reason=length, content=None -> pydantic 500). The carousel picker
-    # hit the same at 3000 and was fixed in 06da44e with 65536. Here 16384
-    # covers worst-case reasoning + a chat answer; reasoning is disabled for
-    # snappy interactive-chat latency (verified via OpenRouter reasoning param).
-    payload = {
-        "model": OPENROUTER_MODEL,
-        "messages": messages,
-        "temperature": 0.3,
-        "max_tokens": 16384,
-        "reasoning": {"enabled": False},
-    }
-    try:
-        async with httpx.AsyncClient(timeout=180.0) as client:
-            response_text = None
-            for attempt in range(2):  # one retry absorbs a reasoning-exhausted response
-                resp = await client.post(
-                    OPENROUTER_URL,
-                    headers={
-                        "Authorization": f"Bearer {OPENROUTER_API_KEY}",
-                        "Content-Type": "application/json",
-                        "HTTP-Referer": "https://help.xinca.com",
-                        "X-Title": "XINCA Havi Chat",
-                    },
-                    json=payload,
-                )
-                resp.raise_for_status()
-                data = resp.json()
+    # Call the LLM ladder: @Nous primary → DeepSeek direct fallback.
+    # 2026-09-07 note: the old OpenRouter vision-exp model was a REASONING model whose
+    # reasoning ate a tight max_tokens budget (finish_reason=length, content=None → 500);
+    # 16384 covers worst-case reasoning + a chat answer and the 2-attempt loop absorbs an
+    # empty-content response. A rung that errors advances to the next rung ("LLM router").
+    response_text = None
+    last_err = None
+    for rung in LLM_LADDER:
+        payload = {
+            "model": rung["model"],
+            "messages": messages,
+            "temperature": 0.3,
+            "max_tokens": 16384,
+        }
+        try:
+            async with httpx.AsyncClient(timeout=180.0) as client:
+                for attempt in range(2):  # one retry absorbs a reasoning-exhausted response
+                    resp = await client.post(
+                        rung["url"],
+                        headers={
+                            "Authorization": f"Bearer {rung['key']}",
+                            "Content-Type": "application/json",
+                        },
+                        json=payload,
+                    )
+                    resp.raise_for_status()
+                    data = resp.json()
 
-                if "choices" in data and data["choices"]:
-                    response_text = data["choices"][0]["message"].get("content")
-                    if response_text:
-                        break
-    except httpx.HTTPError as e:
-        raise HTTPException(status_code=502, detail=f"LLM API error: {str(e)}")
+                    if "choices" in data and data["choices"]:
+                        response_text = data["choices"][0]["message"].get("content")
+                        if response_text:
+                            break
+        except httpx.HTTPError as e:
+            last_err = e
+            continue  # advance to the fallback rung
+        if response_text:
+            break
 
     if not response_text:
-        raise HTTPException(status_code=502, detail="LLM returned empty content after retry")
+        detail = f"LLM API error: {last_err}" if last_err else "LLM returned empty content after retry"
+        raise HTTPException(status_code=502, detail=detail)
     
     # Build sources list
     sources = []
